@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T01:05:17.127273+00:00",
+  "updated": "2026-12-18T07:30:52.993438+00:00",
   "categories": [
     "Markets",
     "Global Economy",
@@ -10,20 +10,780 @@
   "count": 200,
   "items": [
     {
+      "title": "Yen Advances as Japan Inflation Backs BoJ Rate Hike View - TradingPedia",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYWI4Vk02dEVxdWJuVWcwa1NFelMwblFqVGlnSGhkTHRPNE5ZdWJzYWlSd0pqLWpRMjk1LVA3ZW9CNWUxVHJzRE01RWtGMk1mR19ZSGVJTUY5Q0ZodDlRbHMzWHp1VVVwa2RGaVhsRjZ0d3JzdDg0T21tc2JWTjBsSEc4NW1QUWNOTXBMcUdPd3h6djlRaE5jbWJVNTdvZw?oc=5",
+      "summary": "Yen Advances as Japan Inflation Backs BoJ Rate Hike View    TradingPedia",
+      "source": "Google News: Global Economy",
+      "category": "Global Economy",
+      "published": "2026-12-18T07:25:04+00:00"
+    },
+    {
+      "title": "French economic recovery on hold as central bank downgrades outlook - San Luis Obispo Tribune",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT3FMVVY4NTVXVGZNcTRPbDJNaHNXQUZ2VEgtV2pSLTlwOEppcHJ5WTVkS1RPeUZBNmo1eURFa1Z2dEx0YzhvemxMU2FSY2h5anZ2U0lLTVVveTNqM3FlUktmYnhlZjlTeVhmcGFkNC12dG5fRDZyQi02N2RUSnFNR1hNc04?oc=5",
+      "summary": "French economic recovery on hold as central bank downgrades outlook    San Luis Obispo Tribune",
+      "source": "Google News: Global Economy",
+      "category": "Global Economy",
+      "published": "2026-12-18T07:24:06+00:00"
+    },
+    {
+      "title": "ECB Interest Rates Still 'Very Moderate' After 2023 Hikes, Says Moulin - Global Banking & Finance Review",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZkFucTBiNjc4R29KRm54dV9NX2JuLS0wRmdJdWRrZFB6RVBrTmVmXzY0VG45X2RpbDh3czNyaHBIa3ZsSTdpOVYtNElzLWM0YnFZbS1maHowaTVaS2h0SmxYSW8xelJoOUxkemlaSC1PbmZ5UHZyb25jS1FXenJtR05CbjA?oc=5",
+      "summary": "ECB Interest Rates Still 'Very Moderate' After 2023 Hikes, Says Moulin    Global Banking & Finance Review",
+      "source": "Google News: Global Economy",
+      "category": "Global Economy",
+      "published": "2026-12-18T07:21:55+00:00"
+    },
+    {
+      "title": "Inflation-wary Germans keep wallets shut for Christmas in hit to retailers - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRVg1UmVidUpBNjdRRm54NzdzVktuUEJtcE1uUFN1YUpDRS1XV0tjMzFyNGVzN3lLMlpURTNXSGJZTnZDRFloa2FpaEppME8teDZ4WUtjT0xPaHdmTVptOTdUNkhmS3dDWlFGcUlqbVVEVjUtY1lfUHFPUEpobF9UMXp4YzVobmhZd002cHlJRXEwQXJFMzRMajJDNV9ORGU1dVRQLVl5d0Z1QWRDWi1BQlJ2UjRXclQtTnIxOHc5eGdHdjg?oc=5",
+      "summary": "Inflation-wary Germans keep wallets shut for Christmas in hit to retailers    Reuters",
+      "source": "Google News: Global Economy",
+      "category": "Global Economy",
+      "published": "2026-12-18T07:19:42+00:00"
+    },
+    {
+      "title": "E.U. sanctions Umar Kremlev, boxing chief tied to Trump Jr. wedding - qz.com",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOTA2djVjaG9jODZ6R0pjcWE0V3N1YncxOURCZGN3VHN5NUNCVnRGLU1Vb2N1Tms2ZGpzcWtvWV9mQ1pOR2tHMzMtU01WWWxLSGtERVo5MlpRMHZ1LUg2R25DdUhVRTM5eWNUVHAyTEY1ckRQd0xqS0dWVkQyQnY3NGtGSnBENmI0THh4VDU2alQxVmoyeDZBUFU2X1ZaNDBjc3haNEpzX3l0RkJ2SkRJVTdMdWxCU0FqZUx6dUtZaDZTQnJLenJVZ1hEVnQ?oc=5",
+      "summary": "E.U. sanctions Umar Kremlev, boxing chief tied to Trump Jr. wedding    qz.com",
+      "source": "Google News: Geopolitics & Trade",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T07:12:43+00:00"
+    },
+    {
+      "title": "Sanctions: New states of mind - kpmg.com",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMUx3RnVZelJLa0VHTl9QQWlPM0dwWFVZcnU5Zjhhakg5T2NCS2FzUXRxclBHTjlaQUdqYVZrdGNkVjdUTmdTYjdWdW15NFZWVHBla1lTcjVPUkRhcU9tbjY0SW8zb0lWaHppT25xTDQzclMwdzV1ZzFDZnpjYzhJOXhDLUpUQXpxV3Rj?oc=5",
+      "summary": "Sanctions: New states of mind    kpmg.com",
+      "source": "Google News: Geopolitics & Trade",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T07:10:57+00:00"
+    },
+    {
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+      "source": "BBC World",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T07:06:04+00:00"
+    },
+    {
+      "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
+      "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+      "source": "BBC World",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T07:05:36+00:00"
+    },
+    {
+      "title": "AI, War And Supply Chain Risks: Inside Corporate India's New Challenge - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSDEyX3VZTWR6YTUyWHpReXFRN0N4S1E3Q0FJRDVGVFNCVUt6VUJfSGt2NnhZX1RNM0VlSnFDM0hScTRvenFCZGQ4Qy1Ua3JjbGFESW9WaVF2VFc5ckR2UDN2eWFwNVN5QzdIanhvcFI4VEwtel84UkdVOVhzV2pRMXp2Mnhsc2VwNjRyNXR6ZGJidUhFbUtseVFYREhXeDQySXc2UDJJc2thX3FaR2VSZ2U5N2ZucGZVWVhLQUw3d2Fia0xnUWtBNXVtaELSAdQBQVVfeXFMTTlJeFZJa1hsLTI2Y05ZNXkwRnZoR3NtRXRqUlJtbHp5ME1aWURjbWJvamFDRURUTzNwcWxrdDQ4YkdxRFFmd0RkSHctMHNUZkZSbk5lY2xEOXQzZ3VRTjV4bFQ5dlZFVjlCekxEczFnaVc5MlhJc3dIV0lZVUxmeVJ5cUt3T25ZeVM2ZzI0cWtrcm9ybkNhdjRYNWI0Um13cFAxeENrdTNVU1ExN3VTdjRBTVYzWHYzXzNHSXI2ZkZKcUpINmZaQ3NBODBzVU5xTFBpWFg?oc=5",
+      "summary": "AI, War And Supply Chain Risks: Inside Corporate India's New Challenge    NDTV",
+      "source": "Google News: Geopolitics & Trade",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T07:04:41+00:00"
+    },
+    {
+      "title": "Oil prices edge lower after two days of sharp gains - Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTEd6SHprdGphalNkS1RRdnh0YXVnYllyZ1Y1MjNqNTNNQU1TREs5SjE2RE9LMTlRb29LeE1iWHpjNWZxZmp6X1NJb2xSbjVLZXJETlpRa09WYi1DbnZtaGlmVTFlNDdPeTUxZHdXRVBrYWVqWFZiT05UMmp3NnllX1dja3ktZlB3aV9kWEZBS2t4MXB1R1lLUg?oc=5",
+      "summary": "Oil prices edge lower after two days of sharp gains    Anadolu Ajansı",
+      "source": "Google News: Markets",
+      "category": "Markets",
+      "published": "2026-12-18T07:03:11+00:00"
+    },
+    {
+      "title": "Bank Of France Trims Growth Outlook As Inflation Runs Hotter - Finimize",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ1JPX3FkdGxiOVVYbndja3BmUDRzblJUbjZRNUsxNUF5TlNadjRLVFhvYlVYb0M4cU81R3lSZV94WGswYnA0N0ZQVlppMkJJUHhvY2VLekNHMWprMDlzeHdybzBDOXhwOTg4S210dldxa001d2QyNS1Ed2VsVHpNQlBoMUtmUEtFbm5oSzFGb2FxTjg?oc=5",
+      "summary": "Bank Of France Trims Growth Outlook As Inflation Runs Hotter    Finimize",
+      "source": "Google News: Global Economy",
+      "category": "Global Economy",
+      "published": "2026-12-18T07:02:25+00:00"
+    },
+    {
+      "title": "Trump Corruption and Climate Inflation - CounterPunch.org",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdVZSc2twaktxWjRsZ3lJVVVhYzdDRjRuOW5zaWItWFJQUXBtTENXZWZQb1lvZ1I1THpkU0NoMGZYUl8zUi16ZGFVaDczamVpQ09zNElTUGxLZ2ZVcnh1bnpra0QybE9FNmM3VUxneXluQmlDQnBLZG5YbE1RdG15R3BDRU85dw?oc=5",
+      "summary": "Trump Corruption and Climate Inflation    CounterPunch.org",
+      "source": "Google News: Global Economy",
+      "category": "Global Economy",
+      "published": "2026-12-18T06:59:53+00:00"
+    },
+    {
+      "title": "SPX: S&P 500 Surges 3.2% as Semiconductor Stocks Power Spectacular Comeback - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdGlqMmdIMkMyOTZtaGJnX1YwV09wVUtoTmlLbThxVlUxci1jendzelpReXZYcTlEZ2ZfVDBkVHd1Q1JFS1ZVc2QzOF9UbVJOc2Z0R3BlQUs5TmQ0ekcxT0Q0d0ZzU0hvakRSdmhPRi1SWmtXY1hlTXpRQ2J5dF9kak52RGhyNW1PMzZiNTM3cGpFMmhuOUZQaXc3bmlFWHFlb0ZwcnE0NGdpbmtyaGlENmhuVl85alhXWFNIV0d6UktwOEJjZGZLM2kxTkxNTkNF?oc=5",
+      "summary": "SPX: S&P 500 Surges 3.2% as Semiconductor Stocks Power Spectacular Comeback    TradingView",
+      "source": "Google News: Markets",
+      "category": "Markets",
+      "published": "2026-12-18T06:54:00+00:00"
+    },
+    {
+      "title": "Asian stocks rise but AI worries linger, yen firms after BOJ hike - Euronext Markets: Real-time Stock Market Data | live",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOGNURUFaTWI4YUp3MzlQMlhoc01YRW5sUGc5MGF2amhpU05GTkMzN3Y3RnR1QnhjU2JnSEJYd01WanhYOTRuTEMzNHpRbXBxbkQ1enhlSk00cV9KYXFxUklRZ0lUVTQtNzEtNDhNQVprWUJDU3hTYU5kcHJZdUlIQkZ0SGE0LVpPc2IyTnZ0b1FyQ1JFYW93d1ZXQ0psNzIzbmpHUVU1MA?oc=5",
+      "summary": "Asian stocks rise but AI worries linger, yen firms after BOJ hike    Euronext Markets: Real-time Stock Market Data | live",
+      "source": "Google News: Markets",
+      "category": "Markets",
+      "published": "2026-12-18T06:53:17+00:00"
+    },
+    {
+      "title": "Micron, Carnival And 3 Stocks To Watch Heading Into Friday - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZXd1Z3JQQk04Y04xd0hLM0M5czNEV3JvTTBZM3U1ZW5kUUhQdFFhVVY5bmhvU3FsZktSdE5mYWlQTjN0SkpoT1JpVTRhMEh6WmF4Q0V6ajlxM2p5WnJvUGlFeGNpNXkyNG54RTJFWXhMcENXZm1GRldfYW9RLWxzeThQbHpYdEtVbjY3dnM2ZWdxa0xuUUlQN0tMaTBWdWNJb2xYcEkxVWludnYtUzdmdDZoM1BiVkdYbjlTNy1WRQ?oc=5",
+      "summary": "Micron, Carnival And 3 Stocks To Watch Heading Into Friday    Benzinga",
+      "source": "Google News: Markets",
+      "category": "Markets",
+      "published": "2026-12-18T06:50:55+00:00"
+    },
+    {
+      "title": "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival - EEAS",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWTYxNWI5ZEFhTGtSRTZua3REbEw5T3Q1aklhLTBiNWVHX1FSM2hlbVZrUGJhLVVYOUFxTjZ3dWkycmc3WTlkMnZ6SUdOMjJETFZwdEV6SnlUSThCa0xQRjdNOWFKb1NTODdpZzVEVHFzck9OYkgwTUZJMXZKRmxWclJqTGViblZUT3dvelZZRUFYcXZUSHhHVXhwVFAwdzRUY0E1Ulg0emViZGZlODFXWU5lQUpGQVFVbmEwcQ?oc=5",
+      "summary": "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival    EEAS",
+      "source": "Google News: Geopolitics & Trade",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T06:46:59+00:00"
+    },
+    {
+      "title": "Citi and HSBC See Record Winning Streak for European Stocks - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNamhQTWUwQ2ZwcklpcTFocE9lWGIxcU96VC1tVUxNMDBjblNxRUt0OXVub3hDSlo2ZXZUSjhMdmNsVThMcUFRYXV6TjNTZVZsd0ZzSWIza3ZWS1Bsa0NFajdBUl9YdWVNaEpRaWZ3Y1NRV3NwSkxPYUlOLWdzZWhfTWpmZUVpQllLWGVMRENyX2hfcUNhQ2pIODhiMC1UZG1NTVJMeTd5ejJ3NWo1Nm1z?oc=5",
+      "summary": "Citi and HSBC See Record Winning Streak for European Stocks    Bloomberg.com",
+      "source": "Google News: Markets",
+      "category": "Markets",
+      "published": "2026-12-18T06:45:00+00:00"
+    },
+    {
+      "title": "Gold set for second weekly fall as Fed rate concerns loom - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
+      "summary": "Gold set for second weekly fall as Fed rate concerns loom    Reuters",
+      "source": "Google News: Global Economy",
+      "category": "Global Economy",
+      "published": "2026-12-18T06:43:07+00:00"
+    },
+    {
+      "title": "Behind China's renewed push to turn geopolitical turmoil into yuan gains - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGp4STNKSkVmNWU4M05ob1NPVmN0eW52U3JXSDhOZWNGRzh6VFBKX0VxMHRYVThaZnpMN0NKdkRKTTJMcmZpWDJsZTA5ZjRHTVA0Um5qNEZiRURVMUdkVUdNdDk5Z0F4ZUFKRkI0b0JXbWVHcGZ3cmtPaHp0ZTBaOFlvS0dfZHA3bEpZWmRYakZhWVQ3aFJTY25xMG5ZTC1CUlhpUzF5U3EyRTUxbXduQmdEak1QdDVhZHlRNmdB?oc=5",
+      "summary": "Behind China's renewed push to turn geopolitical turmoil into yuan gains    Reuters",
+      "source": "Google News: Geopolitics & Trade",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T06:37:54+00:00"
+    },
+    {
+      "title": "ECB’s Kaasik Sees More Worrying Outlook as Inflation Worsens - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWkFyLW91Wmw3cnhqY1VQTVVqMEQzY3pYcWJCYUc1QVhRSHBTWEx3MHEzWFhRM3MxX1ByT2x6cDByTGZzUHhndXBpb0pkNUJGZzhHMHhndW5GVEo4eF9sbXVTSlJSMk92dDhNdExQcHBOOWpQSjk2MUpVQ3g2ZFQwbUs0aGZ6eG5WWTVSdmtvbWo2akc1M0c3cFFIV1Z4XzhraXhsaERrRDdKaWIyLVFkWA?oc=5",
+      "summary": "ECB’s Kaasik Sees More Worrying Outlook as Inflation Worsens    Bloomberg.com",
+      "source": "Google News: Global Economy",
+      "category": "Global Economy",
+      "published": "2026-12-18T06:33:00+00:00"
+    },
+    {
+      "title": "Middle East - MUFG Research",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9URF96STZqbVllT01SZ0h5cEttem9QclVyblBiZlppWkpmdGFyV09wRkY1M1RYZE5JMHJQZEwtdmdqTndicXU4bWh2cV9NTkRMaTA5ekZha3ZnWlVtWFFHN09TQjZidU5yZFlqZjFHc2x4N2VEb2gwQUxB?oc=5",
+      "summary": "Middle East    MUFG Research",
+      "source": "Google News: Global Economy",
+      "category": "Global Economy",
+      "published": "2026-12-18T06:31:44+00:00"
+    },
+    {
+      "title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war - TelegraphHerald.com",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQTYxbkNoYkdGX0NDcm00S2VEUllURHpnc3psNmlyaU5HZldMV3R6RGZsOF9RR0ZvTHJoTkg0N2g1SzY2TnN6eHU3djZvT0kyOHhyZ3JJYkJleW1JVmtYMmU4aFdDSVZOYWVXTjJBcmRGeEhBcVJLeWsxYlZ0WkFYZnJKQjRkVldMOTZaUndWdkxOYnFWRWxkbEtLMA?oc=5",
+      "summary": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war    TelegraphHerald.com",
+      "source": "Google News: Global Economy",
+      "category": "Global Economy",
+      "published": "2026-12-18T06:30:00+00:00"
+    },
+    {
+      "title": "Japan's central bank raises policy interest rate to 1.5 pct in 3rd hike of year - China Daily",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RMU5YTmNpUmZHdENkRDNPbkIzaTh3RGZnUW1jaW5MLXc5WE9vOGRZd29rTU1JOG5TYjRYUkZ4THZBX0pkQ1BFSGJoTGZpTXplcWxkY08zOWw0YUdyaFgteF9ac3g1R2JPNnZDNUFPOXIwcUNyU3hXeVdZLWpnZw?oc=5",
+      "summary": "Japan's central bank raises policy interest rate to 1.5 pct in 3rd hike of year    China Daily",
+      "source": "Google News: Global Economy",
+      "category": "Global Economy",
+      "published": "2026-12-18T06:25:46+00:00"
+    },
+    {
+      "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhbHJmUWRNTlRBZGI4WGd2R0pTS0lrU1ZfRlF1Y1ZpMm9mNFdpb1M5bmNNZndPVW1TR2xIUzZVUGQ5Z29YeTZ1cDN4MDJicDFKQWJnVHFWVi0wQ2FfOFZxQ1ZYWDVsOEhDTWVYNTMwTzVKSGkxbm9ZdmNkWW_SAYIBQVVfeXFMT3lJRVBGbmUyUGpYNW01b3VHWUFZUjU5V2tXOWZxTXJkandmS3lnTzQ3dURyM1lMWnl1X053dlBuWEYxbDR6X3BsNk01TU8zd2JoTndVR1lCLTZjbmpUa2Qza2hHeTNLSk51SC11ZzYwUFhoelI5dGh5RnZBQlJ0bFp1Zw?oc=5",
+      "summary": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years    CNBC",
+      "source": "Google News: Global Economy",
+      "category": "Global Economy",
+      "published": "2026-12-18T06:19:28+00:00"
+    },
+    {
+      "title": "EU adopts 22nd sanctions package on Russia, extends economic measures through 2029 - The Tribune",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONzBvWkVNTWZLNDlodExyQXNqRFJZZVkwNjVJMUF2WlEtNjM1TUVXemdhN0dhMjRYenlRbzgySHRlOWVfckNVelZjR01yVzZfWDJkN2xCZFRiZENzOGFEZTJnTFBfejRXWlllbnVpV21OZk9wMl8wamJmY21qU1FDZGxfQmEySUJCSUlTMXJ4dzJJUlFrR1RqTFhmc29sNWREdTU5YVNxNGcyQkVPeDRQX1JITE1zeW11YU8tODF5b9IBwwFBVV95cUxNZkdzN1dBcFBsNS0xOVpOT3ZGRlU3ZjY5a1pIdWQzZWFzcVZJRGpRZW1NVEhJRTdFTHI2R0NVSHF6SWNuazRDR0RyYkltM1l1ei01MXNfb2FtR0hJQ3dnb3JYX1hXMmxOQzRvcENSTkU5dTQ1RmJMQ2k4SUk2YndXTlQ4T1RydEVsSm96MXdSZW9Zdl8xLTVHT3p1Zjl1UlFyMFlfXy1LSWV0NjI4LS1zZ2tCVzZyZkRFZzFHUUVZbFJxY28?oc=5",
+      "summary": "EU adopts 22nd sanctions package on Russia, extends economic measures through 2029    The Tribune",
+      "source": "Google News: Geopolitics & Trade",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T06:17:16+00:00"
+    },
+    {
+      "title": "Wesdome Gold Mines (TSX:WDO) Stock May Be Below Fair Value After Mishi Drill Results - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVHNDTGhsQUNJOGZBWVZ0WF84RDR3TXJkYmY2NzBNTG5LSndTRW5VRXhOTndzOXM3b2tOdkNDRm12cmc0QWVmVFRaV3NkQWVWMmZzZ2otbm1JVHhFNnpESHdLSnF6bFl0ejY4MnhiRHBobkxTUU5QaWttcm1sUVlJSFEyUlE2TEVfSENZNjlDT1V6NElFOHc?oc=5",
+      "summary": "Wesdome Gold Mines (TSX:WDO) Stock May Be Below Fair Value After Mishi Drill Results    Yahoo Finance",
+      "source": "Google News: Markets",
+      "category": "Markets",
+      "published": "2026-12-18T06:17:00+00:00"
+    },
+    {
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989 - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZjczQ1lqZnhCaDNnRHF1RWxfYmx6X0tQRzZYUjUxWFhid2RIMjJwZGJqWWFXdERzU0NxQXppakhBbzFMWDdzNDJTODBROXYwNlZ4STFmNk5aTGRjWVNmT1hjZW5MVEk4UmhfckZwb1pqN09kQklCTzFLX0wtUFhIX2pYbVVKTUk?oc=5",
+      "summary": "Japan lifts interest rate again, ending the year with most hikes since 1989    Yahoo! Finance Canada",
+      "source": "Google News: Global Economy",
+      "category": "Global Economy",
+      "published": "2026-12-18T06:11:00+00:00"
+    },
+    {
+      "title": "'No more tariffs, $600 billion...': Trump makes sweeping claims on India trade deal - Business Today",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTDVLUUdOOWxtVkZsUFdzX1BWWWNGUjBTbFRfN0NSLWpuMU9ZWFBhQzVzRUJZTU1GQUVBRUFwdTFMREZ1dWR4VVhKMkhIbTZLcUg1RGhjSmtpMmJYa2xQeVVFdHNFSjY3Z2JkOGZJZUpJd1c2cTllX28wTFhQY3Boa2ZzLWRSNnJ6WmlIWV9WRXNGaU1HZGlMdTVKRmxMa19LTDZnNmVGeGZjSkRMS096Tm9HSEotUUxIWDJISkJKdF82eXBkNmxBeGtxU3NuNjjSAdQBQVVfeXFMTkdTNXJWWWpPYlVReGNhdnluU3pJVnhNMVRSVjJiUUszOFhTTEJFRWE2LVIzVnB0MVpvVktHN29RNlNHT0t1WWF6RGg5T0NoaWtBSDdJQzRqbVd1cEp0c0RpTlFoMFJsY3lDbWhPUjNrZ0VObDNhVUhxVVQtRlJLYlBXYkhGWWlUaGFYcG1hN0VGLTdIbTBrUW11NVAzV29oejFnM3Bja2tHRmktNmNPT3hjWlN3WW9XQ3YwVy1ESzRSN1VlekRKU3h5b1VjajJWNktlcHg?oc=5",
+      "summary": "'No more tariffs, $600 billion...': Trump makes sweeping claims on India trade deal    Business Today",
+      "source": "Google News: Geopolitics & Trade",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T06:10:28+00:00"
+    },
+    {
+      "title": "Emerging Market Stocks Rise, Boosting Hopes for Year-End Rally - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYmNCZ2RQU3V6UnNzbGVreWFtb0luWXJCNVVDS2RyQlVhRWk4eFN2eGUyeFVtMGZLUTFvbFRDekp1eHJUZUtzUUJGSmVkbFk2VXRHZy1LcHZ1akowNjc5Z1pONmpHQmFneUpYbnd6Zmh1RmIzVlhyZkw4NlNheUt2Qm1HbFJ6cThUZG95bmpsQjN3OVN4ck1hVGQ4VXNqWVFvS1ZPbWR4aE85ZHJqZWtvMTN3?oc=5",
+      "summary": "Emerging Market Stocks Rise, Boosting Hopes for Year-End Rally    Bloomberg.com",
+      "source": "Google News: Markets",
+      "category": "Markets",
+      "published": "2026-12-18T06:07:00+00:00"
+    },
+    {
+      "title": "Japan's central bank raises its benchmark interest rate to around 1.5% - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcUhfbVBha2llcHRUX192OVlVVWQyMmdTZWdBb20tYURzb3ZRTXNQVUxGYjJYWWNqOFJMS0EzV1lMb2lqUlVXX0syWnFPRklJRDgwNzhCcElNeEVRLU02TmRhWEgtVDhNdGYxQ1phRWVBQndKemRYUFd3UmZJNGJOX3FDRWlHdW9VcWpKb204aG1sR3dtOHlNVG1qelI2T2l2eE03VEFnRnAwSkFNM1ZQeTBHY0hzT2g1QkY3MjVQb09Ka2kzNERiZUhiSGUzdTlrdnNHN3pVRVpoTzV0TE5wTllMRnlPMkV4VWg0?oc=5",
+      "summary": "Japan's central bank raises its benchmark interest rate to around 1.5%    The Globe and Mail",
+      "source": "Google News: Global Economy",
+      "category": "Global Economy",
+      "published": "2026-12-18T06:06:22+00:00"
+    },
+    {
+      "title": "Asian stocks post modest gains after big Wall Street jump - Financial Times",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd21NWHB2bXA2dk9XZzFESlY4QnNVMy1yTkdhTkR0aXItWkktUFVqS3Jha1VSN21Lc0JiSU1WS2FIakZ4QmxNbFROVVQ4aHN5T1pSMGVVMWtTUDE5N3l3T3hLSW9zMDltc1lVU05qU3NBdUhlYUFpU1U2U0xEV3ZsRjBlc2w?oc=5",
+      "summary": "Asian stocks post modest gains after big Wall Street jump    Financial Times",
+      "source": "Google News: Markets",
+      "category": "Markets",
+      "published": "2026-12-18T06:03:55+00:00"
+    },
+    {
+      "title": "'Judge me on the cost of living' says PM",
+      "link": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&at_campaign=rss",
+      "summary": "The prime minister pointed to policies like capping bus fares and removing standing charges from gas bills to help reduce the cost of living.",
+      "source": "BBC Business",
+      "category": "Global Economy",
+      "published": "2026-12-18T06:00:23+00:00"
+    },
+    {
+      "title": "Trump Says India Will Drop All Tariffs and Spend $600 Billion; New Delhi's Own Account Is Far More Modest - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yeHAzTWFkcXVYQ2ViWlBLakF3ekEybnUxTjNacEloMS1WOUF3YktjdW9HUEx2LWpvTXMzZFVkUHRYNlVIcFU5NHU3b3RqRWFVTUlaYkR0X2FtWHh2VkRJN0FhRkd2aTZQNk5Ddkg5NkRLUjgwN1E?oc=5",
+      "summary": "Trump Says India Will Drop All Tariffs and Spend $600 Billion; New Delhi's Own Account Is Far More Modest    BigGo Finance",
+      "source": "Google News: Geopolitics & Trade",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T05:56:00+00:00"
+    },
+    {
+      "title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbHQ0Q1hnVG5fdFBsUk9lZjZ1X2NwN0FHdGtLSzlfYmpsSzdXbGEyXzU5Z21VLWh2MjBpcWJkUW1CeXFna1daY1Z4Z1kwVVhKbE8zaWxfYTJuQTZ1NHBnZzVHUGczbjJuWHlvM092dFhwQkpUUHAwRk90T0UxdllSZzFYTHNIMFJsVHp2TExFZHVWOFpUQnVPZTNkS0ZEazRYUDFnc0RRZVNjZ1lLVlpjUVlqbEJNSTRSREo2SGJSOWh0NVhSNmw0Uw?oc=5",
+      "summary": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea    TradingView",
+      "source": "Google News: Geopolitics & Trade",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T05:54:00+00:00"
+    },
+    {
+      "title": "Supply chain fallout after Woolworths hack leaves Australian farmers shaken - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPb3R3OVk3TVRRdUQyWUE3QjZ5X2w2MmItWFlGNVZLcGdFRlkxNndrcnFHbTR1Z3hRWDZ1QXZZdE53c1JBUGlHMURIQllxZnd0d3FVV19wWWpXRHpMZ0hRN0JveVVscnZfMHl0bE5KTnhCUXZobG45b0hsRi03VmdOazJRal9kQmxLQVMtdktXdkRNN2VKWVFzaFMySkhBTTMzdkFTazY2UTVKcFB4MmpwZndSMXRCNWJRbmxqMmxQTk1qeVBZak1WYWNxUzNuWl9ya05vMzUtcURtVV9OZWc?oc=5",
+      "summary": "Supply chain fallout after Woolworths hack leaves Australian farmers shaken    TradingView",
+      "source": "Google News: Geopolitics & Trade",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T05:53:00+00:00"
+    },
+    {
+      "title": "Wall Street Santa Rally Falters After Micron's Earnings, BOJ Hike - Global Banking & Finance Review",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYTUwMGhBVW5mcWotS2lId19MVnBDZnd6MUF1SFFscExnTC1XU2haVV9qZWJvZ1Q1R21PREhBeTh4d2ZwWUpYTGdacXZ2cExZU29iN1NFRF9SX0VKZWktS0ZVV1BWTVA1eTVmM1cyUjZ3OEZ5UV9SQXlkZnR4UWgzMmVraXdxZ1Q2ZENDZlpUTHVnQQ?oc=5",
+      "summary": "Wall Street Santa Rally Falters After Micron's Earnings, BOJ Hike    Global Banking & Finance Review",
+      "source": "Google News: Markets",
+      "category": "Markets",
+      "published": "2026-12-18T05:51:55+00:00"
+    },
+    {
+      "title": "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks - Crude Oil Prices Today | OilPrice.com",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYy12U04tRUVxMFFscnRBaEJOTG9JUkx5RC04RzNFVWxBOFRaN2Nta2I5NFBLUzkxX0JJTkxwS2lKXzd0OTQxZlRTRHRsNEZ1X2NIZmtDNDBKY1MtZXhvRzNCQ1BuWnlnWnRseVY4YjA0VUdJMUxHOGF5RG1jYXQ1WjFPTV9UVlYxelJWMWl6ajZFUkM4cHkwVWh4WHBjNHdUdXpZSXVKckhCdkVmUGJENENmN21RUnZVOTcyREl30gHDAUFVX3lxTE9ya3o5dGs3QkIxYURMcUkybVJfMXkxS3Zva1dZQW9kQUZlcy1jMXRQQml5YkJKZ0x4SGJNQzVJam1JdGxSWFFDMVBoVy1fNHNUYVFrWU51Z1dJcWVlbnJ2amFaNmJGX0hqNzJ1c3lzWDlGbThpdXJsY3hXUEhsQ3VHMEx2dzFESHhQRGxycHVzb3MwTnBGMGNYdDZxVWZOdEwyRVNoVy1XVVJsdDlsaXRSbV9Ga0ZnWlNRdnpjYW1wa0JMQQ?oc=5",
+      "summary": "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks    Crude Oil Prices Today | OilPrice.com",
+      "source": "Google News: Markets",
+      "category": "Markets",
+      "published": "2026-12-18T05:50:00+00:00"
+    },
+    {
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "source": "BBC World",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T05:44:39+00:00"
+    },
+    {
+      "title": "India to remove tariffs, spend $600 billion in US: Trump - Rediff.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTVV1ZXFTQzBwQXRFRnRLdThoRnJaaThxblpaeGhwNEtLY2RFWUY1RHNjZENpdUltQVdvZEJVbjBsTVRxV3BiaEtFd3hBRGdiRDQtWnV4YWVXd2YwaGZ1S2ltWDNKU3FuOTVyX3Z2ckhlWHlqLTJHaXNFUUlLOUxBZXljWUNiY0ZTNndRMW5Ea3BDV0ZOVDliLV9PdlhRVFJ5Nzdj?oc=5",
+      "summary": "India to remove tariffs, spend $600 billion in US: Trump    Rediff.com",
+      "source": "Google News: Geopolitics & Trade",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T05:42:12+00:00"
+    },
+    {
+      "title": "Ed Yardeni Sticks To S&P 500 Target Of 7,500 As Santa Rally Hopes Return — NVDA And CRWV Bears Profit From AI Rout, Says S3 Founder - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWEI4alRLM3RSMEpUU2kxN05ncVkzaGlTVWlqMmVscTN6TS1tVTNwVkoya3ZITlZlU1lwUUNKZzdLQmd1YlRIVlhvbTBNUDV4OGxMQ0ppTy1fY25GNS15Y0M2QzlYQk16b1hWTkhDSE9MTFhYQlUwVHNLSmY5OEdzWmZib2pKWVhhQjlINFZoZUZ2dw?oc=5",
+      "summary": "Ed Yardeni Sticks To S&P 500 Target Of 7,500 As Santa Rally Hopes Return — NVDA And CRWV Bears Profit From AI Rout, Says S3 Founder    Yahoo Finance",
+      "source": "Google News: Markets",
+      "category": "Markets",
+      "published": "2026-12-18T05:40:00+00:00"
+    },
+    {
+      "title": "Japan’s November inflation climbs to 2.5%, core CPI matches 2.6% forecast - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQ3FWQmtscDVNUy1KUk9iTTE0aTJtR2U0NExsWHRKNHJKdHhjbC0yN2YySFl0NXpmVGEwWTRtck9BZWp4TEFHWXh0RjZUaWVfY2FSSENmS1l5cTVtc3NuMm5KOC1RNy1PYkhBRlV1Rk02SW5KS1dOLUFaMXc4ZkZEM2U2dkpjaTg1eHhEMF9kYlhQUUdOOFFkOGtZR19IZUtvUGVhUmlvMGFJLXo2eDBhckZmVXNmZExrdVEydWZSbVI2RkpfSmdCbWRGOFFNQQ?oc=5",
+      "summary": "Japan’s November inflation climbs to 2.5%, core CPI matches 2.6% forecast    TradingView",
+      "source": "Google News: Global Economy",
+      "category": "Global Economy",
+      "published": "2026-12-18T05:40:00+00:00"
+    },
+    {
+      "title": "BOJ takes interest rates back to 1995 but where does that leave the yen? - investingLive",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYzBycjNpX0dIdHFYeW5oWFF4UU51RFR0S0dJYVB2SHZCejVPV0NJS01fVC1LUGZfcXYxWTZYNjNPam16OV9VbkhiUXd4QUJNTTJYdGRIbDRORVRJRW5Hd3JOUGl5LURCNDNWYUhVREhaV3Nza1VxSEE5TWlMeUs3LS1laVlJYjczU2NOZ0NiVWxLSzJ4RHFheDY3bV9ieDl5ajg5bnJwQnd0UlVBSndhZzlB?oc=5",
+      "summary": "BOJ takes interest rates back to 1995 but where does that leave the yen?    investingLive",
+      "source": "Google News: Global Economy",
+      "category": "Global Economy",
+      "published": "2026-12-18T05:35:45+00:00"
+    },
+    {
+      "title": "Asian Stocks Higher on Renewed Tech Optimism - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVDZMNVFSNzRYMDAtOEY0aVhoRlp1MVMwdmNZWXplal9OQXQ2cDFmVU5xck5jQ2czVmFfd1RnOGtLLXRlQkhLck11dHlwVU9ZTFFVY0I0VXFMNWstTnQzQjBQTEpCSUlfZWwxQ1NnX1dVVjBEYXI0dnB3VEVSWktiLUx3c19aM3NYMFgxNjBDYw?oc=5",
+      "summary": "Asian Stocks Higher on Renewed Tech Optimism    WSJ",
+      "source": "Google News: Markets",
+      "category": "Markets",
+      "published": "2026-12-18T05:35:00+00:00"
+    },
+    {
+      "title": "Japan's central bank sets new 31-year high as it raises interest rate - Euronews.com",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQWlfNnIwYmRldjhlYlVUbEtaZDdKQmlyOHhVVTk1YzV0NzRmaVFTUUVWN09SaGRvb0FzNzVZU2hhd01xRkVqTnFzbE0waDVkQVhDWU5DWE9tanl6ODdCSVN6Y0luS2NzTjhkVlI4SXVNNldWalU0d0xTVE9GaV9xYkdTdG5VMkRTQ00ySjcwYlhJMEtfdGIycERLR2tON0tHeWpmYXpYMVpaNjRfLXhrN0E5eFdFVjZsR01Da0E5QVVrcS1V?oc=5",
+      "summary": "Japan's central bank sets new 31-year high as it raises interest rate    Euronews.com",
+      "source": "Google News: Global Economy",
+      "category": "Global Economy",
+      "published": "2026-12-18T05:32:25+00:00"
+    },
+    {
+      "title": "Japan's central bank raises benchmark interest rate in bid to stabilise inflation marking new 31-year high - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNlNlOW1tdEJuUV9CbUlacG1aUHFDclFWNGpPREp2WFQwSVpvZWx2OUhuTERiaWk2VTdmU1lrSWZJS2pxaWlhTFFncjNuN2lPZHBWSnEyQW9iT2FlbFBxYkxHUVFNbHpkQUczT0FNV1ktaElEaDBkZFFYUFE3dWJjSnRUam9mampEaDJWU1lMWlFCVHBublQ1cFk1YzdhZF84Z3JN?oc=5",
+      "summary": "Japan's central bank raises benchmark interest rate in bid to stabilise inflation marking new 31-year high    Yahoo Finance",
+      "source": "Google News: Global Economy",
+      "category": "Global Economy",
+      "published": "2026-12-18T05:32:00+00:00"
+    },
+    {
+      "title": "Romania’s public debt reaches 60.8% of GDP in October, to remain above 60% threshold by year-end - Romania Insider",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPemxmRWJPSzlWclJfXzczOFFCaEkzV2d0Q2FiV2FvU0s2Z2x3ejRZUlRyd1Fpd0VuN1Z4aDdySzBnaGlaSURtNUp2WkpzS1FESEdsLWJPU2FmdGFrR0RkSWktSXVSaTRjRUdUQmtiZmlTUERoMTQyYi0yM05uMlhra19jdmJ0TnVSV2JrSmV1bTNGM3FlVHlz?oc=5",
+      "summary": "Romania’s public debt reaches 60.8% of GDP in October, to remain above 60% threshold by year-end    Romania Insider",
+      "source": "Google News: Global Economy",
+      "category": "Global Economy",
+      "published": "2026-12-18T05:25:17+00:00"
+    },
+    {
+      "title": "How did the Trans-Canada Highway through Rogers Pass improve access to Revelstoke? - Britannica",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPX0l3ODVwSkt5QjNGLTNUTXpMbFIzUjFlVXNSMDYwNnBPbEVlaXZkbS0zMWZ1VERpbE9Wb2lCelRUdVg4SDRBeTNSbzV0YXl3dE5ISVdVTTdPd1U2a2phQnBrb0g3bThMeEEwZnVwcGVCTm91dkZ4QTR1Vlk0alBSdUNWUWhqUktYNXNlVjJCREZSX1lzYzVPMTduaTNDX0xJSHlFUUszcTZMRzV1Z1JEdnRCREg?oc=5",
+      "summary": "How did the Trans-Canada Highway through Rogers Pass improve access to Revelstoke?    Britannica",
+      "source": "Google News: BC Economy",
+      "category": "BC & Victoria",
+      "published": "2026-12-18T05:22:09+00:00"
+    },
+    {
+      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+      "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+      "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+      "source": "BBC World",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T05:18:13+00:00"
+    },
+    {
+      "title": "3 Japanese Export Stocks Facing A New Rate Era - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYmhod2V1dUhTemtZbVM5UXk0V2NlSHFWQnJ4UnVMS3d4VFRkbHRPOXI4YWtIcG1CU1JjYlA2Wk1nSmh0OUZ4b3c4ZWc3T3ZIV3REX1RUaEN1SFhGY2dlVFVTY1VRNl9odWVhSDVzMjhRSEJYY2RZQ1FjRzNsemxvY0VHQklxVEZBNFlvRDZ4WmZNVFhVV2tIT2hGUkE?oc=5",
+      "summary": "3 Japanese Export Stocks Facing A New Rate Era    Yahoo Finance",
+      "source": "Google News: Markets",
+      "category": "Markets",
+      "published": "2026-12-18T05:14:00+00:00"
+    },
+    {
+      "title": "Colombia central bank seen torn between rate hold or hike at final meeting of year: Reuters poll - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcENaSXliNV9oSGhtNTNXa1l5R3IxZC1uMkNkUW92STlwenZWa1l4UXl1ZmUxcGVHVXFWLXVCa2s0VzRDZjJwTWs4aHZRMzB4MXdLMXdJRjBhSXlaQWVRbjRMRXhZSk5PRFRQaWNjb21VUnJzdWdFYXJaOXZYdFdMSWlHYmxMbGxzd2NGZzFwY2J4SVFCMF9SdWFKSVJkN19wOE9Ob3ZpZks3WlU1VF9YRDlXbzZIT1ctSEhmNGxRaWM1UmJRRkE?oc=5",
+      "summary": "Colombia central bank seen torn between rate hold or hike at final meeting of year: Reuters poll    Reuters",
+      "source": "Google News: Global Economy",
+      "category": "Global Economy",
+      "published": "2026-12-18T05:12:10+00:00"
+    },
+    {
+      "title": "What industries have been important to Revelstoke’s economy? - Britannica",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU21qS1N5RjZZNGRnQVpHUjZqSVJyc3hNTlMwWmN6MTBScHA1U0VuY1ctZDgySng3OTNOeVpXc1pfT0N0aGlubVAxdzZidGN1UVotOWdIeUxvWm9wMGl4Q293b3BLTlpMbGpjVjVXQ2h4cTdZLWtoR1RoMVU4UUVITkM4aUM5YlNYZ2FjU3pHR3J0NGsyMlE?oc=5",
+      "summary": "What industries have been important to Revelstoke’s economy?    Britannica",
+      "source": "Google News: BC Economy",
+      "category": "BC & Victoria",
+      "published": "2026-12-18T05:12:02+00:00"
+    },
+    {
+      "title": "Turkiye, US eye F-35 jet deal amid legal, geopolitical hurdles - chinadailyhk",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mS1QzT3VLTTRfc2IyazFUVjEwd1BOQ29HOXVmOFZyUVAxdHRhbzdlb3Z2Yndyalo5eW92NkVKUzFRbXFidXBTbmt1TUp3aFdnSmVKdE55TE8?oc=5",
+      "summary": "Turkiye, US eye F-35 jet deal amid legal, geopolitical hurdles    chinadailyhk",
+      "source": "Google News: Geopolitics & Trade",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T05:07:47+00:00"
+    },
+    {
+      "title": "JPMorgan likes just two Magnificent 7 stocks for 2027 - Invezz",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMVhIRUhwQlF5bEZURU8tbW0yRUltMUJMZ1pEU1owWlZkcXk4c3BtNnRxRXZYLWVxYUo3V3hzWUxVenhzTEpCOVFveUlMOURqSlZQZDlsZnZQMzdFd3gtdVRyeG8wU196b0pDWVdCTDBlMUR4SjdfWmx5WTI1TGFhQmk0NVNUakZDVUVwbzdGMXFiQlFmcDJj?oc=5",
+      "summary": "JPMorgan likes just two Magnificent 7 stocks for 2027    Invezz",
+      "source": "Google News: Markets",
+      "category": "Markets",
+      "published": "2026-12-18T05:05:22+00:00"
+    },
+    {
+      "title": "STATISTICS CANADA Student pathways through postsecondary education, 2011 to 2024 - Education News Canada",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVUlXWWFxVEM5U3dTUnEwMlVyOTMyOTNlaExXSE1NMUxnelBoQVpSNXBTQWxVd0x2ZkVDSDMteVFXQzNHSFVVSGRVbFZ0MGNzVjB1YzNjemZieEExekJxalZxT2doV1NvM2k5cW1Ka1JlZjJiT2lMZkVWc0czVGhIUDd4Q3BBQzQ0SG1DZVczWnVXUEYtdUtkTkxUNzVvTHNGVnlJckJmemV6TGJUWDJLMEs2eFZFaGJWa0U1LWMzaXZfS0JmZ1RNVURGZTFNcGlSY19Xc3FmV25xc2hjeW9v?oc=5",
+      "summary": "STATISTICS CANADA Student pathways through postsecondary education, 2011 to 2024    Education News Canada",
+      "source": "Google News: Canada Economy",
+      "category": "Canadian Economy",
+      "published": "2026-12-18T05:04:39+00:00"
+    },
+    {
+      "title": "US retail investors’ exposure to AI stocks grows to more than a third - Financial Times",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ0M0aDJpRGFLNERUZzM3azFTT2J0VDVvamZoNGRLS21mSXVWWFlKZ2xwbmlpeTJQQUNKeDJkbXphR1hTRk43U21YOWtSbXdpQUxwSXpRdVRWbkRUeGx2QVhGLUp4c2RDRWFmaV9iUHhJaVZPeVBtaWpGU0ZJcnQ5Yjg1dGw?oc=5",
+      "summary": "US retail investors’ exposure to AI stocks grows to more than a third    Financial Times",
+      "source": "Google News: Markets",
+      "category": "Markets",
+      "published": "2026-12-18T05:00:13+00:00"
+    },
+    {
+      "title": "IMF Urges Poland to Cut Budget Deficit to Ward Off Shocks - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcG1oVEpIanA3TVl5bllQeEdsVDhaNEtMcFNRN3VNeGhvUkNlRWlvVFBnVmpxTk5hckhadEtKTDl0WFBFOHNfUnBYMHcxNE9BUlM1R2tCQzdUVi16S3VoYzN2SUxzYVI4WHJrZlFEaTFvMkJER1hlYzNINHg5SEJCRkVjUURKVy1UUi1ZMVBNUlYtcnBsV1RCaG9MdHZMbHNzWGVkVGxBSXJEeHRa?oc=5",
+      "summary": "IMF Urges Poland to Cut Budget Deficit to Ward Off Shocks    Bloomberg.com",
+      "source": "Google News: Global Economy",
+      "category": "Global Economy",
+      "published": "2026-12-18T05:00:00+00:00"
+    },
+    {
+      "title": "Why Dell, Super Micro, and HPE Stocks Are Tumbling in Overnight Trading After Thursday’s Rally - TipRanks",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWkhJZWJGa0FQU2dmb19tVGxqNExZZ3Zkbld6Nmo1TnBrTVlnTW1UTXBCeUtLOUl2TkxrOWtNOEthZGNXcG5kT0hjUHhUUTZEdTFJVFQ0R2I5cm5mWUM0YlhFc3U0T0dZRUNrNkI0M1pFV3dVcHZxVTVFVkNoNkROek9QNHZFUXIyLUdSekdOdmpOdUoydlpvVFZ4aHdZTTRpV1lLX2JRdFU2aThXd0VFQ0ZKYW04aC1aYTZHRlVlTFRMRldFX291ZDdIQQ?oc=5",
+      "summary": "Why Dell, Super Micro, and HPE Stocks Are Tumbling in Overnight Trading After Thursday’s Rally    TipRanks Micron beats on earnings as revenue more than quadruples. Stock still drops    CNBC Micron shares fall despite earnings beat as AI investment ramps up    Yahoo! Finance Canada Micron Outlook Underwhelms Investors After AI-Fueled Stock Rally    Bloomberg.com Micron forecasts second-quarter…",
+      "source": "Google News: Business",
+      "category": "Global Economy",
+      "published": "2026-12-18T04:57:43+00:00"
+    },
+    {
+      "title": "BOJ Raises Rates to Highest Level in 31 Years - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSDd1MEducnAwdXZYVHRYQ2JQUkkwRE1ES1FOQjlMX0l5SlNwRTk1RThuM0NlQVdtSjJQdU5fR3k1YkdhSzNGNlV0OWpSNnBsQ0MwN1dJMmxvU3VxMFdUcjVVTFpSVklJdlRldERkTXoxUHRYRjB3R05QWWxUOW1kbU8zQ00yN3JJa3JFUGgzNXhPcm15MEhPdGJSdmFHZEl1RTF4RFUwNFJFQ0E?oc=5",
+      "summary": "BOJ Raises Rates to Highest Level in 31 Years    Bloomberg.com",
+      "source": "Google News: Global Economy",
+      "category": "Global Economy",
+      "published": "2026-12-18T04:56:00+00:00"
+    },
+    {
+      "title": "Wars, Fed Hikes, and 3 Negative Jobs Reports Couldn't Stop S&P 500 Earnings Estimates From Rising - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQVZjTldFcUVyZzFFTzRYS2pTZ3E1UG1VZlVNMWFJdzM4LU03YXVoVl9WUVcxSEJzVDBwQTZ2a2RqclVQXzI0S1hWeGw5cy0xa1hBVzFRdHYxMHdRMGVFX3ozMlhNVWptUXRSQzZqQkVQWUplbWxiay05QXB6UlFsWWtTZzRrOXpHcnRNZlY5YzEzMUQzeHFTeDM1OUJXNlpfQUJzdHduVVpZQVlVcEN6dUFqd3BzSHc3bXNBNjJPOTlFVmxRMDZWWTZZb1phOGZ1R19GRnY1aXg3c0NtR1pRYlJVWXVUUDlQZzlzRERRN2tGdkxsZEVINTVoVm9wa2M0UjkzSDByYlE?oc=5",
+      "summary": "Wars, Fed Hikes, and 3 Negative Jobs Reports Couldn't Stop S&P 500 Earnings Estimates From Rising    The Globe and Mail",
+      "source": "Google News: Markets",
+      "category": "Markets",
+      "published": "2026-12-18T04:51:25+00:00"
+    },
+    {
+      "title": "David Cross Maps Out 2027 Canadian Comedy Tour, Adds Thunder Bay Show - Exclaim!",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYlptR0JEUkhuZnV2SDA3U3JfZWVqQ2NPdnJYc0dKeksyOFEyV2xMMjNiOGRFejBvdnhQcTR1RnJxYnVXSHJWQktJZnJfcDVPUmptdGNBeW5RR1RpbzN1UnVuT1R1a0hLeU5SWGVkVWtnQWRLSkxTdGxPNkIyaWM3b0piS0t0NWs?oc=5",
+      "summary": "David Cross Maps Out 2027 Canadian Comedy Tour, Adds Thunder Bay Show    Exclaim!",
+      "source": "Google News: Victoria BC",
+      "category": "BC & Victoria",
+      "published": "2026-12-18T04:51:03+00:00"
+    },
+    {
+      "title": "Chamath Palihapitiya Warns AI ‘Downward Spiral’ Risks Recession — But Nvidia’s Chip Demand Defies Dot-Com Fears - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNMTZmYTNNSlB0RDE3OGkzbm8yd3RPMk44M08yYnFYczVYQnlBTU5vLXNhTFdfMHVuMVl2a0tLX3JybHpyVnlTMThGc0w5M1BhNG9MMHgtcXJGUG05ckNPRl8yNXpSVmUtNDdBTjVoN3ZTWVVwYzY0Sld0aFVpeldMWDktOHNtcy13VUVVdGt1aDFMZC1DRVgyRmlEbzdEbzZZNWtwSUFNZWI3TVV5aEV3YzdBcTlMN0gyOTZ4ay0yYkI0em4tZ056ZGlreHRMMDBFQVZKdEJTNjdpR2ROV0xMdXFGYTZlX0s5OXlSTWhDR0hHR21TamNFU1ZvcnU?oc=5",
+      "summary": "Chamath Palihapitiya Warns AI ‘Downward Spiral’ Risks Recession — But Nvidia’s Chip Demand Defies Dot-Com Fears    TradingView",
+      "source": "Google News: Global Economy",
+      "category": "Global Economy",
+      "published": "2026-12-18T04:51:00+00:00"
+    },
+    {
+      "title": "US Treasury lifts sanctions on Venezuela's tourism minister - Daily Sun",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeUczOXJHU3poNzZyRHRVMkx1UG1JOGE5V0FTdnVCT0tZQ2tGMjg5OXF6aU5VM1pxVC1ZQlgyT192WWlBTFktdDRFUlo3Sk5MeXFpQUZMaG1QYU1HOGlQZkpSS295MG1ZT1hvMFJyWC1aU0pxMVZ0WnMtdnJWSFEzWXFxNE5kRG1uVENLTEJnZzF4R2NoZ0stQkFrcmVzSnM?oc=5",
+      "summary": "US Treasury lifts sanctions on Venezuela's tourism minister    Daily Sun",
+      "source": "Google News: Geopolitics & Trade",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T04:48:19+00:00"
+    },
+    {
+      "title": "EU adopts 22nd sanctions package against Russia, extends economic restrictions through 2029 - 巴士的報",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMDFHdlZrLTJ3ZElhcW43Q2lVd3BabFNFWlh1X1lYb1FGbW5LWjJNT2VTS01LQXdBbldPeFhQX0tsbzQ5XzEzVi1jQkpDckM1N21yckRUdldZTmdoNFExdXN6ZlFhdEgybXNiUUdOalJoUmxpaHFCYzVZbFM5aVRsQkhhMWd5U0dRUjZqODlSWjhWVHZwOXhKVWRuUjVONmk2MG04VU9LcFJCdjVELXlXekNGX3V3aFd4OEFXVVBqX0ZwNEhaNWMxajF6VDByVi0tYk9mT1BkMy1Wdw?oc=5",
+      "summary": "EU adopts 22nd sanctions package against Russia, extends economic restrictions through 2029    巴士的報",
+      "source": "Google News: Geopolitics & Trade",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T04:47:11+00:00"
+    },
+    {
+      "title": "Iran’s Half-Year GDP Contracts 10.8 Percent Amid War with US - ASHARQ AL-AWSAT English",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORG1CWnhrdTYzc3VaSE5HQ0ZlU2Mzc0hseF9MeUhKaTB2Wjk3eHRFR0p0MGxXMU9KNXRBVXhqNThzTFJTaGpPMFZIQndXWEQzNVd1SVBEZ01iTkFtN0pGX1R0cThrZ1hTb29DREcwejQ0SnZsTy1oZFpkaE1Kb1J5M05oM3lYRm1iakFxcFV6a1kxamh1MzVSelFEM0tDZUd4cWFwZnNsQnFhUQ?oc=5",
+      "summary": "Iran’s Half-Year GDP Contracts 10.8 Percent Amid War with US    ASHARQ AL-AWSAT English",
+      "source": "Google News: Global Economy",
+      "category": "Global Economy",
+      "published": "2026-12-18T04:44:41+00:00"
+    },
+    {
+      "title": "COMMODITIES 2027: Europe's offshore wind supply chain braces for installation 'valley' - S&P Global",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNjlxcjIxSHVuNHY4cnljS3EwaWdvbWw4NnZxSXR1QTVUaEhvWmhrN001YnN2dHc3LVE5MTF5UEdWQW9yZGxCbGo5dEJzRFZEZEg3S3RDcDUzMnpsMWhHdVpBSWZ0dVlENHZTSGxIQnpCX0cxdHJIQnBmSURHeGpySVFGSnZYa1Nic2czN1l0Znc2cVoyRlRjazd2X3dBck4wcFVrTlZ4Z2N2TDkwUXpzVFdTY3h1blZpY0RyeEhZeGRESTJTc1RwNzZNTWVheXc0eUstTHpTTDlMOEVFS096dW44QnBXaENUdHctc1dnRS1yZjlsdU1Sdg?oc=5",
+      "summary": "COMMODITIES 2027: Europe's offshore wind supply chain braces for installation 'valley'    S&P Global",
+      "source": "Google News: Geopolitics & Trade",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T04:41:15+00:00"
+    },
+    {
+      "title": "Asian stocks rise after US tech rally, yen steady as BOJ hikes - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWlNzZDUxNW5rTXlvUDZMbkVkNFotSGdZRWU3OUNKa1lZdGhpZVBqWFE2VjNlWWl1ZjQ1UlNlS0dmMV9DT3hCeHJDZVVMUlRQcU9FVno2MW9BNEVQc0RIdVBBd1RfVGRta3NBRjR3TmJSa1R6OTFEX05sRGMzZlJSTUJiRktlS1lxajJGdENvVG5UaW1iV2N5MVY5bGpudw?oc=5",
+      "summary": "Asian stocks rise after US tech rally, yen steady as BOJ hikes    Yahoo Finance",
+      "source": "Google News: Markets",
+      "category": "Markets",
+      "published": "2026-12-18T04:41:00+00:00"
+    },
+    {
+      "title": "BOJ hikes interest rates by 25 bps as expected in third raise this year - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUzFHNWFXYTlYZGloNWRXZFg1VlFuTS1CV29KS1FDb19NYkZOeFBwQnUwWVN2VUlWam5jcGxyS2dzZUt5MzhUd3RlTlk1d0Z4bWVROEhXQUxQMXdwamRrYzNqQkt1cExUaEJpOEVOZUpjbHp3SmdrSlJMTnhQbkkzeThydC1hMm1WWnVRc0VRamU4a3JTejFZVy1mU0wwSkF6MktYRXR4TjhuWHJhdFlGYTJtTGdJZm51eS04Y3liaFo?oc=5",
+      "summary": "BOJ hikes interest rates by 25 bps as expected in third raise this year    Investing.com",
+      "source": "Google News: Global Economy",
+      "category": "Global Economy",
+      "published": "2026-12-18T04:41:00+00:00"
+    },
+    {
+      "title": "Stocks Jumped as Markets Flipped December’s Trends. Is This Real? - tastylive",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU3NoYldiXzN1aFdIMTBKTmExdTFHcnJrSTVVcTRpd21BbmN1OXZTNGdZQWwwZWJVUGFHQTh2Rjl0R1NycUp1QUVWT1lDcGl1NW1CbGlxdXJ3eVRqNkJSQkloYklubEtZMzJGdWw0a0xyaTZxaWJIemtETGhJTFdOdkdjLUp2N0MtQ3JXTzhjTVpkbzZYVHZ3ekRJbG52dk1id2tYeEdB?oc=5",
+      "summary": "Stocks Jumped as Markets Flipped December’s Trends. Is This Real?    tastylive",
+      "source": "Google News: Markets",
+      "category": "Markets",
+      "published": "2026-12-18T04:39:21+00:00"
+    },
+    {
+      "title": "S&P/TSX composite gains nearly 300 points, U.S. stock markets also rise - thecanadianpressnews.ca",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZkFTbGdZZHFOeXNXQlViM3c4ZV83RDQtRVkyc1h5SFBxa0wybHpMOXo2UEVDQ2FRRExibmF4VU5IcjFMampXQ3NaU1c2czRKWTBxZmJDSFBkaVdxcTh2WlFUbloxaGx0T1I4T0VYQXBWcW9oNHRDeE0xQ1FHZU5aSU81a3FhWDRQdmhQQjhRanR1U0N3VFZUb3gxLTFGWTZNMDZ2VTNmcy1idjA4U3lSWUpkejB5NG5aZDlmVktoNy1nTzhYb2ZoRlVoalRvcGRZVkpxelBta2hjcjJNLXM3Y2FIcS1kOTlnWFBEUnlBcmo3a2Y0R1FR?oc=5",
+      "summary": "S&P/TSX composite gains nearly 300 points, U.S. stock markets also rise    thecanadianpressnews.ca",
+      "source": "Google News: Markets",
+      "category": "Markets",
+      "published": "2026-12-18T04:29:35+00:00"
+    },
+    {
+      "title": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher - Toronto Star",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQkdpbW5HQzdrT3Raby0tTmVVQk83Mkl5Q0VTOXJJZDUxOVBpd1I1Mm5QSTFRSlJFZm9Lcy1vNmUzbEpJRkdqd0NaY1NSanRabGJrV05LMzA0M3pscjlncVFKVVBfdzFOYVpwTTR4Z3RYSmRyR2l1bE9GWEI3WGpXQXYwZngtX2ZFc1NOQTNPWHdRZGhxeVQzOWJxRVhibWtNOEhHR1dwSXM2MUdNeVMwNUF3SjN1ZW0xSGpLWllBQ3BpTGhkRExXMlVNVE0xSkx2T01scFhuOFhsSTNfeXBEQlMzaW1PTEVFMjBnNUpIMzZrTU0?oc=5",
+      "summary": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher    Toronto Star",
+      "source": "Google News: Markets",
+      "category": "Markets",
+      "published": "2026-12-18T04:25:03+00:00"
+    },
+    {
+      "title": "Is VOO Still the Best S&P 500 ETF? A Breakdown of the Top ETFs Heading Into 2027 - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObzR1THI3Ri1ENGNOYm5QY3NOdWlCMDRSSUdiUWFod0M3N0YtUXdwUkhacEF5T04zeGRVdmtieUtiLUVDVmJmUV9zOUs3LU5CLUJrVDBjTmJOUEx2RUY1aTFlUEV2anV1WHJNSk8zdENsTXI1TGtXdXZOM0tUVmFLckUxSWF5SktUNERXaWxKbUVuUnE2bTVjZjJGLW5iUngtS1J2YVp1S3MyUTdwWk5GOUFpU045RDhiVzZfZzZGc00yVm5DazBUajBmRzEyZXJTQ2J3VHY2dXFRNlNnS0twWGFaUXVCUWpwWnAyZ2d3VVdBQXpzWVdB?oc=5",
+      "summary": "Is VOO Still the Best S&P 500 ETF? A Breakdown of the Top ETFs Heading Into 2027    The Globe and Mail",
+      "source": "Google News: Markets",
+      "category": "Markets",
+      "published": "2026-12-18T04:20:50+00:00"
+    },
+    {
+      "title": "Building Silicon Bridges: How Supply Chain Diplomacy and Trust Turn Operational Friction Into Global Strategy - GeneOnline",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPT2JIZ0pZd3dxcGVpUnowRnhoYkdyWWpRQlZuQmJyQ0ZSZHRSTGpaV0g1T3VFbW9vNVhoQldSb2sycWhXdTdUOThGdm9OQmJReE43cTBQNldZb3FCOHQyS3lhRFV0Z0lhUWg5UDhpOEpmbGE0NmVrbzlWa1dMUEV4c1ZwMjU4RHNuaWMxMW5LWDJBbmw3MlFza0ZkYVFvYmlQdHoxanJ3eU1WRHhidVNSWVo0NGZLZFg2RmZtdTN0RFhFeFFuZ2E0VFJCZ1J0THNLUXc?oc=5",
+      "summary": "Building Silicon Bridges: How Supply Chain Diplomacy and Trust Turn Operational Friction Into Global Strategy    GeneOnline",
+      "source": "Google News: Geopolitics & Trade",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T04:18:54+00:00"
+    },
+    {
+      "title": "Asia stocks rise tracking Wall St rally; BOJ hikes rates to 31-yr high - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTGdxVkpfbHFGbkFIdWhMZEJobnJERlhVclhDYVVGa2FrY2RNdnEwNnlwWlh2NmxZc1pZUTM1RDg4Y2Q0ZXFYZHNtWkVZckhpU2tZdVpEQkxWSlowTE91UEN0QXdIeWI4ekhzNlV6Y3NXVzNqN01OQnpZaW5fTDJzNHVmeVhNa3NjaDZJLW5DQTg5OVBJUnpxVUh6WEg3Q1haLXhJdw?oc=5",
+      "summary": "Asia stocks rise tracking Wall St rally; BOJ hikes rates to 31-yr high    Yahoo Finance",
+      "source": "Google News: Markets",
+      "category": "Markets",
+      "published": "2026-12-18T04:12:00+00:00"
+    },
+    {
+      "title": "India-US deal: Trump claims zero tariffs, $600 billion in purchases; what New Delhi has said - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQaVpJcG5kTGs1bURjYmpYSzVpcExVTzZpckl1TVJyNmVhaHdHS0cycjlzS2FWcnhnS18xUlNBeVkzTGp2XzdZc3lPWlMtaXZlbU0wTGEzUUJUVmc1ZkhKcW12VEhnaVdVLXlOaUFvLUFENFVWbC0zZF9NWWNGWWhodWpOMXNBY0tiQkhHeWdpWTAtZnRUUlhzOV9oZXpVc3JJai1zLWo3T19zTjBBYUZ5aTFIeUxHMHNfWm9RNUtBLVlVNnpuTFdBc2dicGVlWlZpZDh4a0JqRy1XdlotRnc5RTAxdjBjbV9BUFdpTWxtaF9xV2hRb2otZ2pGRFZONzdOZ0Y3aG84S0phOFUt0gGSAkFVX3lxTE5nMVdBLXAyLXNsWFhXeEFWM1JSdVZ4QlhDZTlwdVhaZVlfVlY5dzYxT0RIOEtUWDN1bURBeXhfTTdZOEE2WEIxUXMyZkxJcW56YmRYVm1VUDJzZ0pXZnNBWDBvS252QThRaVpCTWRJZ0g4VGJTRUI0RFVSbE83Mm9uV1hJanJmeUJFT0lUdllVRjZ3ZURIWElSWDFsRTg3UUhuV0NobDBPYThoRm8wWUI2c215WG1nYkpCVzFya2trZW5YMWtyNmRSdDZDLXM2VXNlXzg2QWd2MEx2S2ZrUzNkdVNSQXZNeEdaZGdkeWJqOFMtT2VrNEFCRE5yakY1RjZ5RFpKSENtY3N5TjNpMml2U0E?oc=5",
+      "summary": "India-US deal: Trump claims zero tariffs, $600 billion in purchases; what New Delhi has said    The Times of India",
+      "source": "Google News: Geopolitics & Trade",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T04:12:00+00:00"
+    },
+    {
+      "title": "If You'd Invested $1,000 in an S&P 500 ETF 10 Years Ago, You'd Have This Much Today - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdGdRcTNZLUZQZzFNMG5EZm9yUzBVVkYzd0VaLXIwUVpHQnR6SVNmM0xoTG9nbzRiTGQ3TjhZVktnV1c4bGVrV3daNmliLVl6NFR1UmRJaTN1M1gwYXR4TkdaalBPSDBZM0JjNWwzbTRXRmxqYW5xbWZLWExKa28yUnV2ZDR4Si1RTmJHS1NGUTZzVml6X3JmLWJxTkdOVVJ1T0pNalhhMnZNaUdBcW05QlBGWmFVYmFrMEhFSUsxQlJrX1Z2RkZ3VFBmWXBJUVV6Z0dJRFJwSnBEeHljNzRsdmlTLW1pRnVZUHpFdHZiUGRMQVZER0FydjhB?oc=5",
+      "summary": "If You'd Invested $1,000 in an S&P 500 ETF 10 Years Ago, You'd Have This Much Today    The Globe and Mail",
+      "source": "Google News: Markets",
+      "category": "Markets",
+      "published": "2026-12-18T04:11:14+00:00"
+    },
+    {
+      "title": "US sanctions six Cambodian and Lao firms in Dec 15 crackdown on scam centres - Nation Thailand",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FdHFRbTRvN1V4OEhjdl8yaXVmRk96bloxYUZYVGJYOEs4clM1QWFrODN0Umo2c3ZkYVhPVjh2U2tSekxCRnNPaG9rOW03ZWFkbnBVSThlUVpRUmZlbW9QSEl3?oc=5",
+      "summary": "US sanctions six Cambodian and Lao firms in Dec 15 crackdown on scam centres    Nation Thailand",
+      "source": "Google News: Geopolitics & Trade",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T04:11:00+00:00"
+    },
+    {
+      "title": "Rich TV: Four stocks to watch heading into 2027 - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ0pPUWRxLUt0ckFBaU9Mb2x5QmMzbWZKam9XZjVtNndDb25ub19RYXpwOWphdlB3a2NpZDM5ZXNyOHV6d1pFcDlhYzVtWGVSdW9qV05kLWdLMGhCVllVcjNoZFR2WTZKemV0eklVZGtxTlZ0Ri0weGlyVDJEN3diZ1FSbnJmV291djlwaV9wRm1jMXFJ?oc=5",
+      "summary": "Rich TV: Four stocks to watch heading into 2027    Yahoo Finance",
+      "source": "Google News: Markets",
+      "category": "Markets",
+      "published": "2026-12-18T04:00:00+00:00"
+    },
+    {
+      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+      "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+      "source": "CNBC Economy",
+      "category": "Global Economy",
+      "published": "2026-12-18T03:58:03+00:00"
+    },
+    {
+      "title": "Cuba strengthens defences as US military pressure mounts - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaUc2OF9pT29KTVkybi1zYkVrRGRvcVV1YXN5TW1GZ3lmbDdwbnBwUXpOOFNwZmhWdk1vZ1E5ZFZ5WFpoVnE2SXhLaS1JQzlvYzBuSWN1N1JhQWJMSWh2cVBpd3dxVGlxOWJ0UFhfZEdFYmE2Rmg3Tk1MVTdCLUR2Rk14SF9Wd2VmM0J4dElTaWdXYy1ueUZnZWhzWW5tenfSAaQBQVVfeXFMTnpvOXV3TkdsU3J4OHY1M3BweVpWSkNJZmZHR3ZSekNMSnZxancxdDkySl8yUWRuLTduTUN4R09YX1NXNEZCSEZZbUg0RDJsUkVPOTFka1lXd1F6WnViS0lhb1V6QTJsS19rTTI5RE8tbmxhOGtDX1NvYlhnS1RfOGF0TEZ4d25vNW14d2ctdkUtNGxtdEhiSEtzRzdJRVI3M043MHU?oc=5",
+      "summary": "Cuba strengthens defences as US military pressure mounts    Al Jazeera High-level military planning is underway for a potential US operation in Cuba, sources say    CNN Some Cuba leaders have asked U.S. for help to leave country: U.S. official    CTV News Cuba boosts military defences as it reports intensified US surveillance flights    The Guardian Cuban leaders asked about 'safe passage' into…",
+      "source": "Google News: World",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T03:50:08+00:00"
+    },
+    {
+      "title": "US warns three African countries of sanctions over strategic partnership with Iran - Iran International",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00VVdhZnBUSnhGWk5SWmhVeC1uYWFXQllFUHVQS0xnZzNpTlVNSlFlOW52RklzUThHSFBnUks5ZXNWLUp0TnI3bmc1OUFJVVkwZUE?oc=5",
+      "summary": "US warns three African countries of sanctions over strategic partnership with Iran    Iran International",
+      "source": "Google News: Geopolitics & Trade",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T03:49:39+00:00"
+    },
+    {
+      "title": "Russia hikes crude exports despite sanctions; little change in G7 tankers’ share - Cyprus Shipping News",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcVRmYk5DeHdoY2pScF96YUdoX1U1aHVjRGRackhWQU9icE9paGQ2aV90SzZtekplWWw4WVhBTXlFN0FacEhzeFBSQWdiZnBycGFCMWdodE03NGVJa05QalBPbklvUF9IeS1odjRrd1Nzd0JnWEtZZmdFbFQtbnZ5YkhlbGZMM3RnQnNZZjRRZ01ycDJJQW1NQVdOejEyZG8yek5ZQlEyOTd2Q2FDTjNxWmFVTEVaZGlfNU9jOG93?oc=5",
+      "summary": "Russia hikes crude exports despite sanctions; little change in G7 tankers’ share    Cyprus Shipping News",
+      "source": "Google News: Geopolitics & Trade",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T03:46:42+00:00"
+    },
+    {
+      "title": "3 Japanese Bank Stocks Investors Are Watching As Rates Rise - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRGEtdTBWbUg3aUJqTXM5LUN6RlhPMEdETTlCSHJVWWxyRVdjUzBieFF6UUVCNDZYVEFuS0lBaVYyR3plamhvQkVmMks5MGZxcTBDWGhnVnZMVEtZNUp2aXRYb3JRc2xsMUNROEZDQk5EUHRvV1NQU3dQcEYycmI2dWZISkRKQndwQWxYZlNpOWQxcVZlS0YwT1c2eHFYQQ?oc=5",
+      "summary": "3 Japanese Bank Stocks Investors Are Watching As Rates Rise    Yahoo Finance",
+      "source": "Google News: Markets",
+      "category": "Markets",
+      "published": "2026-12-18T03:20:00+00:00"
+    },
+    {
+      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+      "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+      "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+      "source": "BBC World",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T03:13:59+00:00"
+    },
+    {
+      "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+      "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+      "summary": "Revenue drops again, with particular weakness in Greater China.",
+      "source": "MarketWatch Top Stories",
+      "category": "Markets",
+      "published": "2026-12-18T02:46:00+00:00"
+    },
+    {
       "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
       "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
       "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
       "source": "BBC World",
       "category": "World & Geopolitics",
-      "published": "2026-12-18T00:42:48+00:00"
+      "published": "2026-12-18T02:38:57+00:00"
     },
     {
-      "title": "SIN, health-care numbers breached in cyberattack on Alberta government - Global News",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR3ROOTZDMURQTWViMzA1TjZZZXdiUTNvT0FmVW0zQ01HdExUQ3ZEM1dpQzJCUGRraGRmaHVQZXNVN0FMb1h3VFFYRGt5dUJ2VFhjRUVfMVlqdkZaRThfTlFvOFJuMzFFTjAyNkE0N3hudUtEOVN6akZsd0tuLXZGOVFFQnI5QQ?oc=5",
-      "summary": "SIN, health-care numbers breached in cyberattack on Alberta government    Global News Health-care numbers, addresses, SINs: here’s what hackers got in Alberta’s cyberattack    CBC Some personal info accessed in Alberta government cybersecurity breach    Global News Albertans’ SINs, health care numbers accessed by criminal group, government says    The Globe and Mail Social insurance, health-care…",
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+      "source": "BBC Business",
+      "category": "Global Economy",
+      "published": "2026-12-18T02:13:28+00:00"
+    },
+    {
+      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+      "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+      "source": "BBC World",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T02:02:10+00:00"
+    },
+    {
+      "title": "New Active Living Centre in Vernon features 10 EV chargers - Castanet",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPODQ4VXp0VE00S3ZHaUYxT2ZRVUlMNFkwUVJPUXkxQVl6Zm1LWGxVNWRScF9uUmpTUGNpR25nUkRiS0lvZG51NExmOXVHNEt0Y2ZLekxJbzZRYWkwb1B0eEMzUTBoTktxODg5cFZ5UC16dGlabFFnQ0o0dGZoajlqYl9pYU5maU1oVnItOC05ZkFINmllcjRHUXh0cDBTb3prb2RhXw?oc=5",
+      "summary": "New Active Living Centre in Vernon features 10 EV chargers    Castanet",
       "source": "Google News: Business",
       "category": "Global Economy",
-      "published": "2026-12-18T00:41:53+00:00"
+      "published": "2026-12-18T02:00:00+00:00"
+    },
+    {
+      "title": "Elizabeth Holmes says she should be released from prison, alleges prosecutors concealed evidence - CNN",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON2RWSEN2RFRpeVowODhzYWhlMmRtX2cyVmJrMzVUelF0ajF4SVlDY3dJT19STGVrS3BXM2o3LU9od2JPYW5LQmJhTjA3TE5oa25hR3Z2aVd2YU9yU2p5SEFNbVAtWVFkbUpQQnowcFhQM0tfTmNMY3pjMnlDMUJ2UjZ3RDg?oc=5",
+      "summary": "Elizabeth Holmes says she should be released from prison, alleges prosecutors concealed evidence    CNN Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence    The Guardian Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction    The New York Times Elizabeth Holmes seeks prison release by alleging the jury didn’t see everything related to her case…",
+      "source": "Google News: Business",
+      "category": "Global Economy",
+      "published": "2026-12-18T01:51:00+00:00"
+    },
+    {
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "summary": "“I cannot get my head around spending.”",
+      "source": "MarketWatch Top Stories",
+      "category": "Markets",
+      "published": "2026-12-18T01:45:00+00:00"
+    },
+    {
+      "title": "South Bow to acquire 50 per cent interest in Alberta pipeline from PetroChina - Castanet",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONl9qTlB1VWdNV3VCYzV5YldxMUhMN2toandYSC1JQ3o2OUZ3dVNZWkhvY2otX2c4dUVFYmxrUmwxcDY0Q2t6Rmc0OURQbEZtWjRmWDRidk5ZR2pRdmNXNGpKVnhNd2swa0RkWGtoQ1hDVlBTTk1ES0RiQjR2cE1yMEYtMHhUUTQ3d0w2MjdJYTROOUdJUXlLdDd1QzZ1WUVuQUhkY2lhY1Y2Q1dOM3hMcW9jd3JhNURYdi1QMXhjNA?oc=5",
+      "summary": "South Bow to acquire 50 per cent interest in Alberta pipeline from PetroChina    Castanet See more headlines & perspectives on Google News",
+      "source": "Google News: Business",
+      "category": "Global Economy",
+      "published": "2026-12-18T01:32:00+00:00"
+    },
+    {
+      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+      "link": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+      "summary": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
+      "source": "BBC World",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T01:30:09+00:00"
+    },
+    {
+      "title": "Quebecor CEO meets with Telus shareholders in a bid to gather support for takeover proposal",
+      "link": "https://www.theglobeandmail.com/business/article-quebecor-ceo-telus-shareholders-peladeau-takeover-proposal/",
+      "summary": "Pierre Karl Péladeau didn’t rule out a hostile takeover, saying the next steps will ‘depend on where the situation is bringing us’",
+      "source": "Globe and Mail Business",
+      "category": "Markets",
+      "published": "2026-12-18T01:28:06+00:00"
+    },
+    {
+      "title": "Bank of Canada raises interest rates again as Canadians face higher borrowing costs - NOW Toronto",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONzdyWlZJM0h1a0Vzbms4ODNRakRMc2xqY1o3TURjN0VjUXFERERCSDdSdzZzLXJ3TWxFYWhEZDZab0NrZElzaDlsbGhDSVppRVIxZEVFaFR3dTFiNkZoY0dQd3NhNG9DQUxmOVFYV2xqLWFfMERVTERqdlpJTU1LU0dXYUZibEFUQWtzT3pWcUItSlh6bTZvZQ?oc=5",
+      "summary": "Bank of Canada raises interest rates again as Canadians face higher borrowing costs    NOW Toronto",
+      "source": "Google News: Canada Economy",
+      "category": "Canadian Economy",
+      "published": "2026-12-18T01:08:11+00:00"
+    },
+    {
+      "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+      "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+      "summary": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
+      "source": "MarketWatch Top Stories",
+      "category": "Markets",
+      "published": "2026-12-18T01:07:00+00:00"
+    },
+    {
+      "title": "Ukraine war briefing: Russia to roll out more AI on battlefield, Putin says - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXhscHoyV2kxNXVNSzFWN25zc1VMeFpVVHZWMGFBQmxBLVBUb1Q4WHB6aTFuZWxDbTBYUm5ZbGlUUEhuRWU2NFpYVzc5cXhkRkZ6RGItclpNd3lMeHFQN2xmQmJBZE1paWdPQlJ4ZEY3amQyUllTcWVfUzBMcUEzVTFpcTM3VWMtd2hhZjlIaEV0b2Q3UXQ3dkFsZGt1Z29zMEJWcnVwdUxqR2V0YVpVcA?oc=5",
+      "summary": "Ukraine war briefing: Russia to roll out more AI on battlefield, Putin says    The Guardian Putin Orders Military Infrastructure Expansion Near NATO Borders    The Moscow Times Putin Reiterates Nuclear Warning, Says Ukraine War Not an Invasion at G20    Yahoo News Canada",
+      "source": "Google News: World",
+      "category": "World & Geopolitics",
+      "published": "2026-12-18T00:49:00+00:00"
+    },
+    {
+      "title": "US to ban Chinese car sales until at least 2042 if Trump signs bill into law - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU21RTjQ5RkhIRk1vWjRXcUJYWmZtV1BJS2RzNVFHSU82U1Jyd3dXS082QUpFQVJQdUpJczRnbmRQOXdxTVMzRXp2bGVrYjRYZjRZY0Jsc3BCT3JJaGpCUXctazFIbVVPOWtQZTVLUjd3TnRvQVBCbWxWRUZSWjZKcUdOX0dNUllIajM3cXh6cnFWQmZSNHE0U3Iya094aGRRbE5IMEV5YzZlVk1qU3ZGMW5OUmc3N2Fzbkh3VA?oc=5",
+      "summary": "US to ban Chinese car sales until at least 2042 if Trump signs bill into law    The Guardian US lawmakers vote to ban Chinese vehicle sales until 2042    BBC Ban on Chinese cars makes US auto market envy of the world    Reuters Congress passes bill that could bar Chinese EVs entering U.S. from Canada    The Globe and Mail US House votes to approve Chinese car ban, sends to Trump    Yahoo! Finance…",
+      "source": "Google News: Business",
+      "category": "Global Economy",
+      "published": "2026-12-18T00:47:00+00:00"
     },
     {
       "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
@@ -34,52 +794,12 @@
       "published": "2026-12-18T00:34:48+00:00"
     },
     {
-      "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
-      "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
-      "summary": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
-      "source": "MarketWatch Top Stories",
-      "category": "Markets",
-      "published": "2026-12-18T00:34:00+00:00"
-    },
-    {
-      "title": "Japan core inflation hits one-year high, but the BoJ's underlying gauge hasn't moved - investingLive",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVWVkeXJMZGNtSkhULVMtNVc1WmJBMnpFX3hpUWV5a2xrQjlLczY0Y2lla3VrN1ZTNHBlRmpUdXhGMTR5cTVpQWd4MmktQW9jMzRncTM2VmxJZHE1R2lZNnlIWjd2TFNJZkZWbmdUa1BoeURvOG9OVTE2cFY3SGo0bGNzWVlMZnEyUzlISGUxTUVTdEIwbXpRSXZNTl80TmRuVHBfR1k1bzB2M3RnemNLX2tST2lyWlBseUtwSU9mVjFTdw?oc=5",
-      "summary": "Japan core inflation hits one-year high, but the BoJ's underlying gauge hasn't moved    investingLive",
-      "source": "Google News: Global Economy",
-      "category": "Global Economy",
-      "published": "2026-12-18T00:33:22+00:00"
-    },
-    {
-      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
       "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "source": "BBC World",
-      "category": "World & Geopolitics",
+      "source": "BBC Business",
+      "category": "Global Economy",
       "published": "2026-12-18T00:32:48+00:00"
-    },
-    {
-      "title": "Financing Supply Chain Security for Next-Generation Energy Technologies: New York Climate Week Roundtable Summary - CGEP",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOc2xRN1dGZ2dYdjJhY2RMTnYzWGd4VXZzRUUySUhBSzhnU0ZGMkRvS1c1WEFtOE5VbUVRakh0dzRBMDBwZkt4dkU0bU92bDUxMmtxTWMybjRUd0hWY1dWckI0RWJfYzRzUExFcFZEV3dvMG9NazdOb2NCbEJ6LWxhRkV5aTZ2N1ZZMVNSNWJBOVBZRTdwWXdQaGR1Y2Ffakk0ZVIzWHM1Q2hoT0RsbW9TcVZWeFZ2bzdXZlk1XzgtYVNJRFNyeGg4akg4R0FUVzRfbFFDelo4Y01CRkI0Mm1reXJCWG9SdjRFNm5PY3hGdjF0QUk2N3JN?oc=5",
-      "summary": "Financing Supply Chain Security for Next-Generation Energy Technologies: New York Climate Week Roundtable Summary    CGEP",
-      "source": "Google News: Geopolitics & Trade",
-      "category": "World & Geopolitics",
-      "published": "2026-12-18T00:30:11+00:00"
-    },
-    {
-      "title": "U.S. judge sentences Richard Glossip to time served and probation in 1997 motel killing - CTV News",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVlNIVFdER1Y5aGFqZXJNSnVBeDU3T2hmSkxWeWpiZHBnN2RhcW02NFR0ME1xX2ZVSllnbEIwU0tOUVRQQ2pLcl9pdVdqRFhiX1ZEWkU5WGFIRDZfd0x5SjdhRE4xa3FvUzNxNWI4V1FkbjYyT0E1bVZzTUhPNTUxbkd6MWJEUVpOVUMzYzZMclZwMnhoNmxrcmlKQk1xUXA5MGJlcE04S1BMTzBBcXdwRURoRzZpV2l4NzEwRk5fMHA?oc=5",
-      "summary": "U.S. judge sentences Richard Glossip to time served and probation in 1997 motel killing    CTV News Oklahoma man who was on the brink of execution 3 times back in court for pivotal hearing    CBS News Richard Glossip sentenced to time served after spending nearly 30 years on death row    CNN Man who narrowly avoided execution 3 times can remain free: Judge    USA Today Former death row prisoner…",
-      "source": "Google News: World",
-      "category": "World & Geopolitics",
-      "published": "2026-12-18T00:28:00+00:00"
-    },
-    {
-      "title": "What IAMGOLD (TSX:IMG)'s Mine Life Extension Means For Shareholders - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdDRnNFhVTUpTTlBCT28wMU52aUVkQi1lbnBkekV3UkRRcVR5aENrcUJLQWM0ZTZDN2s2bUhkVnZWTTdmQ05iNUFDVzFWak1KeDJ3NlltRG5pT0Q4cnB3X0oyMzVjbFlKMFpWeWI0T0FlblhlNUF5X3l2NU96bjU2T1p2NXo4X2F3NmlwS3I2WHdlUzVs?oc=5",
-      "summary": "What IAMGOLD (TSX:IMG)'s Mine Life Extension Means For Shareholders    Yahoo Finance",
-      "source": "Google News: Markets",
-      "category": "Markets",
-      "published": "2026-12-18T00:18:00+00:00"
     },
     {
       "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
@@ -90,20 +810,20 @@
       "published": "2026-12-18T00:17:57+00:00"
     },
     {
-      "title": "Japan’s core inflation accelerates in Nov, reinforcing BOJ rate hike By Investing.com - Investing.com Canada",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVEJBZEcxNmM2OVFRR0tyOGdGeWJmZ0pfUGxvTDNaWEZrZk1ZTGZoaUJHMDF6dDBnWmtnZkxzOU1nRks1S1RsTlNSd25aSlhQek50UVdSVFd4TDlhc2p5XzNMR0ZjdlE0UnB4WVQxVmc1RDh6Rnp6aWZHN29WdkpZdjJTMU4wMnNHd3pYc3gzY3E2ZEU3U1pVSXdmQUo5SnhGcFVsUW5CcDFuMVhkOXNMYTI1MFdHck9IZWdPTHZsaXNYdw?oc=5",
-      "summary": "Japan’s core inflation accelerates in Nov, reinforcing BOJ rate hike By Investing.com    Investing.com Canada",
-      "source": "Google News: Global Economy",
+      "title": "B.C. appoints new chief provincial court judge starting in January - Castanet",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaUxIYnM5WjVhendkNDFZeVlTMVJudWUzbGgzdU9uc01mWTdFQ3l4RENyaV8zT3BnTm9SejJCMXl5S0FHS01NckQ5UmpWWGtoa1ZsN3U2bkVuZzlxeDRBUXI2SXZOUkhyWHYza2JBWm5XcmoxVHQxNDdoTTNraFcwcUdGN1V0MUU1ZUc3d2lMSmFnZ2lKSEM2Zzkyb1BFeHpOMFJXWkQ1V0s?oc=5",
+      "summary": "B.C. appoints new chief provincial court judge starting in January    Castanet",
+      "source": "Google News: Business",
       "category": "Global Economy",
-      "published": "2026-12-18T00:15:21+00:00"
+      "published": "2026-12-18T00:13:00+00:00"
     },
     {
-      "title": "President Trump could delay 50% tariffs on Canadian vehicles, US ambassador says - Chicago Tribune",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pblhlRVdlS2lxcjRLUTFrT2hudUNHR2NpZWltNGpaSjJoY19aUFVHeFM0X1dDU2Q5Tk9LSTMyWlQ3UW1laHNweVBuRkFjYmJsTFZYRVlldEZmOXVsbmE5Z25HaldFLWdXc3ZTZUdMeG8zWG9ha3E0SlFrUmJGUQ?oc=5",
-      "summary": "President Trump could delay 50% tariffs on Canadian vehicles, US ambassador says    Chicago Tribune",
-      "source": "Google News: Geopolitics & Trade",
+      "title": "Former death row prisoner Richard Glossip sentenced to time served and probation - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN0tma0FUU3l2enBXTF9WdmtrOHVtaXhMRjFrclh2WUVkTFdhaDBtazJmTTNjTmhkNG1PeVgyWnAzbi1rUkhYQmluYm9UT1VoMkx0VWxZQ3k1UnRfd1BZaWdKQjBMZk5XdHZNWmVuUmxybmZqOFA1Q2RnUWprMlpnekJwQ2lJU0dQV2NzQ1o0N1dHQlloek9oMXRlbw?oc=5",
+      "summary": "Former death row prisoner Richard Glossip sentenced to time served and probation    The Guardian U.S. judge sentences Richard Glossip to time served and probation in 1997 motel killing    CTV News Richard Glossip sentenced to time served, plus probation, and won't return to prison    The Oklahoman Ex-Death Row Inmate Richard Glossip ‘Finally Free’ After Spending Nearly 30 Years Behind Bars   …",
+      "source": "Google News: World",
       "category": "World & Geopolitics",
-      "published": "2026-12-18T00:05:22+00:00"
+      "published": "2026-12-18T00:09:44+00:00"
     },
     {
       "title": "Amazon versus Walmart – the race for faster delivery",
@@ -122,14 +842,6 @@
       "published": "2026-12-18T00:01:55+00:00"
     },
     {
-      "title": "Irish central bank hikes 2027 inflation forecast to 3.8% - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdHVYZnJLMWtIbW1oWUcza3BIQnBhSU5vUTdob0JWSzNoMHFyQzh0dkRWTGplN3RrT2Zlb2I2bUNnY19nWkx1TkU4TlJ0Q05WY044YWpsa2lRMHJ4MEFkVjBTRTRwYXBLcTJqM0hfSFFfb2R3SFpDRWhKX2NFRms3YkVZMmpTLVFoODVGZTRDLWJfZ0ItbDdhMDBuQmE4cDlmOUZFV0VuMVhqc1Yzb2xaNUhlUWx6SFQ2Z3R4MlREM2x6MUU?oc=5",
-      "summary": "Irish central bank hikes 2027 inflation forecast to 3.8%    TradingView",
-      "source": "Google News: Global Economy",
-      "category": "Global Economy",
-      "published": "2026-12-18T00:01:00+00:00"
-    },
-    {
       "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
       "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
       "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
@@ -138,76 +850,20 @@
       "published": "2026-12-18T00:00:00+00:00"
     },
     {
-      "title": "Should You Buy Cannabis Stocks Before 2027? Here's My Honest Take. - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNakFBT1JMVUZaTXBpU1pab3B6eGJ1UXNEQzgwSDZWRHJXQ21ObnpJX3lOZkRQbEZwU1ljUjlEZEkwd3NCbGtlTVczVTFfR0UzSVFSbUlrU3YtZDhVREhmb28xOXVMQkxNRWxhU2xzTExNazg4cGlpUnpkQ01uMXpYbHpma3pTdi1MSTVtZkZYSWd0UVljVUdKOGNpQ2ltVXZaRjJQMWRObWROVVRsZHVoY3NvRHVvSXB2SFZXN0NQLUJMUXJJUXRrTmpad0h5ZlE0MWtFLUpVOG44cGJrUlBhYmJ3?oc=5",
-      "summary": "Should You Buy Cannabis Stocks Before 2027? Here's My Honest Take.    The Globe and Mail",
-      "source": "Google News: Markets",
-      "category": "Markets",
-      "published": "2026-12-17T23:58:25+00:00"
+      "title": "British Columbia Cancels Massey Tunnel Plan and Chooses Bridge - gadget.qoo10.co.id",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ0JjdG80SFpVdVZHNV9VejYwVkFQWUVFWGt3YzNnbHkwbTFrb0dpRzNydWxtc3BvXzJlTEV3WERSOFJzSEI3Skp1MDRscjV5S3U5VUg2RWFRRE5xZ0tMRWpzcS1uR3lOMnRTb0RDdFdrVmMweW9WQmstWjdNZVg1cjhseVViMmpXTFNpblVwdmxnSGpnVFlLdS13?oc=5",
+      "summary": "British Columbia Cancels Massey Tunnel Plan and Chooses Bridge    gadget.qoo10.co.id",
+      "source": "Google News: BC Economy",
+      "category": "BC & Victoria",
+      "published": "2026-12-17T23:47:31+00:00"
     },
     {
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "source": "BBC World",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T23:57:19+00:00"
-    },
-    {
-      "title": "South Korea's central bank faces relocation push as Japan passes food tax cut ahead of expected rate rise - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQYW5wajUwX2hia1h1dXAzV3otTXJpNDRZMWRoNWtNMFJtajJIYkI1eUhOYXdnYmxtYkZRZl9ISnFMeTFvSERTel9ObUROTzc1SWxmR0RSXzRteXpFRGhIcFRTeWF1b0xNd2tCMkxNbmZqRWxsX29ianhDX2RjTzR4QVMySHAtV19LblNoaFZTendlOEM3bTctTF8waE1wUHo1N1ZwZHhORGg0dE5JSXBnLWdLeXY5WjFhVGQ0UzJfN0V2ZWNSUzZsZGtvalhUWS02TF8yUGxlQnlxSEJCMndLNEhIYjZRWFdJeTgzYlRCR004Tkw3?oc=5",
-      "summary": "South Korea's central bank faces relocation push as Japan passes food tax cut ahead of expected rate rise    TradingView",
-      "source": "Google News: Global Economy",
+      "title": "Medicine Hat-based drone company doubling in size with new defence partnership - CBC",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV0NxdTRDNTRaNG1KeUZFWmVQYTVmQ3NmNGV6bFd0dEZRVEQxNFppTWJSVVpBRkRTTDI2bVp1VzF6VWtCZVZOekNDMTY0S0pfR29ZcHZ3bi0zaXN0SGc1U0I3LXBhR2hrQTlLY2hIYWxlS3FoeUtWcDdUc09lSHR5T3U4ZUlITjdfWDlhTi1ib3IwUDdmcmc?oc=5",
+      "summary": "Medicine Hat-based drone company doubling in size with new defence partnership    CBC Province offers $821K for local aerospace expansion    The Spec Landing Zones Canada receives $820K in provincial funding; creates 40 jobs in Medicine Hat    CHAT News Today Alberta provides $820K to Medicine Hat drone manufacturer in bid to boost aerospace industry    CTV News Alberta invests in Medicine Hat…",
+      "source": "Google News: Business",
       "category": "Global Economy",
-      "published": "2026-12-17T23:49:10+00:00"
-    },
-    {
-      "title": "Behind China's renewed push to turn geopolitical turmoil into yuan gains - Bradenton Herald",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xdkJzMkU1OEdUTnVHWF82OTFFOXdtUHFwemJVZC03c2FmRUQzTGVSTDFYM01iNVdYS2VCV0tvUWQxTkdsSy1RcW1kZlpFZlk0TzBaUk5jenZTR0RfeG1NbExfSkVUVDBFVUNQcnNB?oc=5",
-      "summary": "Behind China's renewed push to turn geopolitical turmoil into yuan gains    Bradenton Herald",
-      "source": "Google News: Geopolitics & Trade",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T23:46:06+00:00"
-    },
-    {
-      "title": "Wall Street stocks stage partial rebound after AI-led rout - AFP.com",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1OZkd0ZVZSQ1djakFZQ2xBTTlxUlFFRjVNazl5OVFMQUxSSXNDNWNRT1haMUt4MFBqMTNnZzgzTC1jbG5mV0FHdGNSSQ?oc=5",
-      "summary": "Wall Street stocks stage partial rebound after AI-led rout    AFP.com",
-      "source": "Google News: Markets",
-      "category": "Markets",
-      "published": "2026-12-17T23:42:58+00:00"
-    },
-    {
-      "title": "Japan’s Inflation Picks Up on Electricity Costs Ahead of BOJ - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZW1MZG5TX3M5Z1RQZllwMmVvTGl5NFd5c196Snc2dGliMmhMZ2xDLTNQU19oNkhWb21yb3lGSm1pMDVZNG9FYk1FdzE3NVZCbGZQS0NBTHpWQWVRNVNwQVNPTHFQVXl0dTJQa2laV254LVZVdmF3WGdxT25LVWhxM2ZHczhka2hpUFo3ZHVIWmpZVjJUWEVhM1Rfd3VWZDFxU0hScE9aS2w5ZkNCMHFnaQ?oc=5",
-      "summary": "Japan’s Inflation Picks Up on Electricity Costs Ahead of BOJ    Bloomberg.com",
-      "source": "Google News: Global Economy",
-      "category": "Global Economy",
-      "published": "2026-12-17T23:41:13+00:00"
-    },
-    {
-      "title": "IMF Completes First Review of Bolivia's 36-Month Loan Program - Mirage News",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON0lBZGxXWGtodVhyS2J0QjQza21HQUNBVXB3dzhVR0FzUWl1LUdNTzkxSzNhZjRVUUxWNEV4RmotUkVTdmlxWU5jc3lJUDVnYVN3elFSSUt5SWgwdC1UUnQ0UEkzU2FZVmd6aEx2enQzYUlzWnBxYmFHNlA4Z2ZMYmZpckxTOEZnMS1v?oc=5",
-      "summary": "IMF Completes First Review of Bolivia's 36-Month Loan Program    Mirage News",
-      "source": "Google News: Global Economy",
-      "category": "Global Economy",
-      "published": "2026-12-17T23:40:00+00:00"
-    },
-    {
-      "title": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObnRQbUpsWHdQeVJfQ0NXSjlxZmsweHJTSXVZREV0Ym12RXpfMTUyd0Zvcktlc3VVcmMtcDFhWHJvcVl3dExMN1N3MENLSW9taWFzZEg4ZDd5eEVjRlREbUY1N1FVaXZhbjdmQjNoZkd6eV9rZ1F6T2x2c1VqRGo0cGdRVWJYVFhtRXJ3RUhBLTNzbmEtOXpFSkhHRjlPRm1KazRvMdIBqgFBVV95cUxPS0FzNG1ET2Izd3pGVEdsbm40Y3NQa3ZmVDZCTTZXdDdYektNVVg2bnVWUWRvMkhSVDBzUUJKTkdYTUxNcHg2QWZ1dmpoVnVmYTBlR2FubXBGYVppMUlTczFuOTd5bkgzMUFCU08tVjJVNFN5LTBkODZDNlFIdXhQbUZpOHZxWnU5NEt3bHhWRFA0dV9QX3drUlJzVVNZRHEya2s2bVV3S0g5Zw?oc=5",
-      "summary": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up    CNBC",
-      "source": "Google News: Markets",
-      "category": "Markets",
-      "published": "2026-12-17T23:38:41+00:00"
-    },
-    {
-      "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UYUJXT1l2bE9HMk1WbHNIaTA1cHJRUEVvMzJ5TlBfUTd5ckFaUkk2MkFjcDlDY3BVVnZtM0lVYVBKa3VzUFVSZWRjcGhfSDVXRWU3Q0swcU1fNF9uNHZudnJpRHFiTUVVclI5ZUV2eERvTWtjVGFqbk9Ta9IBgAFBVV95cUxPeEVrd3VTUmhscVJpYnkxVHdXYm5HVDlQWF9pMlpwSERJSi1hNFFsOXl0UVBMVDdUNWdpUnh1RTRxaXZTNlpNWnV0SVRWNmxvZnNQQ3RNTV9XS2ppNWJWRXhuTmJ3X0ZLMWQ3MjRJMFFBTkVRM2hPb3owREVXbXZ4Yg?oc=5",
-      "summary": "Japan core inflation surges to highest in a year as markets brace for BOJ decision    CNBC",
-      "source": "Google News: Global Economy",
-      "category": "Global Economy",
-      "published": "2026-12-17T23:38:20+00:00"
+      "published": "2026-12-17T23:35:20+00:00"
     },
     {
       "title": "B.C. scraps new Massey Tunnel in favour of Fraser River bridge - Times Colonist",
@@ -216,14 +872,6 @@
       "source": "Google News: Victoria BC",
       "category": "BC & Victoria",
       "published": "2026-12-17T23:35:05+00:00"
-    },
-    {
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "summary": "“I cannot get my head around spending.”",
-      "source": "MarketWatch Top Stories",
-      "category": "Markets",
-      "published": "2026-12-17T23:30:00+00:00"
     },
     {
       "title": "Where was Final Destination filmed? - The Worldwide Guide To Movie Locations",
@@ -242,6 +890,14 @@
       "published": "2026-12-17T23:22:33+00:00"
     },
     {
+      "title": "Air Tindi sold by private equity firm to major Canadian aviation group - Cabin Radio",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYUVTdWRpWFdFM2E2b2Y3YnpNd2xtMWFQSHZEWUJqUHcxMWFBVnAyZDVfS0FiRFl6MlhvTEVlOW0tU2J0bnlvZnZOQk9xYTBkOUJVSXI3U1Z4TWVjWEVvQUdiRlBzNEFMMGlpQTJNSmhwOWZRUkxJdC1DSzlPVnRZVVQ3UTdrdkRMOFljWHVyZHptb21lNl9TMFlWV3ZoWGtDWWFtMThLUWtqV3d6ZEJ1aXJWbW14X0VIR0hadFV3?oc=5",
+      "summary": "Air Tindi sold by private equity firm to major Canadian aviation group    Cabin Radio Chorus Aviation agrees to acquire Air Tindi and other assets from Clairvest Group    Yahoo! Finance Canada Clairvest Agrees to Sell Air Tindi and Discovery Mining Services to Chorus Aviation    The Spec Chorus Aviation announces agreement to acquire Air Tindi and Discovery Mining Services for $149 million   …",
+      "source": "Google News: Business",
+      "category": "Global Economy",
+      "published": "2026-12-17T23:22:16+00:00"
+    },
+    {
       "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
       "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
       "summary": "“He’s promised to pay me back in full by the end of March.”",
@@ -250,52 +906,12 @@
       "published": "2026-12-17T23:18:00+00:00"
     },
     {
-      "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUWdnbXptNkNlTTh4T3NBUWRVajBVU2NNcWxLa3ZSbm93OHdDWDJxWTIzV3ZCYW1TWkpYS2oyQkVybGl3ZzFwRldDTGtKNU9fdF96OFFOWkZvTUZXc2N4SG9HWFg1T1YyNk0wRWd1elV5Y0JXQU5JY1kzaFZ2QUNrRWl1empvYmtVZURPX2J1aGRoUlVHMjRlQU9WY2NULWlF0gGmAUFVX3lxTE1yVDgxNzdmN3NxX3pJY0Jveno4Nm9nbkhGS3d6UTQ4NW9ZYU12T3BZQXhSeG90NkZxb2E2WUVTakh6akFiMVUxSUxvb3E3cU1qSVVra0dzM1R0YzlNV0ZHZ3ljbEZqa2N1NUQtR3FPUUFtRkQ1LUEtamFlY3ZlcV82NVczamhPSUpHei0xaU5WZkpNRGltdUdEUDVOeXBhNVFUVll5NWc?oc=5",
-      "summary": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared    CNBC",
-      "source": "Google News: Markets",
-      "category": "Markets",
-      "published": "2026-12-17T23:15:50+00:00"
-    },
-    {
-      "title": "Watch AI Rally Accelerates as Chip Stocks Stage Historic Comeback - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWnA0VnB5QkV5eFpwQ1NWbEtSbVZwVXdHQ0tVd3h6VE9DTUg1RVNrMmlnakZ1R0xfcjJsdlRsRklWdTVqWUZLWS1aQ1hTMEJVOHRtd3d6Z2QyUVhZOHd6MGYzRmVVU184ZHR1a0xqN2VQMXRTUlBaeF9zTmxjYVFYcw?oc=5",
-      "summary": "Watch AI Rally Accelerates as Chip Stocks Stage Historic Comeback    Bloomberg.com",
-      "source": "Google News: Markets",
-      "category": "Markets",
-      "published": "2026-12-17T23:15:06+00:00"
-    },
-    {
-      "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next. - MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb0xIU2FGSWR2b2NfVktJTlA5WWtfVFlWUmFiRFpxVi1yQ0VaaTlvNmhQZk1BdnBfd01wZk5jQUJqOFhMek5xT18zS2M3Qi10STJlZjZUWlpUZDhsOExHRFlPR0hBMmthdm9fbEE2b2lRS2pPTVJ1VWtqaWl2cUFNT0o2SVFnaW9Ta1VCalE2cHo4cURHdlR6d2dOTXJPTGtURUgzTDM2LUMzNTJqQzJXSXIzc01TR2ZROUVOZ3lMRGZvX3g1amc?oc=5",
-      "summary": "Chip stocks just entered a new bull market. Here’s what history says could happen next.    MarketWatch",
-      "source": "Google News: Markets",
+      "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
+      "link": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
+      "summary": "A major semiconductor index has seen muted performance, on average, in the weeks and months after exiting a bear market, while averaging more notable gains within a year.",
+      "source": "MarketWatch Top Stories",
       "category": "Markets",
       "published": "2026-12-17T23:11:00+00:00"
-    },
-    {
-      "title": "Opposition Calls For Reconsideration Of Additional Sanctions Against Councillor Ian Bell - Radio Jamaica News Online",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSVJzME9hNklQdGgtVXpIaEpsdkI4clgzdjQxUWVVZFFLeF9JdjZxY1dIZm9FWWI3ZEpxWkRpSmIxN3R1Z1p1aTBRanpfal84eE9QU0ZXNFlsdjBsWUpLT3lMeFIxMUlOOGxJcWgwcHFOTGRzektlVFlxTmFUUFFjNTdwOGdBbWJ1VHA3d2o4eGtUM2FvenFibGJfdVFXNVJFUldZb2RNcC1UUkE1YnJaa241TUd5NTNKVDRSRmZZa21LTUlGYkszWA?oc=5",
-      "summary": "Opposition Calls For Reconsideration Of Additional Sanctions Against Councillor Ian Bell    Radio Jamaica News Online",
-      "source": "Google News: Geopolitics & Trade",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T23:10:51+00:00"
-    },
-    {
-      "title": "Several outbreaks reported by Interior Health in the Okanagan - Castanet",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb0RPbkJlSVkwRFdrUngyaUF3S2xrcWZqUFZCaUlNckdwMG56NjJMc0dvc1BJVXhvNlNkRHZDMVlyV1ltYTRyM1I2R09Hd2w2bGd3aUlmeGNRV3duS2VpM2xVNzNlS3c3NEZRZld1T2cxM0czV0tRTzRfUFJSVWQyaUJybGY4U25xbzlURkhneFNvNUZVM0dTVzAwSTB1LVJ0Rl9XRi1kWDQ?oc=5",
-      "summary": "Several outbreaks reported by Interior Health in the Okanagan    Castanet",
-      "source": "Google News: Business",
-      "category": "Global Economy",
-      "published": "2026-12-17T23:09:02+00:00"
-    },
-    {
-      "title": "ECB lifts interest rates again amid 'persistent' energy shock - AFP.com",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mQmRDUm5yeHk5MnppZzgxSUhGOG5fa1ZvM2Vob3VzdHpWUmFOUlpyRmRIQ2NGdlo1cEg3bFZKdkppQ3ZQUWNoQk5nVQ?oc=5",
-      "summary": "ECB lifts interest rates again amid 'persistent' energy shock    AFP.com",
-      "source": "Google News: Global Economy",
-      "category": "Global Economy",
-      "published": "2026-12-17T23:08:44+00:00"
     },
     {
       "title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
@@ -322,76 +938,20 @@
       "published": "2026-12-17T23:05:06+00:00"
     },
     {
-      "title": "Bond yields are dropping, but lenders aren’t lowering rates just yet - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZjhic1R1UU5GQ3RpdDZSS0RHSzVHRUhJT3UzYV9GeEZqc3RtbVpSTER4MUVISVcwYkt3ejNwa1hhdk1oM2V2NzBfTDRnZWR4c21vTkJNOEF1QnN3b0plazRZOF9sNjJ3R0tPdGR6NDJFelFVRmJGMnhIbE1xOXY0Vk4teHBCVWJIU2FTejd0WHpXSFROZWZsUHJJdXVBWlBFN3dpZHJlOTZMR25Lc1hVbWIzX01SX3YydWlvODQwVVF6SWwwNzZLYzlqbDB6cGM?oc=5",
-      "summary": "Bond yields are dropping, but lenders aren’t lowering rates just yet    The Globe and Mail",
-      "source": "Google News: Markets",
-      "category": "Markets",
-      "published": "2026-12-17T23:03:48+00:00"
-    },
-    {
-      "title": "The yield curve is close to a recession signal. How much of its record belongs to oil? - investingLive",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTDhiVFBidUE5U1lqMGw5ZnpVMTMzUGg4b3lOcHRLcGxkcUlSa3BTcmwzR3NjYXVBUWVZb0Q3dVVuUWduTFRFT0JQNDZIN2tHeVZOSF9wY0liRHdjVWlPaXEtR2FrU3RWYmIzTk4yb2o4dGxBdWlMeXRyOWpDaWdFWEF5eU9wSEpPVWRFMEhYdXJYMll6RVZmN2hpemVJWUtKX2F6TUVzWFgteUVGWkJzemlSVEFLaXI1aDVGT1lZYmI?oc=5",
-      "summary": "The yield curve is close to a recession signal. How much of its record belongs to oil?    investingLive",
-      "source": "Google News: Global Economy",
-      "category": "Global Economy",
-      "published": "2026-12-17T23:01:38+00:00"
-    },
-    {
-      "title": "Court orders home release for teen girl charged in New York subway killing - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWUFrbVdkTVBmbDJQZ2hjM1NNSzFoOFdrSU1sWkVKQnpjRm13YVU4bkZ1ZjloWnNKSnF5a054X3pzTENTdHByYmhieWFIX1VOZVVMX2o3aHJHNktHWFdvZDRmOGQ5WWx2TVAtSGdVaFMzVnRXdWtBOGotVlhtZk1MZVR3T25scHZEazdMd041dDJjenB2a1FpcG5QOWZWU0NjaTRtNmduTjVGN2hZdUtzZ1diTXBMM3hoS1NXSQ?oc=5",
-      "summary": "Court orders home release for teen girl charged in New York subway killing    Reuters 15-year-old suspect charged in connection with Jacky Liang attack can be released from custody, judge rules    CNN New York judge orders release of teen girl arrested after killing of Jacky Liang    The Guardian Juvenile justice systems in view as New York courts press ahead in deadly subway beating case   …",
+      "title": "Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai - CTV News",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPU0N1cU9PREhONHpaYXZRWjNsYW5ManJYV3BPNWJvbk4wQk52dVgwT0ZnV0dsR05YRVQ0S1NCYmQtZHVJdGF6OTNTZ0gxVVVLNmF6aFNaQkRvQnR5RVpJZjN0NUVRYVNYdDRwRDR4dmRSSDI3WmdQWVhHVWZibE12MUdub1puTS1tTUUta01HeFBrR3RtbEVtR2lMZzdPZnFxVGJkVWRIZk1xcmtpc2dhYVRaV3VNNnRfS0N4dzladE9uc2dXdHFBTmhKSjAxMUJENXc?oc=5",
+      "summary": "Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai    CTV News Judge orders release of girl, 15, arrested after fatal New York subway attack    BBC 15-year-old suspect charged in connection with Jacky Liang attack is released from custody, judge rules    CNN New York judge orders release of teen girl arrested after killing of Jacky Liang    The…",
       "source": "Google News: World",
       "category": "World & Geopolitics",
-      "published": "2026-12-17T22:57:27+00:00"
+      "published": "2026-12-17T23:03:03+00:00"
     },
     {
-      "title": "ESA joins agreement to strengthen global geodesy supply chain - ESA",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcFRaMDZtcldpVWlDS0I1MUNDenk2WU92R0cwZHdEcXgyUHFCTm85VEJ5dVBveDM3VzVJTFI2Qzl4OTZmcXBRU1h0NjdrN1ZGbnV0ZTFDd1RjM1FrcTNfM2NCWjFFbEVjNTB0NkxHbllKV2oxRWd3ZW5zeGYxeDlVOHVjVlRSZ0V5dENiWURqRWJrUzNGa3BmVQ?oc=5",
-      "summary": "ESA joins agreement to strengthen global geodesy supply chain    ESA",
-      "source": "Google News: Geopolitics & Trade",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T22:56:42+00:00"
-    },
-    {
-      "title": "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over? - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNdjhCT0ZocnkwNDVTbnluTy1qQkU5dGszQVR4aUYzaGRlMFRHa0xsVWdpeVQ3YTRCSzhIdWZ0Z2poXzA2UW10eXdVUE5PU1U1YXBTVmpPWmRya2sxU2J3ajIwdXRGUllWeExVay0yQTB0aTY1bEVKQnV5Mzd0OXY5QlBDRE5RMjRNREdKRUxOQ2RGLWlGVmlTVFdvdmN6ZWxYejcyNzFrMFZSdGxTR29BRS1JVXBTRS1pS3FyMHNwTnlrM1otT0tDRGFuaHdXNFc3Z04xWDVEVDhVTXRubVVzV0NfSDljaVowTW02TnQ1cXJnNld5Znhyd28yaS1KTzFDVlhiR1A5ZU56bUwyeG1FVlhB?oc=5",
-      "summary": "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over?    The Globe and Mail",
-      "source": "Google News: Markets",
-      "category": "Markets",
-      "published": "2026-12-17T22:56:19+00:00"
-    },
-    {
-      "title": "Cathie Wood Spent Nearly $7 Million on 2 Gene-Editing Stocks in a Single Day. Here's the One I'd Buy - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOZnZQVUx1bElyMTZ5d3V3Y0dMQTRkOXM1TXFzQ25ZdnhNQ3czVXVrM0pvR2lwYXBVaWptaEVzZkFvRXA5MmlsV0padkpLMXF0cW5oMnlIRFFZWmJ0aEw1amxMRHlVY3AxOFl0VUdua05lX2tRNDJLM1N3cUNRb05tRlBiYkNEUE44V3pEam5na2pwNU1kdkk5ODdSNklic3l3a0pzU2ZsZjVkTS1ER053TmNaUG41eWhreFQtdEJ5NTM1MU9mQ09WY2JMZXI1U0lvb3dQWG5XMEtLaWxmeEJvMkJGZXlGcFpyeGNfcnd4ZFF6czZTZTVVdWdzX19nbW5aTEZCTm5iZVlydVdaVlpQWnF3?oc=5",
-      "summary": "Cathie Wood Spent Nearly $7 Million on 2 Gene-Editing Stocks in a Single Day. Here's the One I'd Buy    The Globe and Mail",
-      "source": "Google News: Markets",
-      "category": "Markets",
-      "published": "2026-12-17T22:53:55+00:00"
-    },
-    {
-      "title": "Stocks Rally on Strength in Chipmakers - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DZ280NG4wTzlONzl6VlN3RXZyRXV5NVJENVA0LWhCSHdSMk1DU2dZWHlWZ05xbm01WVZ0eEIxbXJmcTZ0dUlKZFhxbVgwaE9OR0NYU0RqX08wN3N5cElIUFFzdm9kTVhVNEFKNy01WkZFQQ?oc=5",
-      "summary": "Stocks Rally on Strength in Chipmakers    Nasdaq",
-      "source": "Google News: Markets",
-      "category": "Markets",
-      "published": "2026-12-17T22:53:00+00:00"
-    },
-    {
-      "title": "Ontario steel manufacture says Liberals’ ‘Buy Canadian Policy’ falling short amid tariffs - BNN Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSHhCQVRIYXlaMlVTMzdPOHRZaEVtQ1pQZF9fNXBKTGFPU3psQ0lZNUdiXzNrVERSY3diRzhnMXEwT1ZRdDlmSEU0eE11XzJUTHA2ZXZUWThOakotUlRSSDdpXzhYeXJaODV4bUdtS0pJT1B5RXh5V25ycmxydTdzSGxFU3ExV1lDTUhIdHJkSHNvU25YR0hXTVNFVWJaUFNobUowSUlnU1JNMUVHOW5iYWVhanZfaEhZOU9Gemx3VW9JVmEzMnlmdW81WEtqWDhVSDh2cTE0blRnUQ?oc=5",
-      "summary": "Ontario steel manufacture says Liberals’ ‘Buy Canadian Policy’ falling short amid tariffs    BNN Bloomberg",
-      "source": "Google News: Geopolitics & Trade",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T22:51:31+00:00"
-    },
-    {
-      "title": "Market Volatility Is Accelerating as the Year Nears a Close. 3 Consumer Stocks That Have What It Takes to Weather the Storm. - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQLVVia2NHS09HWlpVYUhhNDVsbmJLNm1ibFpxYlJoSVZBMUtNcjBJQmF5bUVWV25PU0R3dGRaY3hFZnl0UHlGd0JZWmhLN0dhdjF0RGh4WUFvN05mbmJITGpkTU9jM1NpZGdmU0JIc0VabG1zRTJjQU1nNDByN29LdWItWnU1Z1RiaVgtV1pmVUd2Yy1iblFITnQ1VC1NNDR1ajNwZ2w4T3h1US1lMnItUGxURzJPd1VmRlQ0S0JEXzhPUUFBY1Y0T09IRzJjYmtmRUlvVTljcHBMNnlNOG5PRGhuUHdkZVI5blA4azBSTEtNV0RUZEhLZUV3RVgwaVphY0p3eUpRcGV4eE5YMEo2c2tIeXBXVXFEdDlrdHpGZHNyN1BJUUk1UFVrVWxHOFpLWWc?oc=5",
-      "summary": "Market Volatility Is Accelerating as the Year Nears a Close. 3 Consumer Stocks That Have What It Takes to Weather the Storm.    The Globe and Mail",
-      "source": "Google News: Markets",
-      "category": "Markets",
-      "published": "2026-12-17T22:51:11+00:00"
+      "title": "New York City Council passes Mamdani-backed bill on Amazon’s delivery practices - CNN",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrYUFsN0k1UjNsQmlVQ1dLbDZ4ckFmOTNsS3RYZUJ0WHptMDBRYWJQeXZqSHlOQ3ljQ19iTTM4OXBqWThSRnN6OFJKeGtqUFZ4REdpWExUdEFSMUlfNVB3X0ZYWXFrcF82LVdDbzdPdEo?oc=5",
+      "summary": "New York City Council passes Mamdani-backed bill on Amazon’s delivery practices    CNN Mamdani-backed delivery bill up for vote sparks Amazon warning of 5,000 lost jobs days before Christmas    Fox News New York City moves to regulate Amazon deliveries as company threatens new fees    Yahoo! Finance Canada R E P E A T -- TEAMSTERS TO RALLY AT NEW YORK CITY HALL AHEAD OF DELIVERY PROTECTION ACT…",
+      "source": "Google News: Business",
+      "category": "Global Economy",
+      "published": "2026-12-17T22:59:22+00:00"
     },
     {
       "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security.",
@@ -402,36 +962,12 @@
       "published": "2026-12-17T22:51:00+00:00"
     },
     {
-      "title": "The Toro Company Names Michael C. Midby Chief Supply Chain Officer - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRTUzSVgtMGVHNms1aXY2MmlqZFR6anRCMGxGY1I5UWNCMTNuVTN5cGpvd3NEOTdQQ3BMV2ljNnZ4SmVqVGpnQ1k3bTlpbWJIdGhHWnR3cmdrTUhBRzZObzc4MXdvUWhOemF1TFB3WF9zWEx0UGlNenpzSksyZER1Q1NFWXRtblA2S1VPN3ZmcXJVc0hYbUFSNTNjUWN2aHBjSWZYOHlSSDE2ZldHMm42ZWYwVDg3OGJBVHdYaVRrU3g5TWhEYkxKZ2ROaFpqb0kw?oc=5",
-      "summary": "The Toro Company Names Michael C. Midby Chief Supply Chain Officer    TradingView",
-      "source": "Google News: Geopolitics & Trade",
+      "title": "Watch: Why is the US population growing at its lowest rate in history?",
+      "link": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.",
+      "source": "BBC World",
       "category": "World & Geopolitics",
-      "published": "2026-12-17T22:48:00+00:00"
-    },
-    {
-      "title": "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival - EEAS",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWTYxNWI5ZEFhTGtSRTZua3REbEw5T3Q1aklhLTBiNWVHX1FSM2hlbVZrUGJhLVVYOUFxTjZ3dWkycmc3WTlkMnZ6SUdOMjJETFZwdEV6SnlUSThCa0xQRjdNOWFKb1NTODdpZzVEVHFzck9OYkgwTUZJMXZKRmxWclJqTGViblZUT3dvelZZRUFYcXZUSHhHVXhwVFAwdzRUY0E1Ulg0emViZGZlODFXWU5lQUpGQVFVbmEwcQ?oc=5",
-      "summary": "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival    EEAS",
-      "source": "Google News: Geopolitics & Trade",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T22:46:52+00:00"
-    },
-    {
-      "title": "ECB raises its inflation forecast more than its rates, and Euro gains - FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdmtYa0QtYWFWZ2M0aUxCOVJ5TmNLY2xxR2tNcXlkbUFwLWcwZ2lnV3laOGl1NmtVUFNYM1kzbEZfN1Y2Q09ISEJJT1haQklIS0tKa3VmV2MyXzkyanVSRlM5LS16QnhPT1FMTDliN2hWR0JfYUNCZkdtLVMwVEVvNHI0V0RJbHFoQnFLaVJpbEx4OUZWOGh4RmkwRkdEUHROZFVRNWpLZ1E3SG5IZTVPVA?oc=5",
-      "summary": "ECB raises its inflation forecast more than its rates, and Euro gains    FXStreet",
-      "source": "Google News: Global Economy",
-      "category": "Global Economy",
-      "published": "2026-12-17T22:45:00+00:00"
-    },
-    {
-      "title": "US should rule out sanctions exemptions for NK economic zones amid forced labor practices: report - The Korea Times",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZFBOb0hnOHc3MEJfZDFOMW82Tm9vc3QtUm9XSG5yTEd0YVpTWHZMaWtFak1NSWdodTJuVkdEbmlBUUxkWFRaZzZCck1WVkhwRXlkcmdNMjBTb1pPWm1DSHdzeDlNSEhEdlFLOENnV2U3dUlRR1VDeWttWUYycVAyMkVTNHA2MUIyWUMteGQybTUzdkwxQ21wb2ROLVZWYVJ6bjRUSVVEVnhKSkUycUVBQ0FIYWszQVp1NS1TV3YxcHZBN1FpU3dYY0x6UXNNQ2lQTWZiVHRCdVo5TXNhdlhGUkpXajE1WHhOQnRpV3JwNU1OUdIB9wFBVV95cUxPRU9KOUdveTc5bGQ5ZUJDamlZMEg4ZnNnVHRBMXhqcFNCLWtsNzNZOGFNZ0ItbGdXSXVwZFh2azJJeUo0aDNkdlpyalQxaVBOZklBUlpPZlBrWC0zSFNfRFZ3c3BjOXpISXJxb3h3RDJqcWZvZFdvcXhEc3VwRGgtUHByREtMdGFZX19CS1lWSnltME14bk9fd1hiU05sbF9sTWJ2TmRsLUNQOWNJTFgycVdONGVacWNHcmZNdEdBaDdCSUlTSHM3Z0hXZjQxTkZ6Mm95U0oxZ3BIeE81SUtHU242Ti1wdjZiMHhfRG5rMmJ4OHVzbVFz?oc=5",
-      "summary": "US should rule out sanctions exemptions for NK economic zones amid forced labor practices: report    The Korea Times",
-      "source": "Google News: Geopolitics & Trade",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T22:41:00+00:00"
+      "published": "2026-12-17T22:41:04+00:00"
     },
     {
       "title": "BlackBerry blows past earnings forecast in third quarter, ups full-year forecast for third time",
@@ -442,14 +978,6 @@
       "published": "2026-12-17T22:37:39+00:00"
     },
     {
-      "title": "High-level military planning is underway for a potential US operation in Cuba, sources say - CNN",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaGZmbTF0T19KbVltYnZjUkp3QUxDNURGN3QxTVVQQzNSOWdzeWFaQTRUNWJkdUNSYTVRb2FFMzlBeFZVRVdJdjBmcTdTUG5WSTBJNWplX1JJUmstb1VjY05rVmxUcFdMR3h2Z0RxR0xJWHNpdTRGUmJUMGEtU0NhTWpoRzI4UU1MenZsejBR?oc=5",
-      "summary": "High-level military planning is underway for a potential US operation in Cuba, sources say    CNN U.S. military plans to send troops to Guantanamo Bay as pressure increases on Cuba    NBC News Inside the mounting signals of possible US military action in Cuba    The Hill Cuban leaders asked about 'safe passage' into exile as US tensions rise    USA Today Some Cuba leaders have asked U.S. for help…",
-      "source": "Google News: World",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T22:36:00+00:00"
-    },
-    {
       "title": "‘Chinese Warren Buffett’ sentenced to 5 months in jail for breaching trading ban",
       "link": "https://www.theglobeandmail.com/business/article-weizhen-tang-chinese-warren-buffett-sentenced-jail-breaching-osc/",
       "summary": "Ontario Securities Commission banned Weizhen Tang for life after he was convicted of fraud in 2013",
@@ -458,60 +986,12 @@
       "published": "2026-12-17T22:34:55+00:00"
     },
     {
-      "title": "News of the day: National Bank CEO, core inflation measures, Keystone XL delay, Carney’s infrastructure law, donation tax credit and more - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVm1uSGVKM3R5aUJSX3NGMlRwUi1iSlMtZmpOM2FmNjctY3czM0lEd0lSREw4ZnNqWXpGdk1PMGZhdjI5dFA5elBYQVFaUndCVnF1N1A3czJwLXJsRjJnVjlLRDdBYU45UWtoanF6MVdWRWJ5X0s3RTNoamF3R0ZwOA?oc=5",
-      "summary": "News of the day: National Bank CEO, core inflation measures, Keystone XL delay, Carney’s infrastructure law, donation tax credit and more    Yahoo! Finance Canada",
-      "source": "Google News: Global Economy",
-      "category": "Global Economy",
-      "published": "2026-12-17T22:29:42+00:00"
-    },
-    {
-      "title": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5",
-      "summary": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike    Reuters",
-      "source": "Google News: Markets",
-      "category": "Markets",
-      "published": "2026-12-17T22:29:27+00:00"
-    },
-    {
-      "title": "Imperial takes Esso, Mobil gift card services offline following cybersecurity incident - CBC",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbkNtY1ZKQWl1RUgtTDBveTJMX2x4VGxlVm55RlpkcER5TEJOQW5QbEpNci1wcWNhQS1BcjJmNzJ4aG00WWJTZWtEeWdUdXRPdlRaZ0xKc2FScGZRbjFUdUR3UUtlWmhZZXlSaHZaOG9vd2VfYmhuMTB4MFM2eHg1THQ0ZDFGSmpCd1dPUWdYdFc0MHhPcGIxaWdLSQ?oc=5",
-      "summary": "Imperial takes Esso, Mobil gift card services offline following cybersecurity incident    CBC See more headlines & perspectives on Google News",
-      "source": "Google News: Business",
-      "category": "Global Economy",
-      "published": "2026-12-17T22:29:08+00:00"
-    },
-    {
-      "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
-      "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-      "summary": "Revenue drops again, with particular weakness in Greater China.",
-      "source": "MarketWatch Top Stories",
-      "category": "Markets",
-      "published": "2026-12-17T22:27:00+00:00"
-    },
-    {
-      "title": "WATCH: Mark Carney’s Pointed Takedown Of U.S. Tariffs; Then A $44 Billion Flaunt - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaUJxTDd6R0RCU2oybkJsTll1aGdNcW5zZi1NYTQ1YTJ0dHU1YVNueWRHOGx4eWZwLUhQYUhheWhEM2d5SnRRdDFGclVkWS1BOGpTVnd2YS16TVcyUWVINlFjMV9PM1VGNFBaUDJ2d2c5bGRIN3RGTkRFRDlwZVR2LVBISmFaSUxTcXhqdzNaVVVNUUVwa2kzdkYyMThFVFhfZWN5TWw0X3YtTzhSRGJUTmlPdlBQUm12TzhKczQ5Mnh0WlJ4VW45UjlzSXJieW5aaUNIR1lqaHE3WkxRS2NUUTlQaWNxRXd0UlBjUdIB8gFBVV95cUxOTmNKTU1ZdnI3OU9pclYyUWJpeERxTnQ2ODd5dTNESHJ4UE82R19hR2NFSU40Qkd3ZXZpbktIYWJUbmQwVG9BSkxPZ1BCRDM1aWY4T3BtSHFxeTV5Z1VIb1o4UnlhYzdDTC01SUJFRU9icTRLdHk3NnJYM0Y0eVgtMVh3NjdJMmtsSzRkQ1NHQmhlUHpfckkwcEpyeTRuaDBtX25hOEdkT3NLYjBzUXJfZ29Ub0l6T2ZFcWkxMHZYNFUwLXNNTnc5eXlLUDdueWxoTGpkeW92ZjhhV2lDLXExM1Y2Nkx2V1owYzM5Z3c5VTdyUQ?oc=5",
-      "summary": "WATCH: Mark Carney’s Pointed Takedown Of U.S. Tariffs; Then A $44 Billion Flaunt    The Times of India",
-      "source": "Google News: Geopolitics & Trade",
+      "title": "Roméo Dallaire wants the feds to settle with veterans ordered to take controversial malaria drug - CBC",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcERHZTg3QU5RdW1CT3FZNzV6UVY3OVFQZDFUMGkyYjd4Z0c4bXJ3ZllZT19fVmlhckZvREVrUE12MVd6QkpTTTF6QTN0UWNKUzNjRFc2ZGxyMmZfTW5qWWRxTVBtNjBva1MzUVJjRzFDWk45Q1dobU8xdW9SS2UtdGFRRW1WWmhU?oc=5",
+      "summary": "Roméo Dallaire wants the feds to settle with veterans ordered to take controversial malaria drug    CBC",
+      "source": "Google News: World",
       "category": "World & Geopolitics",
-      "published": "2026-12-17T22:23:02+00:00"
-    },
-    {
-      "title": "Micron Outlook Underwhelms Investors After AI-Fueled Stock Rally - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbTVGSXNERTVZNDJTRnk1S2o1bnlBQWNUYWNMMDdEbjhLZVBhRDhEMVZvR2YtZWMteGVTMUh0MEd2VUF5TzVtbW9KaVgtQWJpd2Qza09EblBRUk1ydEJxbG1iQk1sYThQOUhGV3JvVEZSMVNuNFpDUXFZdUZBU2JFQ3lLQkdsTnhHTmpEZXlyOTBkdUNqTUwyWUVfaFVtS200Ny1iZ3AyUGhiSFZhVWtDbVpra2kzZw?oc=5",
-      "summary": "Micron Outlook Underwhelms Investors After AI-Fueled Stock Rally    Bloomberg.com Micron beats on earnings as revenue more than quadruples. Stock still drops    CNBC Micron CEO Sanjay Mehrotra Just Delivered Fantastic News to Shareholders. But the Stock Is Down Anyway.    The Globe and Mail Here's What Key Metrics Tell Us About Micron (MU) Q1 Earnings    Yahoo! Finance Canada Micron Tops Views On…",
-      "source": "Google News: Business",
-      "category": "Global Economy",
-      "published": "2026-12-17T22:21:08+00:00"
-    },
-    {
-      "title": "If a Bear Market Comes, These Consumer Staples Dividend Stocks Are the Safe Place to Be - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMkYwUTBFLWxGWUhBUkxUd19sd2JUalNpbUlBVDdFWXE3YjE5VUs5SllDM1JLSUZlNXIyVi1mc3l1ZXFYbUoxZVJaYVFOTFdxNWJYeWFzWVQ2OFlrZmoxZlV5ZnFvaFQ4X1FzWGpsZ3VXaWFISmptTXNKbjJBM3NvMU5UT1FnRDh1dGpjb1g5YXlyUU5KQXNaclctYm9OaU9EN29FV05TSmVGcWNNYkZYeUZ5V0g4UlN0OGdUNVFxeFZwX0E3T2hKWC1YZlIzbWJlRjh3Q2xNeWdrbWV6SlJyMlVvSXZDZl9ZNTRVd19DVjRNNFFJaE52LTlWam1sQQ?oc=5",
-      "summary": "If a Bear Market Comes, These Consumer Staples Dividend Stocks Are the Safe Place to Be    The Globe and Mail",
-      "source": "Google News: Markets",
-      "category": "Markets",
-      "published": "2026-12-17T22:17:11+00:00"
+      "published": "2026-12-17T22:29:01+00:00"
     },
     {
       "title": "Job fair at Cherryhill grocery store draws large line of Londoners looking for work - CBC",
@@ -522,52 +1002,12 @@
       "published": "2026-12-17T22:16:37+00:00"
     },
     {
-      "title": "Growth Stocks? Value Stocks? Why Long-Term Investors Shouldn’t Care. - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOUpKNUM1bzh6N29ucW5lQnprU2R6WTZ4ZmpqUHQ0NmYxdG0xa3lpZUtKVG1vVnd4azk4ODRUXzFPVVBIVm9JMjRDbzUtVmdrQlJUc3dnVllrUmVZV2VOSFBiQkJQTkN2Y0l5QlVIZTNvdm1ETmpjX09pMzEwTUNZTXVQWEhXSVFxUHJMaGNITQ?oc=5",
-      "summary": "Growth Stocks? Value Stocks? Why Long-Term Investors Shouldn’t Care.    Barron's",
-      "source": "Google News: Markets",
-      "category": "Markets",
-      "published": "2026-12-17T22:16:00+00:00"
-    },
-    {
-      "title": "Three mining stocks that could be strong buys during this tax-loss selling season - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNnN6cHlzc0ltc0R3X2hLRTNRZU02XzdNNlljS0RQN2d2dDZkUVc5ejJzZG45UDd5NUJOS180anZDX0NTMlEycTlYMVdwSjBiUk9iVlJoUmgwYkJzYjdMR0VsS1ZLT1BkdDdRTmZuMll1SmJJc3RQU1VTMUN4alY0OU9TdWhNZnZpdlktODlRTTMtU0FGbzZHZ0c4VDJwelZCS1I2TGxKNFN2TGpPMEdzWS03UHFkdmp5MEZtMjZpdDh2eWZyZUxzcElpSnE3djk5UllIMWhGVkNWUUk?oc=5",
-      "summary": "Three mining stocks that could be strong buys during this tax-loss selling season    The Globe and Mail",
-      "source": "Google News: Markets",
-      "category": "Markets",
-      "published": "2026-12-17T22:15:25+00:00"
-    },
-    {
       "title": "Air traffic controllers who left work before LaGuardia crash have not been fired, union says",
       "link": "https://www.theglobeandmail.com/business/article-laguardia-airport-collision-air-traffic-control-december-17/",
       "summary": "New York inspector-general’s office had said the two workers were fired after incident in March",
       "source": "Globe and Mail Business",
       "category": "Markets",
       "published": "2026-12-17T22:15:07+00:00"
-    },
-    {
-      "title": "Ottawa is undermining its own fight against food inflation - Troy Media",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMUMyLVdBZVVYLUhTdUI5a1RjSDVEN2QycXV2SkVrQ1RFT2hZblZWZFdmYVc4b0dxYzNEenNuVDVSREo4dk1WYnhwUWZhZ2hmYmJjNmRET1JQNG5lMk5nMV9BZTVyLTRpMHlBeWFvT2JqcERmNU0wc0lhMHpvS05hOWZQX3Z1Y1NZSHVXQWhpSTBVVXoxNHBCNQ?oc=5",
-      "summary": "Ottawa is undermining its own fight against food inflation    Troy Media",
-      "source": "Google News: Global Economy",
-      "category": "Global Economy",
-      "published": "2026-12-17T22:14:40+00:00"
-    },
-    {
-      "title": "Quantum Stocks IONQ and RGTI Trigger Breakouts - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbWFBd0RQWEtvRDJOQ3RFWXIxckthd0s0eVpkUXJ3Q2gza1BJVHNhUkFNMXhBZWRtNTZFMHliaktodmxBY1hDT1d3OVAwWFNKNUNvUWlROU9kdlV4UklJMERVWm5iODlsS3c3RVc1UE5ITGNEMjZQX2Z5QTJCbGZVNUNUaG1POHhpa214c3I2eVhEUVphYlVoUjl2OUFhUQ?oc=5",
-      "summary": "Quantum Stocks IONQ and RGTI Trigger Breakouts    FXEmpire",
-      "source": "Google News: Markets",
-      "category": "Markets",
-      "published": "2026-12-17T22:13:58+00:00"
-    },
-    {
-      "title": "Singapore PM says Canada is the best partner in a ‘Game of Thrones’ geopolitical era - CTV News",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY0hvSGlCVlRUUVNBekg1N0Z1M0NUbldvN05GRFp3UWJKbmVRWVNpMkc2UU1ILUxTMXhEOWhfSUhjVU5hcVh1c3UxdFhudTJRblUxQ3UxZ2VMQ3pRbXNoWjBMYUhyUVZYTWJDVlFVYlY3LWlWM1VTQjZqOXBjSDdBZml1ek16eDl0N2stam5sSTdWX0JURVpCemVPUFFBbGVTYkY1Y3VldEdqbDJXUDVJV3d0QnpVZ1Qta08yRDFJcHg?oc=5",
-      "summary": "Singapore PM says Canada is the best partner in a ‘Game of Thrones’ geopolitical era    CTV News",
-      "source": "Google News: Geopolitics & Trade",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T22:13:42+00:00"
     },
     {
       "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
@@ -586,156 +1026,20 @@
       "published": "2026-12-17T22:13:00+00:00"
     },
     {
-      "title": "2027 Economic Forecast: GDP Growth, Interest Rates And Recession Odds - Forbes",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZTZfa09xSGVHWWYtLUppb3hFT3MtczFzX1U5VW9HYno0RGZ1NlZHQ3FZV2d0TU1RbmZOVjZabVBlX29oa045d010ZUk2RWtKVWZpc3R6UlZua1l4Q3ZPN0tCTGJlSUViQzVhd2JzdzcyWHhpeUdxTkpSZGJmYWhHSjhBcmxfM3VSZmVDLWttZGhrRHNOeTBRNzhYQk9rckJGZHozaU5iVDI4UFFRS1d6V2ZB?oc=5",
-      "summary": "2027 Economic Forecast: GDP Growth, Interest Rates And Recession Odds    Forbes",
-      "source": "Google News: Global Economy",
+      "title": "Health-care numbers, addresses, SINs: here’s what hackers got in Alberta’s cyberattack - CBC",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZk5OZmMwamU5aXppY1hCdElta3NBeUNuQmszemxpck1MZVd1bWhBN185T0lWS1QxZUVvck14eUU3bXpPM0hvVnRkZjdvdDZHOVNuTFpNYkFmZ3dpVUgyd3JaZ1JheHE2QzZOeWUtV2l0VWIwaUNJX0FaYVc1Tlp2VUhyYXYzMmgxcFZ3VzhNX295Q2R0TUJ1bg?oc=5",
+      "summary": "Health-care numbers, addresses, SINs: here’s what hackers got in Alberta’s cyberattack    CBC SIN, health-care numbers breached in cyberattack on Alberta government    Global News Albertans’ SINs, health care numbers accessed by criminal group, government says    The Globe and Mail Alberta government to provide update on cybersecurity breach    CityNews Edmonton Braid: Data hacks and Ottawa’s…",
+      "source": "Google News: Business",
       "category": "Global Economy",
-      "published": "2026-12-17T22:11:29+00:00"
+      "published": "2026-12-17T22:11:55+00:00"
     },
     {
-      "title": "Decision Notice - CIRO Sanctions Graeme Hamilton - PR Newswire Canada",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdTdZalltNWhsUFVvem8tOHk0TUg1TGRROGtIM1JOSEoxSVYtdmhicGN2NzQ3UHV3NFYxN2lZa1hDbndNZnJoWnItX3cwVms0ZDA3bnF4dHRHODQwUTVvZDdQRHVWanBNSWI4ZkJDMnpaV2ZqR3ZqRk9xUW9aU2k0Y1Z0Q1VFT21IM1I2aW4tLVNiV25nbFQ2b205NW1qUFhFaGJWRg?oc=5",
-      "summary": "Decision Notice - CIRO Sanctions Graeme Hamilton    PR Newswire Canada",
-      "source": "Google News: Geopolitics & Trade",
+      "title": "4 key takeaways from Howard Lutnick’s testimony about Nvidia, AI and China - PBS",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQnhxaUVuLXlac3FLZ09uN25ET0ZWS1FZNzd0a3liSmZwalJvaGpkaGFyX3JmejZqSk0yc1NKRVkwN1g2eENlX19lMEk0emc5ejI2dFhKazc5eUFXMVZBaFpOMEVTUUVkWkg4RnNib3JtRkx4WWhBdnk4aVJ5ZmtmZ2Q2N2Y0eDFJdmVSLWZqcHBLenJaaGJvaHFSeUF6UHlTQlJHeEZoTlZ6MWZpNnlF?oc=5",
+      "summary": "4 key takeaways from Howard Lutnick’s testimony about Nvidia, AI and China    PBS Six takeaways from Howard Lutnick’s Senate hearing on Nvidia AI chips    The Guardian Opinion | Lutnick passes the buck    The Washington Post Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing    BBC Analysis: Howard Lutnick shifts from brash New York financier to victim…",
+      "source": "Google News: World",
       "category": "World & Geopolitics",
-      "published": "2026-12-17T22:10:30+00:00"
-    },
-    {
-      "title": "Decision Notice - CIRO Sanctions Daniel Noonan - PR Newswire Canada",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc1FEaTh5QVp6NHZ5V1NWXzhiRE9nYkoxdzJQYlA1YXA4V01sMTVoT3EweHZKVWtFdndVZ3MxcnhLWktLU1NNLWJsd2JETTQzSzJOdnlJLXhvS2RHQnYyMFVHWnFtUXp6c3pHX1VjOVRMQnU3VkR3VDJoRUdzYVp5SzJpbHF4SkZsdHpxVlBpVS1EVDlaR1dlUThvMTFvRVYtZlE?oc=5",
-      "summary": "Decision Notice - CIRO Sanctions Daniel Noonan    PR Newswire Canada",
-      "source": "Google News: Geopolitics & Trade",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T22:10:27+00:00"
-    },
-    {
-      "title": "EU Adds Tankers, Ports, and Services to Russian Sanctions - The Maritime Executive",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd1Z3QjdVLVo5NXI3WUpZd2VYRmZLUVdQWUQwU3ZZdGM1ejMwU0tQWHhsLVhhR2oxVkExM2FpOGFwTEhSelVyejZPcHpocHg5MUR0MXlXal9YWVlhMTl3VzZSQ0g0dGJSR3FCUE9lSTJHOVdUeTdSQVpDT0RBMDc0TVRZeXJPSzUtMGMzWldUWFVzSlpyQnRaem1B?oc=5",
-      "summary": "EU Adds Tankers, Ports, and Services to Russian Sanctions    The Maritime Executive",
-      "source": "Google News: Geopolitics & Trade",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T22:08:49+00:00"
-    },
-    {
-      "title": "Lutnick’s Testimony Highlights How Nvidia Scandal Could Spark U.S.-China Trade War - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTERHdlBJeXhDNUV0cVdvajA5MnlwaWFTYTZxY3pmazVPTUctWE9qQUJEZ2lVMlpkeE84MXFUdF8tRnQweEQ5SW5RUVdaWm84NTFiSGQ1a0phZUZ1NDA0b0ZKN1V5OGRDOTQ4ZHpOalhhS05Rd2F4MTBvdkRzLU9Wd3Z4S2FYUHRicW1MR1FoYnRUSzlF?oc=5",
-      "summary": "Lutnick’s Testimony Highlights How Nvidia Scandal Could Spark U.S.-China Trade War    Barron's",
-      "source": "Google News: Geopolitics & Trade",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T22:07:00+00:00"
-    },
-    {
-      "title": "2 Weight-Loss Drug Stocks to Buy That Aren't Eli Lilly or Novo Nordisk - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPck5YX2czZElsc3ZvYzFDQjlud1ZWbXlWbUE5WDNjSmw4emZYWTZiNHl0MEk0alA3eUxYYmRmbEtmLWZ1WDM5VlVVSHI2dDJHZ0dHTk11Q0RHcVZfT05hM0VtSG1Oa25PZkZMZlVnVVB2Y2cyWkJUeHJ6VVJvb2xiTW52dG1udThyc3VnMVh4VHVGSzZaa2paa3U5aHN2Wm5zaldVeVVKSVVjMmNPVmZ5TGR4aWVheWFnSjdaOTdIcDMzWW1lV1ljbnd6djRvMktEOF92Q2hFVkpOMFJjNnZ4OXhiQjRZSXct?oc=5",
-      "summary": "2 Weight-Loss Drug Stocks to Buy That Aren't Eli Lilly or Novo Nordisk    The Globe and Mail",
-      "source": "Google News: Markets",
-      "category": "Markets",
-      "published": "2026-12-17T22:05:11+00:00"
-    },
-    {
-      "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says - The Herald Journal",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOY3JBWmJIcUVjU0RfR1hvdVNWWXNzai1tVUFyQklvVHI5UEdQa2YycWM5ai1STlQ5WEhXb1NqUDFpUG5jWnRTQUVwNVB0UGIxTndFT3R6QkNZVFhKaTY1bGxPTWkxMjlkdlgtNnYwVFZNRi1mR2VnZk9DOXptX1NRa2hVR1FxVkxoblpkanhnWWl2bVZHaEFSbGFTTTU1NU1BUU8xU3Foa21XTE0zeU93aExYR3Vfelg4N2tFcTB6NHJOaDBoWDA0d0ZUQjNoSUFLSjJxTkpTTDRiS3JmRkhBRFd1OWpDNWlraFI4?oc=5",
-      "summary": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says    The Herald Journal",
-      "source": "Google News: Geopolitics & Trade",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T22:04:55+00:00"
-    },
-    {
-      "title": "Trading Day: Nvidia supercharges Wall Street surge - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVzQ3dXUxclUwNjhFZWNSbUxxSktKV1hzSG01TzVFTWFhSjZFV0FzOEFGZ0pULWt6VFBRMHhqdTRKNmNIVUptTjNWbExNWGZhZmJweW9VYWcxT3I2U09RSzBVSGVkb3FmVHJkSm1KNlRFNUNaSU40elZrQ3ZqdFFmZE4yaWZ0UHNKVE9aaFZR?oc=5",
-      "summary": "Trading Day: Nvidia supercharges Wall Street surge    Yahoo! Finance Canada",
-      "source": "Google News: Markets",
-      "category": "Markets",
-      "published": "2026-12-17T22:04:10+00:00"
-    },
-    {
-      "title": "Nasdaq jumps 4.1% as Nvidia leads Wall Street rally, chip stocks surge - Invezz",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcnc4d3M0RWpyS0REZU1sVGlTVzk2dW12TzJudGQyWEl4dUpfMjR5cWRNTktzLWROLW05QnBaQ2kzaFAxQkFRQWstempHdEtBNzVUTk9jdDN0aGM1Q0Z6a0tpcUdfSldLVXZyLWI1SFc4QkZieTRiUUQ2SUVWQUVzVVFjRkxsSVlvb3VrMWg4bE1jY0JVYTdtWk9SRWxISFBlbEpKclE0eWNEUFY5M1ZuUE5ZOA?oc=5",
-      "summary": "Nasdaq jumps 4.1% as Nvidia leads Wall Street rally, chip stocks surge    Invezz",
-      "source": "Google News: Markets",
-      "category": "Markets",
-      "published": "2026-12-17T22:02:37+00:00"
-    },
-    {
-      "title": "Bank of Japan expected to hike interest rates as Japanese Yen remains under pressure - FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQazBWVWxXOUFMRVpmbE1aT1ZSbUhEaWZJNVc1ekY1bE5ZRGhneWNhWmtscVhIMjZIM201NXpiSUJUcjctaU15NlFoclNpZ0NlcHU4QzYyRHFERk1nVFZhM01CaUotcWRQdXMxN3JxN0wwR1pHeXA3VzJrZmRTRzFWQk1aOGFzTjVTbVlhMm1ZSFhmd1FTMDhJUkN6c1U1dUJ5N1RQTUk0SXhtTGVwNlVlR2V4YVNpbVoyNm5GWFIzMlVNNUtO?oc=5",
-      "summary": "Bank of Japan expected to hike interest rates as Japanese Yen remains under pressure    FXStreet",
-      "source": "Google News: Global Economy",
-      "category": "Global Economy",
-      "published": "2026-12-17T22:00:00+00:00"
-    },
-    {
-      "title": "ECB Hikes Rates as BoE Remains Firm - Global Finance Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRlJWdGg3QUt6MmxtbEE4MXZSY3hmTi1oSjJ6QUVEZnU4V3NvbTZDYVNmNkUxTVNGTUZxRGNDR2ZQVTRZZjJwNDE0cDhjMlN1Yktia0pxblRXWkJXd210N1RXSVo4dGFGVUF6WEdzWG4ySDJTcF9JWlpCMHpBeENTWjhCSFVoTW1MY0E?oc=5",
-      "summary": "ECB Hikes Rates as BoE Remains Firm    Global Finance Magazine",
-      "source": "Google News: Global Economy",
-      "category": "Global Economy",
-      "published": "2026-12-17T21:56:19+00:00"
-    },
-    {
-      "title": "Gold and silver rebound as U.S. dollar eases, Wall Street surges despite elevated Treasury yields – Kitco PM Report - Kitco",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdmFiTDc3VjVTSEtoTHIzSWFTM29GeGZpUkV6dEt1SEVhU2NPUXR5aUxLTnljd2JBbV9YZUZGS01IdC1TZEFzSVVDeGtKQVh3dFBudk5ValBmYkhOYzBlVVJyUVd2b0cySXY1TzJ3RV9laTBjWE1aZlV5RzhPMUdsUkNVcjFya2xINk93dlM4UFVweHVHNlphSjBKQmR4MkJKYy1maUhTQjltM0ZOSm13aERFenNKdmNYMVFfV3pR?oc=5",
-      "summary": "Gold and silver rebound as U.S. dollar eases, Wall Street surges despite elevated Treasury yields – Kitco PM Report    Kitco",
-      "source": "Google News: Markets",
-      "category": "Markets",
-      "published": "2026-12-17T21:55:17+00:00"
-    },
-    {
-      "title": "New Zealand trade deficit halves in November, but food inflation jumps to 3.2% - investingLive",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTVRjSWlXQ0JtMUE5ZTZRYzRaeENHN3RCNUtTSzJOT3RHakRjaWJPVjZ6VXViSjFFb2VRdElWcjM3b3gzdk4zSVFEQXpfR1dPWlNUd0tSTDJaLTJ2TEVOSHNfRXhYUVoxVTlycUcwS2dzNl9zeEZ0dzk0aFAwWksxTEF3YWFJQU1GRXJOVjRhSjl3Slh6dDVIellSa1YweTRMWExTM0dOTUdBN2RQ?oc=5",
-      "summary": "New Zealand trade deficit halves in November, but food inflation jumps to 3.2%    investingLive",
-      "source": "Google News: Global Economy",
-      "category": "Global Economy",
-      "published": "2026-12-17T21:53:42+00:00"
-    },
-    {
-      "title": "U.S. Stocks Surge as AI Optimism Rekindles - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUWNsZHg5OFJhaDdJR3RqS0syZ1I1UUs5TDBENlE0OHFqZ1hLSFpteVNqV29GaXktWC1FdVdUOWNjbi01am1BemxPZllXQ005ZXF5dHpRYjY2UmplZ3hiWlJrQlVpZjZCTjMwbDd2OFYteXZ6QWdzeUlBMkwwcUZhOXhNZWtmMGVRVzlVc1FR?oc=5",
-      "summary": "U.S. Stocks Surge as AI Optimism Rekindles    WSJ",
-      "source": "Google News: Markets",
-      "category": "Markets",
-      "published": "2026-12-17T21:52:00+00:00"
-    },
-    {
-      "title": "Top Dividend-Growth Stocks to Buy Now in Canada - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNW9la200dzZyMUt1Rm00c3JVTjNsX0RJdHhsZDd2WkIwTFZKU2VvMXI4dnZmOXdkR3NCQ2l3Vk9Na0lfbWEzZ09vM2hDdmFfS1k1aFVNUEZ0eU0yUkMyeWdtZkdvb2ZWRzBGc2xXOWtYa3duR04wSW01MEZhd3RlcVk1UEVJdw?oc=5",
-      "summary": "Top Dividend-Growth Stocks to Buy Now in Canada    Yahoo! Finance Canada",
-      "source": "Google News: Markets",
-      "category": "Markets",
-      "published": "2026-12-17T21:50:00+00:00"
-    },
-    {
-      "title": "3 Dividend Stocks I’d Buy for $3,000 in Annual Passive Income in 2027 - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1THVfM3ROX2dRTGpGNF9udWNVeTF5MEJBZEF0U1U4S01QdUFqWE9iNVA4R1R5OExUTF80WURRUFdvY1FrNGpwZ2tTX3pfWTQ0S2hjRlRiZEVwZzhEQTRiVF8yZFhJLWxFaTNkekFMRjI3WDJLX2hJYXdOd2U?oc=5",
-      "summary": "3 Dividend Stocks I’d Buy for $3,000 in Annual Passive Income in 2027    Yahoo! Finance Canada",
-      "source": "Google News: Markets",
-      "category": "Markets",
-      "published": "2026-12-17T21:50:00+00:00"
-    },
-    {
-      "title": "ExxonMobil-led venture sanctions $13.5B Papua LNG project - Offshore Magazine",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUjM0XzQzZHZBeko3c2dvQW93RW8teHVGTGhteGR1RDdNMUxlaWwwQ2tqVHBuRnNlcm9BS0wwQzZKVl9JWHdocG5zazRQMVkyemNwckZOSnAwN05qdTZYTWNCNWkyeFZxXzBfZGlpQk5wX291WnNQRGxJYTloY1J6QVJhelhvSjZqdy04dlg3am4wMU9uS2I0bTVQTk5fNUdWR19GYkJVZ1FqTm43bkk0Z1BQUXhMa1U?oc=5",
-      "summary": "ExxonMobil-led venture sanctions $13.5B Papua LNG project    Offshore Magazine",
-      "source": "Google News: Geopolitics & Trade",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T21:47:11+00:00"
-    },
-    {
-      "title": "New York City passes bill tightening oversight on Amazon delivery model - Supply Chain Dive",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU1YtcW1IdW9EemdCWkZoYnJ3N1VuUW04Uk1UcHZ4dkVMem5qaE1Wdl94WDFIdklOUldEaWVYYkV2TTVUcXN0Y3VvVlVlX0FqcjFObHR4aHpuOEE3QzR5SjNXSlBDQndBZWY0T21KUGVoMm5LNWJ0U2g0c1dqR3pHR1B5c0tVYkRadTVPazNKSFJlZml3S2ZOVW1OR2lPc21fRFlSRHlobkJzZDdQLVBCU3RxOFpxeWM?oc=5",
-      "summary": "New York City passes bill tightening oversight on Amazon delivery model    Supply Chain Dive",
-      "source": "Google News: Geopolitics & Trade",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T21:44:59+00:00"
-    },
-    {
-      "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
-      "summary": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally    Reuters",
-      "source": "Google News: Markets",
-      "category": "Markets",
-      "published": "2026-12-17T21:44:20+00:00"
+      "published": "2026-12-17T22:07:50+00:00"
     },
     {
       "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
@@ -746,14 +1050,6 @@
       "published": "2026-12-17T21:44:00+00:00"
     },
     {
-      "title": "Supply chain cybersecurity and data risk at highest level in last three years - Phys.org",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDaUlfR1JielI5UU9ZQ1lzbFJWSW80ejEwdjRSdTN3Qmh1R2hEX0ZYblJzTlR1YW9wMjJHVjB0bl9mUGxzZnZGMkhyRVdTa2VyRDBOelhMYTV1NzRTQ2kyTHpsVHFHZHpDSTFXNlFQMC1MeFpMTndn?oc=5",
-      "summary": "Supply chain cybersecurity and data risk at highest level in last three years    Phys.org",
-      "source": "Google News: Geopolitics & Trade",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T21:40:08+00:00"
-    },
-    {
       "title": "What happens when the Bank of Mom and Dad overextends?",
       "link": "https://www.theglobeandmail.com/investing/personal-finance/article-what-happens-when-the-bank-of-mom-and-dad-overextends/",
       "summary": "Sometimes the best thing you can do for your kids is take care of your own future",
@@ -762,60 +1058,28 @@
       "published": "2026-12-17T21:33:42+00:00"
     },
     {
-      "title": "Inflation is pumping up asset prices and corporate profits - FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdEo3WnRQbWszenlEOGR4WU5Da0ZoR1pBSlpteTVud094NVRRTVZRQVY2aEk0Nnl3UGFzSFo0cmtpWmw4a2tuTm1qcld3eUI0N1NDbDRjY1RxQ3F0eloxek9NWUhuMVIzaXFucGZlWXFmZW5JaWhhYThtWDVPMnBvcjdQbWtQS211UGlWRU41T0xYUm9melg4MnU0cHpNRHR0N0w2M0hwQ2g?oc=5",
-      "summary": "Inflation is pumping up asset prices and corporate profits    FXStreet",
-      "source": "Google News: Global Economy",
-      "category": "Global Economy",
-      "published": "2026-12-17T21:31:20+00:00"
-    },
-    {
-      "title": "How did Fernando Henrique Cardoso’s Real Plan reduce inflation in Brazil? - Britannica",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX205dXN5cTg1QTJkdnJ2ekwxOFNIMVU0XzRDUmUtRVRHamlITjJpdDB0SktQNFA2RWdTYnU2dEZSLWlJV3NoRnltUGhTY2lPT2puVVUwZVFreTAtSWVlYjNHMDlCeXBPaDJCSG1JTHNTSnZFNzlES2EzRXl4SzRvZXlrQU9UUDV1UkNKcFYxbl9VN3ZORHJDMDdleUExOXp3UGFSYmtXZVdiNWhl?oc=5",
-      "summary": "How did Fernando Henrique Cardoso’s Real Plan reduce inflation in Brazil?    Britannica",
-      "source": "Google News: Global Economy",
-      "category": "Global Economy",
-      "published": "2026-12-17T21:30:22+00:00"
-    },
-    {
-      "title": "The Toro Company (TTC) Names Chief Supply Chain Officer - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWjhTRXlMM1VyVE82TjM3OEhSSlU1NEliemg2R0Q0T1BYVmxoLWU5dWw4NXBzX1ZnMjlYX3VtWW02dGczdEN6MS1qSHMyanUzQ0RBSnNxTm1HYmRYUm92eDJWYjltSE5UWGpqY0FvbEEwWVRQeUhSRWR6aThTM2tOcHZrV20xa3d6aGlFRll2ajFVVldlSHhLWEJHbGNXRG52RDJjLTdhd25BeWFlVjJXdWhKdXNwZw?oc=5",
-      "summary": "The Toro Company (TTC) Names Chief Supply Chain Officer    TradingView",
-      "source": "Google News: Geopolitics & Trade",
+      "title": "Niall Ferguson: The Colonization of Europe - The Free Press",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XZ2t6azBCbkdkRXVsSE1YYXZOVV9lTVJpTWlyVVVDVGt3aEZLbDBKQjV1bTJaaUJZN0J4NTZyb2dJOHJqVGJreWdSRWVCNWxSX1ZUQXVhVEU0QzBKaGFRcjRNanhncTdYbW1wWTJfNEY3RWM?oc=5",
+      "summary": "Niall Ferguson: The Colonization of Europe    The Free Press",
+      "source": "Google News: World",
       "category": "World & Geopolitics",
-      "published": "2026-12-17T21:30:00+00:00"
+      "published": "2026-12-17T21:33:31+00:00"
     },
     {
-      "title": "French supreme court upholds award against Iraq’s central bank - Global Arbitration Review",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOHNKWVJQT1pfOEVnQklzR1ZvVW9SektYd2E1TG9UaWU4TWNCVUtsa0JNenRuaXRPSk9ZcUxuT2gtR0NrT0EtbHFLaGhaVVkwUExtb1ppYXNnWUZqZld4M2NEaTdHSmFUR0lWeTR2dlNVNkxzU2pXTG01QktxQ0o0UWhiYWI0WUtrUUwyNjdUMGhlQlJqVGVhZE0yVURQdmd3MlpOU3RaOXg?oc=5",
-      "summary": "French supreme court upholds award against Iraq’s central bank    Global Arbitration Review",
-      "source": "Google News: Global Economy",
+      "title": "WestJet reducing flights from January to April, 2027 - CityNews Toronto",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeG1PRjhicEUyZW44QTVQcktudWtHczBsbU1aSXh3RzhOdEc1VUVQV1d0ZVRiVUlRU21FQllOSkE1UVM4b0tmMUhtZVlNMVE4SjJkc0ozTzB1VUtkbFc4QWtWX1Q2UVJDQ1J5LVh2czZVZjBNeHFIUXpFWERBSDFoT2pKWlZSZ191NjV2bFpXM25BUkMtLXc?oc=5",
+      "summary": "WestJet reducing flights from January to April, 2027    CityNews Toronto WestJet says it will cut 4.5% of its flights in early 2027    Global News WestJet to cut flights, citing fuel costs and government loans to rivals: Reuters exclusive    CTV News WestJet flight cuts could affect Regina routes, airport CEO says    650 CKOM WestJet and Air Transat hit hard by higher jet fuel costs    Toronto Sun",
+      "source": "Google News: Business",
       "category": "Global Economy",
-      "published": "2026-12-17T21:29:30+00:00"
+      "published": "2026-12-17T21:32:00+00:00"
     },
     {
-      "title": "Russia Burns Over $22.6 Million an Hour as 2026 War Spending Hits Record 8% of GDP - UNITED24 Media",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdl9UWlZ4Si1HLUdFSlpNN25ka0VVTTNjVGt6dHlPWm1KME1nQVJFLTlYZUR2VlBMZmloeF9TLTc5cUt3RmxBOElzdkVucWJQS3pQUTZPOWpDLXRES1VfUmlfOFlsN25rXy1FT0JVTllMN3JpbF9JQzVQOFVtRzRsUDJSQlJVZ3ZENGR1N1dHWG1oS0x3TmVNc1ZVem80Tk1kT1lUMVRLT3VhY0FyOEJvZk9na0F5dkJOQmJoWjlxRktHX2o2?oc=5",
-      "summary": "Russia Burns Over $22.6 Million an Hour as 2026 War Spending Hits Record 8% of GDP    UNITED24 Media",
-      "source": "Google News: Global Economy",
-      "category": "Global Economy",
-      "published": "2026-12-17T21:29:24+00:00"
-    },
-    {
-      "title": "Canadian Financial Close: Loonie gains ground - Manitoba Co-operator",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUFI4V003Q0lKdXZwMWlNcHJXejY1bWFWQ0VsNEZUUG1raVZvUERxRUpZMUNjdkVYRzBoc09tTXdyVkFFdkl2V0VnQzVrUnRFOGhVMkdJdlA5Y1ZfeUhCYkFLRHBlUm1RZU9zYnM1MUx3U2pqdEptNEo1MHRiWlhScFZsU2pOWmFtNm55YTBPeHpOQmV1V0RHdy0waw?oc=5",
-      "summary": "Canadian Financial Close: Loonie gains ground    Manitoba Co-operator",
+      "title": "Canadian Financial Close: Loonie gains ground - Farmtario",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVXRFamFicWdJTEdsTFRBaDBMNHQ3YU1KNEkzMk9aU3V2LThlaVo5QXJ3NHJteFAwS2phNlhCM3lCaTVMR2VKWnpIQzBOblJnZEJja3lCX0dkSUR1ZnZHMU10dGhoRlhwaG1xQ3FaRm5OX05aR2diZjlmWVJtbjFSMUx2bFFWUFNVVnBJ?oc=5",
+      "summary": "Canadian Financial Close: Loonie gains ground    Farmtario",
       "source": "Google News: Canada Economy",
       "category": "Canadian Economy",
-      "published": "2026-12-17T21:28:16+00:00"
-    },
-    {
-      "title": "Fed rate hike leaves inflation and interest rate questions unresolved - FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcGdvWmxnYWw2YTFWVVdWdXpKUzdvSWtnYWgwcTBURzZiZmxlWno4ODBNOHNPaHZSRDBScDBVb2o2cldjem5rMUlkVmlrSnEyWExVRXpQX0dJb0JYRjZqYmstbFZYc3U5SHg4cDYzQzdoTXp1cHlOaW0wWGFvN1dyVFNGalVsdzNEQWRuTk5ZZ3Q3QUJRYkhzZWwyYXl3YXhBcV9mcGRVRU5wR2F3VjZkQlFnaWNZZWs?oc=5",
-      "summary": "Fed rate hike leaves inflation and interest rate questions unresolved    FXStreet",
-      "source": "Google News: Global Economy",
-      "category": "Global Economy",
-      "published": "2026-12-17T21:28:09+00:00"
+      "published": "2026-12-17T21:28:29+00:00"
     },
     {
       "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
@@ -834,44 +1098,12 @@
       "published": "2026-12-17T21:28:00+00:00"
     },
     {
-      "title": "Form 424B2 ROYAL BANK OF CANADA - StreetInsider",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdVJ3SEVmN1B4eXAxOGxYY3ZiWnFaclYyN2RPMmo3RU9Fbk05QkVKS3BJSTlKOUVQaFk0RXR2c284MERTYzFHcnRxbGwzdE9fT09neFR2eGJ2VHJkcGFoeDd4N0RzaFBoek1aaExJYWZZSlhsSDF1NHhoVHRUYlc4S1pXcC1LLWNmZ3liajZZdFU?oc=5",
-      "summary": "Form 424B2 ROYAL BANK OF CANADA    StreetInsider",
-      "source": "Google News: Canada Economy",
-      "category": "Canadian Economy",
-      "published": "2026-12-17T21:20:44+00:00"
-    },
-    {
-      "title": "Guest Post: Crystal Balls and Price Inflation: Can Prediction Markets See it Coming? Yes, but… - The D&O Diary",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQeGFFRVpzaXJQXzZjcVRJNmx0LWJTdkFaSE44Uy04QWZnUHo5NGZ3WVFoWWNlc0ZkY2daRnNHOGxiMmpPQWN0c0R2WEZydmVGVkdnLUwwb09qWmtleWhfejZUOTZZeFkyY2pQS3FKVFd6SlNUOFZwR3VJRXBMbi16QWtzYjhjSzFFaV9waUFRUHJ1b1VMMWxuSDZoNlZ4MWpwTHZaNllKMUxueHNIcUFXVDFQNmZuVnY2OVR4TnQtbjkzMXV2Y25yLVFyUjdmM0dIbFh6UFhvR3hhUFhzZGswc3N1WE1IcF84bXVBQQ?oc=5",
-      "summary": "Guest Post: Crystal Balls and Price Inflation: Can Prediction Markets See it Coming? Yes, but…    The D&O Diary",
-      "source": "Google News: Global Economy",
-      "category": "Global Economy",
-      "published": "2026-12-17T21:20:01+00:00"
-    },
-    {
       "title": "Saultites are the most generous folks in Canada: GoFundMe - SooToday.com",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORUhZdTRiOWxlMVUtUEx6OXpJeU5wV1J5X1NmeHgwajNqSWZBTlN6OHFxVDN4ZVgtaTR1dURmRVBZU3VXU2pfaFM4WUhVRXNCY01NcnplVGVCdzFsMVpHUXFiMmRKQk5rQlU1dUtNcmh3LWtGZmhRTVd2TXdhdGcteFhqem1SWjl0N1RKdWNsY21JdmJZaXNlY2RXWXk2bnBZb2Fv?oc=5",
       "summary": "Saultites are the most generous folks in Canada: GoFundMe    SooToday.com These 2 Vancouver Island cities among the top 10 ‘most generous’ in Canada: GoFundMe    CHEK News Prince George second most generous community in Canada, says GoFundMe    Prince George Citizen Milton jumps to No. 7 among Canada's most generous communities    Inside Halton GoFundMe reveals that St. John’s ranks as Canada’s…",
       "source": "Google News: Business",
       "category": "Global Economy",
-      "published": "2026-12-17T21:19:07+00:00"
-    },
-    {
-      "title": "S&P warns aging populations could drive global debt to 186% of GDP - Anadolu Ajansı",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb3FwdmhEbW1UcGdtRFVSeGs3QnEtT3RNMWwwQzY1RlVTVkY5enVqUkRyOU83Z1dSaWktRi15VEpoS1J4VUNFdzJSTDVhYWhWTjNnbzhuRWtqbUxMZWhINDVnQUxkeWJpSUJTM1VuaDZCdkF3M1dxcEhNeEVMQ1VSMWtsR2c0bmE3Zzhic2dpS3BoaTAtOE1Za1FKTnNiV1BpSGtLaVJkT2w?oc=5",
-      "summary": "S&P warns aging populations could drive global debt to 186% of GDP    Anadolu Ajansı",
-      "source": "Google News: Global Economy",
-      "category": "Global Economy",
-      "published": "2026-12-17T21:18:58+00:00"
-    },
-    {
-      "title": "Moderna Spikes On Cancer Vaccine News, But Questions Remain - Investor's Business Daily",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNamVBcDg5ai0zVmtueGRrQ1RMMjZ4Mi1MclZmOTR5N1Z5VGJXcFdETWxVNDFtd2R1YkxZWjhMaHpIcklNWE9jOFhKb1ZBZE81LWR1VzBla0hsUXJPa1NiM1BjdUxCUmM2N2xmSFdrdmZYelNSZVc5SHEzVnEyeEtha18tNHNoWm9iY0s1RW9VNEk4UjJKeGZ2NjdoX3VzUXNnNENZTFNNRmg?oc=5",
-      "summary": "Moderna Spikes On Cancer Vaccine News, But Questions Remain    Investor's Business Daily Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial    CNBC An mRNA Vaccine Shows Promise for Bladder Cancer    The New York Times Moderna stock soars on early bladder cancer shot results    Yahoo Finance Moderna and Merck say mid-stage bladder cancer vaccine…",
-      "source": "Google News: Business",
-      "category": "Global Economy",
-      "published": "2026-12-17T21:16:00+00:00"
+      "published": "2026-12-17T21:23:15+00:00"
     },
     {
       "title": "Fredericton company tapped for hundreds of training drones as military tests Canadian solution",
@@ -882,14 +1114,6 @@
       "published": "2026-12-17T21:13:37+00:00"
     },
     {
-      "title": "Strategist 'concerned' about stocks due to inflation, higher rates - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VMEp4U2VuUDE3dTRXYmx5VFk1aU9ZdVJabWR0Vjh1bFBCeV9zLU1KdUZ2eTFsSlhxOUFSSm9qY0lST3AwaEk5RTRhakdyeS1tSmh0dFRiMVh2TFFXd0kwa0xuVHpXYzA?oc=5",
-      "summary": "Strategist 'concerned' about stocks due to inflation, higher rates    Reuters",
-      "source": "Google News: Global Economy",
-      "category": "Global Economy",
-      "published": "2026-12-17T21:13:31+00:00"
-    },
-    {
       "title": "Encouraging to see provinces investigate 'predatory' career college practices: Hajdu - Yahoo News Canada",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdXRHbEsxcXl3cVVoUzVLQ3Q3dlZ3LVkwU2s2emFTZzNvaTQ2OExZaUlrZVZIQmh0aDFYd0paUGRrYndaaHd0b3RYZjF0ekU0TWZwQ3dyQ3ZNZndmT3pERmFpeGw2bDdEV1BvTGZNSF9FR0NIWmxGS3FYdWdDSUI5ZlhqZkNGS0twVkx5ZzJ5TUFydw?oc=5",
       "summary": "Encouraging to see provinces investigate 'predatory' career college practices: Hajdu    Yahoo News Canada",
@@ -898,60 +1122,20 @@
       "published": "2026-12-17T21:13:07+00:00"
     },
     {
-      "title": "Talking Points for Turbulent Times: Jobs Growth, Inflation, and Market Volatility - ETF Database",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1uOTNkRTJ2eW5IYTVzLXFIUzVBdE44ZzU2VUxuLU1hT2pxNXdOSXJMZTdkZlNCMTBHY0pXeVFUNnRrS2NuMk5kdXdPZW1HQWRSRkNKUFdMdzBZUHFWR0hhRGhjbkFqb3h4NVRTMFNRX2hKakVpUjk3RWpWYlY?oc=5",
-      "summary": "Talking Points for Turbulent Times: Jobs Growth, Inflation, and Market Volatility    ETF Database",
-      "source": "Google News: Global Economy",
-      "category": "Global Economy",
-      "published": "2026-12-17T21:11:15+00:00"
-    },
-    {
-      "title": "S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaGJUelctd2dTbWJJMzVtME9wUVZQSmwwVkptV2UyQlJueGdCMUhSREpjaTlvdVpSVGIxVFM2c1RleFpoNTFtWkE2a0JpRllPNngxRDM5WEFPeUhVOXJwYV9iS3dmVUM2QlRpNkhOeE0yMW9aRENMd3FNX3BSMDVQV1I4NmQ?oc=5",
-      "summary": "S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying    Yahoo! Finance Canada See more headlines & perspectives on Google News",
+      "title": "Do you have an Esso or Mobil gift card? Here’s why you can’t use it at this time - CP24",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdUp4MUdKY19mV1U4bFlOZlpXUzNBbUFHX0ZjVm8waFhfZ0dOT1duYlRtNF85TzU4Sk04SmdwS0UyV2J6cjJ4b3JfQ3RXVTVBWG95S1JYM0ZUS3VNUFRtUGVYUk4zTXV6N2E5WnI1eFpRMk8wcUNuSkVoX3RHRlFYZ2ktTW90S1g4b2xjbGFUUGhMR2N5aHgySk9mZ0FEZVFDMkNwWEFqWVdjM1E4Z3VITkJERVpSTmN5eTBPWERFekpZUlZfeU9kXzdORWRpdw?oc=5",
+      "summary": "Do you have an Esso or Mobil gift card? Here’s why you can’t use it at this time    CP24 See more headlines & perspectives on Google News",
       "source": "Google News: Business",
       "category": "Global Economy",
-      "published": "2026-12-17T21:05:24+00:00"
+      "published": "2026-12-17T21:03:09+00:00"
     },
     {
       "title": "US deputy ambassador to UN departs, leaving looming leadership gap - Al Jazeera",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWEpjS21nQ0lwSHRScEstSnJtZEJWUGFia2kzLWx3R1ZERlF3UUFDb3hlVG50dDFCX1JHRlVIeHk4ZFoydXpPbHplVWhhbDYtZUpuN1dJWXo1RS1BcnlReDlGQlFpaFhxNTZUSE82clVTMzBmQzdaRVlydUswOC1qanQxYndPX2MxMnZxWk9ubVhQNlJ0ODZZdERkV0UtVTVQZ2xHS1AtRlRIZ2fSAbABQVVfeXFMTVVZWTRralg1aERpdnBCYm1ILS1mMlQxcGtpVnU5Q3VsZEs3VFJBNVdrOC1UcHJwUlh1M013cmJwR01TczRuSFRZbnNySnp1bFpUaXdRc1l0WE9MMjNpWUptNXdWQzk1SVVoM0NtZEN0UWpVSGZTT2dQaEU3MmtBUlNjTlZaTkRKSGRjMXZxcEkxYnZiZTNMMFROWlRsbHdYcDNPcHAwSDhQUnhfeGNvZXE?oc=5",
-      "summary": "US deputy ambassador to UN departs, leaving looming leadership gap    Al Jazeera Trump fires deputy US ambassador to UN after he reportedly grew frustrated with her    The Guardian Why Trump Fired His No. 2 Diplomat at the UN    The Free Press The deputy UN ambassador giving Trump a \"headache\"    Axios Trump fires deputy U.N. Ambassador Tammy Bruce, forcing another woman from his team    MS NOW",
+      "summary": "US deputy ambassador to UN departs, leaving looming leadership gap    Al Jazeera Trump fires deputy US ambassador to UN after he reportedly grew frustrated with her    The Guardian Why Trump Fired His No. 2 Diplomat at the UN    The Free Press The deputy UN ambassador giving Trump a \"headache\"    Axios Trump Fires His Deputy U.N. Ambassador Tammy Bruce as the Former Fox News Host Vows to ‘Tell My…",
       "source": "Google News: World",
       "category": "World & Geopolitics",
       "published": "2026-12-17T21:02:56+00:00"
-    },
-    {
-      "title": "‘You realize how crazy this is?’: U.S. senators slam Howard Lutnick over Nvidia AI chip sales - CTV News",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTVF2cFZuOFQySEZibnRfUEttalVmbGlFWlZ1UWFpUk9temMxWjM5RVd6ZGpWdXh0ZzI2b3lFV0ZWNml4LXdPUHVHMDIxeGtNOV9nZ2JTTVdlZmswN2VUOTZUVTVEOTRDTHFXcnlfbVNGYmJ5M3pzT1lmNk5oNklDbGVMZ3RGNG5WVTNxMHphSkpmb2FueHVReFBQMEpDSl9Jck8xQnloNDlLOVVtNDh6NlVINkNFREEzQXUw?oc=5",
-      "summary": "‘You realize how crazy this is?’: U.S. senators slam Howard Lutnick over Nvidia AI chip sales    CTV News 'Hurting the country': Republicans join Democrats to pressure Lutnick for answers on Nvidia, China    CBC Six takeaways from Howard Lutnick’s Senate hearing on Nvidia AI chips    The Guardian ‘You’re hurting your country’: Lutnick grilled over Nvidia scandal    Al Jazeera Nvidia's Board Chair…",
-      "source": "Google News: World",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T20:59:37+00:00"
-    },
-    {
-      "title": "What industries are important to Kamloops’s economy? - Britannica",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZk5LRUFnbGZfd3J2Mml0d0huejNzd250MXlvLUN2LTZaeWdIWUpBV2V3Q2ZYcDRKbXZmazVFUGEyUEp0SmpEaVNSVzBMd0NfZU5kZmVYeFotTWI4czFDd1dKaWc0RmtldmMyc1JweGdhRmVKQy1pTkFUV0doRUxwQ2haUDQ1SENlZkpV?oc=5",
-      "summary": "What industries are important to Kamloops’s economy?    Britannica",
-      "source": "Google News: BC Economy",
-      "category": "BC & Victoria",
-      "published": "2026-12-17T20:55:39+00:00"
-    },
-    {
-      "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmVmZGVrNVAyXzNXMmZqdVNFbEZZek00YzFLQmE0U2xuTUFfcEtNenpZYklyTGZMOTY3Ynh5cHU0VXM1OTlVQWt1QTJsZXAxaTVITFJ4SWlvOW5rUWdHRlBKSE9hanE4bThDMm9oTDJTT21CTGxYTWRyRlJBcUN5ZUxIT1QzN3NsLWpyQ1FDS19ta3Y3LWJaaThMa0VRYzZBUDBqaFJfNlpzU2R3bEYzMVRCTUfSAboBQVVfeXFMUEFqc3FfNHVVNGtfMkpLaWJNeEpGS01meEtmNmZyYU9SMllsNW1Bc3F0dENMa3hUTl9wVTRBbGZxVGtKa1paVTdPczBEMWdkc1RTdTBUQjE2UGQxakYxdm9FVnByOUlPMGpmY0hybnJnRTdrWFJWdGFpMWo4c2M4ZTBadnRhTGktSDdyTFBJazNxbjJZZlV5TG5oVk1LQnR4dDk0a1VmU09CVlk2VE1LVFk1Z2NSOXhmamhB?oc=5",
-      "summary": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed    Al Jazeera Death of UN peacekeepers in Syria highlights expansion of Israeli occupation in the South    Le Monde.fr Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria    The Guardian Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says    BBC Israel says error in…",
-      "source": "Google News: World",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T20:53:11+00:00"
-    },
-    {
-      "title": "At least 13 killed by mudslide in Peruvian Andes",
-      "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-      "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
-      "source": "BBC World",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T20:51:07+00:00"
     },
     {
       "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
@@ -978,12 +1162,28 @@
       "published": "2026-12-17T20:44:45+00:00"
     },
     {
+      "title": "While his flock lived in poverty, this pastor allegedly spent millions on cars and Vegas trips - CTV News",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeDUwZ3hSMUt2NWs5MURFaHk5dW1OTUhjeTBHQ3NOLUpoS2x6U1V3T2YxVm5mU0RGcGhYaUtKSU4tLV9LeVoxUm5Tc3ctYnFFVTRsQUdWX1ZtUkJVS1dSS25NUzE5Sk81Rkd2Z2RGRTlOSFIxYTF6VE5wb3VEdi1LNF9WaGw3MUxnQVU5Nk1XUHZZSUJNWEZ1aUdGaXNqS3F4TUE?oc=5",
+      "summary": "While his flock lived in poverty, this pastor allegedly spent millions on cars and Vegas trips    CTV News Church Leader Spent Nearly $2 Million in Donations on Himself, U.S. Says    The New York Times OC church leader arrested, accused of defrauding congregants out of millions of dollars    ABC News - Breaking News, Latest News and Videos Orange County pastor federally charged with wire fraud…",
+      "source": "Google News: World",
+      "category": "World & Geopolitics",
+      "published": "2026-12-17T20:41:37+00:00"
+    },
+    {
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
       "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "source": "Federal Reserve",
       "category": "Global Economy",
       "published": "2026-12-17T20:30:00+00:00"
+    },
+    {
+      "title": "As fish sauce plant gets demolished, St. Mary's, N.L., lures tourists with 'smell forecasts' - CBC",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR0E1YW1GSmJKS2hERnVpUzFSNGtLTUJ2WHpPRGUwbGQwcVlfTkJ4eUthX3FHUHVRaUxrUmg2bUJQV251R2U3bE1SSzgwT0ZFNXZvYzZoRUg5aU1Ec1gxRTZvVnkwN2xXNHpoZFhyRWdmYjlKdHIyZDR1V0Y0bE5GOWdMZ3FfMVVFOWxJMWVsdw?oc=5",
+      "summary": "As fish sauce plant gets demolished, St. Mary's, N.L., lures tourists with 'smell forecasts'    CBC",
+      "source": "Google News: Business",
+      "category": "Global Economy",
+      "published": "2026-12-17T20:27:38+00:00"
     },
     {
       "title": "Ottawa says Trump's Paris Agreement withdrawal is hindering Canada's climate goals - CBC",
@@ -994,20 +1194,20 @@
       "published": "2026-12-17T20:25:10+00:00"
     },
     {
-      "title": "Why the Bank of Canada changed its preferred measures of core inflation and what it means for Canadians - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUTZoVW0xZ0s3aFRRblZxYXI0OUttQUlJaEVCREw2UV9lcjY3UWJMOTQ3R0pma2cxZk5xbHNUYTg0enNUS093RDdOUUo1Wkh1aXo4bFZPZXo1b0NGcFEzazhxbk4wZDN4T0lvbjVCemVTSnlSeVVkc0xCRXJqUllkcF9iN1ZpNXQyTEE?oc=5",
-      "summary": "Why the Bank of Canada changed its preferred measures of core inflation and what it means for Canadians    Yahoo! Finance Canada",
+      "title": "Why the Bank of Canada changed its preferred measures of core inflation and what it means for Canadians - Financial Post",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT1BtRG4wR3NrdnBxbHppa1plQlBpRkVpbUtPTTk5dVE1THpMRjlHY1BvTDRzSVZVLTk0eUVxRjlfM19mMDhTVE9RM0diVWU1VlhyMUVoampGVk5yd3J1OTE2Rm1ZV2prMUtBRTRJY1I3ek5nMm5nMEZjNU9jTzlkdFVId2dvMTM3SFI5SA?oc=5",
+      "summary": "Why the Bank of Canada changed its preferred measures of core inflation and what it means for Canadians    Financial Post",
       "source": "Google News: Canada Economy",
       "category": "Canadian Economy",
-      "published": "2026-12-17T20:23:18+00:00"
+      "published": "2026-12-17T20:24:19+00:00"
     },
     {
-      "title": "Premier says Definitive Agreements on Churchill Falls Will be Brought to House of Assembly for Vote - VOCM",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeVBZcFJGdG5wanEwLTA4Z1FtZFNVOEx5M1drTFpsYk1VSFY2T2lQSWt0NjBUdElXQjNMeDZacEludGM4a1hXXzAzb2FsTm1aaUttT0Z5bkZvb1JjbWxMUm9raTJQV3lfVmhXYVBzazhuYlVjNEp3QlV4X0RGWHlWTUNpZVhIaDJ3MV9DTkpHVnRqZ0x2dmQ4UUZFN01lV3d2RHhwaG1tMS1OMXl6LS1FZmV5WVVablo0OXdCWG5rb0ZBaHZHZ0tZ?oc=5",
-      "summary": "Premier says Definitive Agreements on Churchill Falls Will be Brought to House of Assembly for Vote    VOCM New Churchill Falls deal is the best one, insists lead negotiator — refuting committee's criticisms    CBC N.L. premier promises vote on final Quebec energy agreements    CTV News Newfoundland and Labrador premier promises vote on final Quebec energy agreements    Toronto Star NL Hydro to…",
+      "title": "Billionaire Cooperman Exits Postmedia as Stock Tumbles Toward Zero - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQTNQT1FQM0c0SFhlbndmTklKMmlSV3FvVnhMY20xQU1fTHc4TVJtcjgzekQ0S1pwUllyYVlqZGpEVDJUUTRiTzdPTW9ZdkZtZzdVWkhnSjQxN1UtT0NUbHZaV19TWENTS19INW5QSndIX0ZqTVNadk5nN05EUTNaODhwQ2c4QW9Gd1JLOTFfWEhxSkNYUHBaVVJXUkRLUzhQMU5FU216RjU3VXNnbHJGQk02NXBkbS1H?oc=5",
+      "summary": "Billionaire Cooperman Exits Postmedia as Stock Tumbles Toward Zero    Bloomberg.com",
       "source": "Google News: Business",
       "category": "Global Economy",
-      "published": "2026-12-17T20:09:00+00:00"
+      "published": "2026-12-17T19:52:01+00:00"
     },
     {
       "title": "Government of Canada invests $36.6 million to help B.C. businesses grow and compete globally - PR Newswire Canada",
@@ -1026,6 +1226,14 @@
       "published": "2026-12-17T19:47:00+00:00"
     },
     {
+      "title": "Led by Russia and France, UN envoys demand Israel leave Syria after deadly strike on peacekeepers - The Times of Israel",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMy1qNWZROFJJUmc1ZzhVOGRqSm93OUFoaC1ZcXoxcDlJakhBZjZHa0I4czA0ejh1RHZuRnVwclQzU01ZenpQY0RPR3g4TmY4QjY0NmsyWXZuaV9wV19OeS0xUjg2ZjFnLTBaVFVhZThzVG1pUUM1bkdjT3ZPS2V6UEMybzRfZTU3OC1ESVBieE1tMTNqQWp4WGc5NlZFY1FqODhMQlhKSW51TGM2ekY5QTAyV2E0N2t3b1JpY25Cc25sSUl3eEHSAcsBQVVfeXFMUHJFU0RvUXN0YlU2SGlGaVE0b29sTUgybEJMMnpPeWE5TjJ6SnpqMGVYdnk1RFMzb0ZjSk16T1NoeFVPWmt1M1l0MnkxRUNsZllmZkdNNW80b1l6UmJpX1AtWlFGZXh0UmRSOVJZSjdURUhRcUg3UGJUanpGNnZYNnJfTjlfX2RCM0JaRE9FY18xb3l3RUs4YWVjX2Yta1RMNzVBeVA0aGVtRWg0bktFdDJzNUtybmtqOXpDUFFlUi1Id1BqYWVwMVhrR0k?oc=5",
+      "summary": "Led by Russia and France, UN envoys demand Israel leave Syria after deadly strike on peacekeepers    The Times of Israel UN envoys demand Israeli withdrawal from Syria after peacekeepers killed    Al Jazeera Dozens protest outside Israeli embassy in Nepal after fatal strike on peacekeepers in Syria    The Times of Israel Israel says error in ‘preventive firing’ aimed at infiltration routes caused…",
+      "source": "Google News: World",
+      "category": "World & Geopolitics",
+      "published": "2026-12-17T19:42:00+00:00"
+    },
+    {
       "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
       "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
       "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
@@ -1034,36 +1242,20 @@
       "published": "2026-12-17T19:40:59+00:00"
     },
     {
-      "title": "EXCLUSIVE: Canada's WestJet to cut flights, citing fuel costs and government loans to rivals - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWFN3cE85bXc4dXFxdVFZeFF0bmxFbTdOTEJrNHZUZHJSQjJROFpKWERuazMwVnhCRVNHcDZ3ODNVTzJnUG5LdlRsWXVqaE5waGVsOTduUjlTdHc4M0pZWXphQzJqRHFWek5SWnNDc3hKSUdMQ2lXV3hCd05mbklueU5UQmRnQzlZcUFIV1d3VmxyY0dObWtMWWVtSzFjQVFxNmNZVmF6aFZXWUlPUWRGNkEyVnJTYkFEZDRYRWNZbndzdXJsZlk4bmxXOTg?oc=5",
-      "summary": "EXCLUSIVE: Canada's WestJet to cut flights, citing fuel costs and government loans to rivals    Reuters See more headlines & perspectives on Google News",
+      "title": "Alberta extends fuel tax holiday for 3 more months - Global News",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwRmowQzJHOGFlVDNPZWdHZmU3WkFGaW9nWFhRNFVMQ2NSeFJiU0tjbm9NNzV0UjBZZndpMlZzcFVhem00TEI5VllYdS1RTEVwVFlTanBJejVVWks5SXBQWldXV2MweHpJcktSRThFaE4?oc=5",
+      "summary": "Alberta extends fuel tax holiday for 3 more months    Global News Alberta government extending fuel tax relief through March 2027    CBC Gas prices in Calgary won’t be jumping at year’s end: analyst    Calgary Herald Alberta to renew gas tax holiday for three more months    CityNews Calgary Alberta extends full fuel tax relief through end of March    Edmonton Journal",
       "source": "Google News: Business",
       "category": "Global Economy",
-      "published": "2026-12-17T19:33:29+00:00"
-    },
-    {
-      "title": "Trump’s insulting G20 marks a new low for America - The Hill",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBOaDNOQTJQOGxjMi1xV1NBRlU0YmNuSzBhRXYtSFZDa012bmdES2tCYlROdjJxcU1RMjIxR0NrMmV6YXBvUm1CQ0lyc2loMFZOakRxbXExY3pqRUVueF9QOVllQjVocjhvVWNXdk9yMmdfLWV4UzEwZVRVV0g0QdIBgwFBVV95cUxPbDkzRkJ5cktLM3BwX1FTTFdzSEJwa0xPTnFWTHd6Y2tIVlRDSUZxbzdhR3NwRFgyNjhsVmtwazkwVmo5MHRibU1DRlRYUVRYTFFEVG5WcHUySEY2amFWTFlVME1TNE9QZW85aEJTaEJCcUJkQXJveXFTOThuRzBUTHdVMA?oc=5",
-      "summary": "Trump’s insulting G20 marks a new low for America    The Hill Trump Torches World Leaders in Wild Mar-a-Lago Dinner Speech    Yahoo News Canada Trump tells G20 leaders he doesn’t respect some of them ‘even in the slightest’    The Hill America will never be trusted by its allies again after Trump’s G20 performance    The Independent Trump’s funny moments from G20 summit    National Post",
-      "source": "Google News: World",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T19:21:00+00:00"
+      "published": "2026-12-17T19:35:10+00:00"
     },
     {
       "title": "EU pledges €60 million to Serbia after deadly factory disaster - Euronews.com",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdG1ZYUlRelNHWjl4VUg5empUeHJvYVRmTkdqMUIyRzZBRjRWYkU2MklGQ0xHTFRUMVVtcEtkcjBNQXZRNVdrU2ttYkZPRjUwNUpVRzZQUlI4Q3RGbGZwLXJ1LTJERzNzOVR6emtPOEUxVXRZa2dTaGFsblI3YWx4bnpfNHNZMDdHOTdOWnpmUFB3SlgweUhxckxja19NazNFVHFuNkQxTWEtQXM5RHpHVndmU1hpQjY5UXc?oc=5",
-      "summary": "EU pledges €60 million to Serbia after deadly factory disaster    Euronews.com 10 explosions in 15 minutes was bad enough. For those picking up the pieces in Barič, the future looks worse    CBC Blasts have shaken the town near this Serbian explosives factory for decades – but this time was different    The Guardian EU Commission president pledges support for Serbia after deadly factory blast   …",
+      "summary": "EU pledges €60 million to Serbia after deadly factory disaster    Euronews.com Factory blasts come as third major disaster in 4 years in Serbia    Toronto Star Serbian Explosions Shake Europe’s Effort to Rearm    Bloomberg.com 10 explosions in 15 minutes was bad enough. For those picking up the pieces in Barič, the future looks worse    CBC Sabotage or no, the explosion in Serbia is all about…",
       "source": "Google News: World",
       "category": "World & Geopolitics",
       "published": "2026-12-17T19:19:06+00:00"
-    },
-    {
-      "title": "Albertans to see relief at the pumps for another 3 months - CTV News",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWjJVMGVmcm9ybWFTZE5RX0JBeHAxOVdOVC1qNVVwRElPQWxMY3I3Rlh3RFJ4R0FfWGNRZ2VnallBT0ZBVGVNZjhuX2g2LWx2c1FXSEZ4bzdIU24yTFg4Nko3ZzV4WERwb2JiRWtYWS1FMWh0YlA1aU1uRW8zQVdOZVZvejFDaWVDcFRjUTY1WlNETlBONjNtcmdOVXdPRGc?oc=5",
-      "summary": "Albertans to see relief at the pumps for another 3 months    CTV News Alberta extends fuel tax holiday for 3 more months    Global News Alberta government extending fuel tax relief through March 2027    CBC Pump prices in Calgary won’t be jumping at year’s end    Calgary Herald Alberta extends full fuel tax relief through end of March    Edmonton Journal",
-      "source": "Google News: Business",
-      "category": "Global Economy",
-      "published": "2026-12-17T19:17:26+00:00"
     },
     {
       "title": "Is it the end of the holiday party ‘plus one’?",
@@ -1076,7 +1268,7 @@
     {
       "title": "Carney says cyberattacks could cut off cities as Canada urges citizens to prepare - AP News",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLVpLczQ0REFHdGRiOVNIYnNWN2FaLWxJZW5CbHF0QzFrUjBVTk5ocDJqdHE5UDdwZkdCSVRQb202NlJzdFBBTG5QNjB5YmdOR2VVYVg5b2ZLNXZyMW1nTlQwOVJacDBWdmNFcE95TjVpV0RCWUthUkVhSkQ2amRYZk1VbWIwanZYS1ZlX0h3aE9YeW51RjM1a1hmV3U?oc=5",
-      "summary": "Carney says cyberattacks could cut off cities as Canada urges citizens to prepare    AP News How much cash should you keep on hand if AI shuts down your bank?    Global News Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks    Al Jazeera Canada is warning of AI-powered cyberattacks. Here’s how to prepare — from extra cash to a family ‘safe word’    Toronto Star Planning…",
+      "summary": "Carney says cyberattacks could cut off cities as Canada urges citizens to prepare    AP News How much cash should you keep on hand in case of a major cyberattack? Here's what some suggest    CBC Canadians should be ‘prudent and pragmatic’ in preparing for cyberattacks: Solomon - National    Global News Planning vs. panic: What cybersecurity experts say Canadians should know    CTV News Canada’s…",
       "source": "Google News: Business",
       "category": "Global Economy",
       "published": "2026-12-17T19:12:00+00:00"
@@ -1088,30 +1280,6 @@
       "source": "Google News: Canada Economy",
       "category": "Canadian Economy",
       "published": "2026-12-17T19:03:14+00:00"
-    },
-    {
-      "title": "Congress passes bill that could bar Chinese EVs entering U.S. from Canada - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0IxQVFzc3FvclJhTUIzbExQbG9MWHlRSEdhZDFRQTIzQWFsanQ4NFE5UHpEOGtUTmhwcXRlbnhDb3MzT3dnbUpWNWFNZGdOcVQ4R2dWaUxvVFc1UjJrUjk3WEJqNE1aT2VTcTFQMDFQaFN3MEZzRm9yUWVkQ09qeFNUclJOSk03WlVYeHdB?oc=5",
-      "summary": "Congress passes bill that could bar Chinese EVs entering U.S. from Canada    The Globe and Mail US lawmakers vote to ban Chinese vehicle sales until 2042    BBC US to ban Chinese car sales until at least 2042 if Trump signs bill into law    The Guardian Ban on Chinese cars makes US auto market envy of the world    Reuters Congress OK’s ban on Chinese cars, sending bill to Trump’s desk    Politico",
-      "source": "Google News: Business",
-      "category": "Global Economy",
-      "published": "2026-12-17T18:56:25+00:00"
-    },
-    {
-      "title": "Dennis PARKER Obituary (2013) - Victoria, BC - The Times Colonist - Legacy | Obituary",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORzE4bWtlalVONGRNTTRFa05Oa1E0S0lMNld4U3lVUHdIRFc4M0lQQXJwNjdPX0FUVkVfTDE2U2VVQVhlNWx4dTZqUmpHTFNWUnZvaXZISHhCbGUzTWVTQlBuTDlkV1BXTV9nX0wybG1SUUVwZEJGS3dobHhsNUdFTUVfNWhVR29FdlJicDd4RGFsR1lfdXloaG9LSTNTRko3aVJJaXdSZHFPc2wwV1JxVWFiUF9wZjVuelkwQXJRckFjdGFHbjI0eXNpSjFZaTUtUVRHN0JpU0VBS2hDaEx2dWJQV05SVGlaZXRiSDZ2NWlPWVE?oc=5",
-      "summary": "Dennis PARKER Obituary (2013) - Victoria, BC - The Times Colonist    Legacy | Obituary",
-      "source": "Google News: Victoria BC",
-      "category": "BC & Victoria",
-      "published": "2026-12-17T18:50:47+00:00"
-    },
-    {
-      "title": "Anthropic offers scientists up to $100 million in grants to test biology 'conjectures' - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbHZkV3owd1B2cE5PWEJFenpUUHBwaEVRc1AtWGQwS1BYeVJuVnB4MU5XZ1N3RFFxVzBNSDRnalV2TVh0ckl1c0RYMWVZVDZkSGxoYzlGbmJGRXVFVmFjbFZCZFNIRDR1dFI5dWZNOWkwMUtVX2lqSUZPM2d6dWUtV1pwd2s1anBTN3Q5VzVBekMwVHNfWENub3pqMWw2ekViTU01TTBIYzVUa1pfdXEzRHhEXzBQWl8ySFE?oc=5",
-      "summary": "Anthropic offers scientists up to $100 million in grants to test biology 'conjectures'    Reuters Introducing Claude Conjectures    Anthropic Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I.    The New York Times Anthropic launches Claude Conjectures: an open catalog of hundreds of AI-made scientific ideas    Endpoints News Anthropic reveals trove of biological targets…",
-      "source": "Google News: Business",
-      "category": "Global Economy",
-      "published": "2026-12-17T18:40:32+00:00"
     },
     {
       "title": "EU issues record fine to TikTok over harmful addictive designs",
@@ -1130,44 +1298,12 @@
       "published": "2026-12-17T18:35:47+00:00"
     },
     {
-      "title": "Little girl’s lost stuffed toy gets sky-high airport adventure—and reunion - Global News",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMUF0aTVEY1FBaXVadU9JUGVnZmFWbzYwaVhhV29Hb3J6dGJBNGJvWGxHTU8yek9jaWNNR3FSaXJiSFpZcTV2dFRuUmdHRzFPN3dmLVdOSnhFTFpzYnBpTktPbll0ZDVyeVRuVml2TWdNMGhfU2NhYTRlcERkSUZoZlZkZWVQbzlvV0VOMXhZTmNhb0VPUXpGanhDdWJsYlUtM2RTYkg3WUY?oc=5",
-      "summary": "Little girl’s lost stuffed toy gets sky-high airport adventure—and reunion    Global News See more headlines & perspectives on Google News",
-      "source": "Google News: World",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T18:32:43+00:00"
-    },
-    {
-      "title": "17,000 files stolen in Nova Scotia Government cybersecurity breach - CTV News",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTFFxa2FoTmJTNEZaRmpSWGZaQkFlckZXQlBwLTAzak1kVWRoRW9BWHN5NGtvcGNXZ3lEcmJyWnQtcHpuNVBfb010cm9Kb1VGZmJqLXRYZW52RmpuV0U0ZXlLaGZrQWlENEFuSnNudEVkeGZycE9XTjFFSWdNcmRDbWt6QVJZYmJvWXNSem9LZFFuTmdIcmViUmMzNzVRV0ZvbUdnWnp3c0txdjRzbnk4ZjJZRzdOZHB1RF8tRHhfM2UzU1E?oc=5",
-      "summary": "17,000 files stolen in Nova Scotia Government cybersecurity breach    CTV News See more headlines & perspectives on Google News",
-      "source": "Google News: Business",
-      "category": "Global Economy",
-      "published": "2026-12-17T18:32:33+00:00"
-    },
-    {
-      "title": "Keith Richards’ Top Picks for Dec. 17, 2026 - BNN Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMXlwV1M2WjBmcnVJdlV5TTdRMkdGaGdYUjBfQTQwTG1XZGdFNW9NNmZVb3k0bWtXSVo3cUU1YlM4WW0wUmVlSTdOSGxnQlZ1R01zOU1qeUUzeUEzQmhaR3llZ1E5SVBRa2pXQWNCTGdZSV9rT0REdk9MaGFFc0UybFdfZ0lpNDdpYmx6ZnF2MlNtUQ?oc=5",
-      "summary": "Keith Richards’ Top Picks for Dec. 17, 2026    BNN Bloomberg",
-      "source": "Google News: Business",
-      "category": "Global Economy",
-      "published": "2026-12-17T18:29:35+00:00"
-    },
-    {
       "title": "Loonie Finds Its Footing, But The US Dollar Still Calls The Shots - Finimize",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNjZxd0Fsek8wdDVKSEFabC1pSDcyY3FqOWZGWkJmVDZxSkdETHlfTFZ2VjdCWlF4UE5XcEhuUkNtV1hqUUNWek5IZ3dxSlRPc2RqWmhSc3ZHc2NUcXI3NTYwam0xYUVQVk9RRXljM0gtVXNJTkN4Qnc1UDZWdU1haUFjbll3dEhRNWhTekdWMndxajBoUElPMw?oc=5",
       "summary": "Loonie Finds Its Footing, But The US Dollar Still Calls The Shots    Finimize",
       "source": "Google News: Canada Economy",
       "category": "Canadian Economy",
-      "published": "2026-12-17T18:21:28+00:00"
-    },
-    {
-      "title": "Canada’s Transat Casts Doubt on Its Ability to Survive, Searches for Cash - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdm13R3EwclBqWEVaOURRZjRlQjNtN3AxZzVQbXREWmFDYTRwUWdZSS1kZEh2Z2pWSVJIOEw5WUd4d0dZU1VTZjVyamxrbzdpSEZ5bndmNW1wcEtmcVQ2aEpDTmdnVE1VMVI1YlhKUGdrWUJBSXR2STRNMXotY2pGY2hOelQwaW9VdjhaRkdUczdERXZqVmhNVXVMREJjZmJ1X3lmS3ViMFdSQ0ZmN0l4R2E0NkVHT1YyNFFYcQ?oc=5",
-      "summary": "Canada’s Transat Casts Doubt on Its Ability to Survive, Searches for Cash    Bloomberg.com Transat casts doubt on its survival after posting $358M annual loss    CBC WestJet says it will cut 4.5 per cent of its flights in early 2027    Global News Transat A.T. Inc. - Media Advisory - Fourth-Quarter 2026 Results    Yahoo! Finance Canada Transat raises doubt about future viability after posting…",
-      "source": "Google News: Business",
-      "category": "Global Economy",
-      "published": "2026-12-17T18:19:12+00:00"
+      "published": "2026-12-17T18:35:22+00:00"
     },
     {
       "title": "New Brunswick's population growth outpacing Canada, StatCan says - CBC",
@@ -1210,36 +1346,12 @@
       "published": "2026-12-17T18:00:50+00:00"
     },
     {
-      "title": "Audit finds Manitoba auto insurance provider mismanaged $168M tech project - CTV News",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMnJBX2xtUlNkY0tlM01memJCQXNqclVYSUl2ZWJ6Wm9tTEhSb2NEZmY2Nnpwd19iLVZMV3g1VnpVdS1MckMzTE1fOEszQm9FZDVJX2xJVzJ5cVlHVUpBUzFnbkpILXFQZ29LM1daRklXV2czRWpVLUMwWC1uMzFIeWpGbzBGVG1sRGpoRlpyeWZNT1UwNWVTNXc4NmhHaDJ4S2lJRk9HQkpQbHVHUDZKVWlsbWk?oc=5",
-      "summary": "Audit finds Manitoba auto insurance provider mismanaged $168M tech project    CTV News See more headlines & perspectives on Google News",
-      "source": "Google News: Business",
-      "category": "Global Economy",
-      "published": "2026-12-17T18:00:43+00:00"
-    },
-    {
       "title": "A week in, Israel’s new government is already reversing many Netanyahu policies - The Globe and Mail",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVG5sZHFaeFp0NTlvVnVIOHd0N3BwcE1IUm81a1dRTFFwQV8tOFh5MDh0Q1ZhQWdDMkdlMHplUzZqbXJRcnhsQjYzYXlHMEwyQUlIQUxzNkhwM2g0ZklSWk9Tc3NOTmNkZ2QwU2lXSDUtMFptSU5RdHlqcnVtbmZGU2oxMzhrZV81QWhDVkFqYTBlSzdhT2Zld1RPYnpJcXFnbnVManlSUjYtbmxCRElhU0VXR3ZMa28?oc=5",
-      "summary": "A week in, Israel’s new government is already reversing many Netanyahu policies    The Globe and Mail ‘No innocent people in Gaza’: Israel’s new ministers, in their own words    Al Jazeera Netanyahu calls for new rally against government after days of violent protests    The Washington Post At least 25 arrested as right-wing rioters block roads, attack reporters at nationwide protests    The…",
+      "summary": "A week in, Israel’s new government is already reversing many Netanyahu policies    The Globe and Mail ‘No innocent people in Gaza’: Israel’s new ministers, in their own words    Al Jazeera At least 25 arrested as right-wing rioters block roads; some attack reporters, chant anti-Arab slogans    The Times of Israel Netanyahu calls for new rally against government after days of violent protests   …",
       "source": "Google News: World",
       "category": "World & Geopolitics",
       "published": "2026-12-17T17:51:26+00:00"
-    },
-    {
-      "title": "Nigeria hit by nationwide blackouts after power grid collapse",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-      "summary": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
-      "source": "BBC World",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T17:46:04+00:00"
-    },
-    {
-      "title": "BCBC Appoints Trevor Tombe as Chief Economist - Business Council of British Columbia",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmVDZRSWFTdDNuTWZfTUlLa2ptczRZYnZoZ2w5Y0JFQkZVNmF2TFFUeVpiUlpmOUpxNWdFU3BFZzBmMDZIUGpoZVVMN2xkekZ5OW9BQzVRZG1IOFN6MWJxaXRR?oc=5",
-      "summary": "BCBC Appoints Trevor Tombe as Chief Economist    Business Council of British Columbia",
-      "source": "Google News: BC Economy",
-      "category": "BC & Victoria",
-      "published": "2026-12-17T17:44:46+00:00"
     },
     {
       "title": "Privacy commissioner investigates Bell cyberattack that exposed customer data",
@@ -1260,7 +1372,7 @@
     {
       "title": "U.K prime minister Andy Burnham lays out plan to abolish House of Lords - Global News",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LYzN0cGp2Z1o5LVRfaVpJSVQ5OXpTRy1TMTVYMThmUVVHZkpObGJpN3JFS1ZoUzZlVlRJZDRKMzR1TUdVNHM3cmtuX0haVVJ3MW8wa0oxOEdWVWxNS0Yzc2VNVzJjWFlGUWlveXQ3d0haWGh5TWc?oc=5",
-      "summary": "U.K prime minister Andy Burnham lays out plan to abolish House of Lords    Global News U.K. will abolish Parliament's unelected 700-year-old House of Lords: prime minister    CBC Andy Burnham latest: PM vows to ‘take seriously’ Palace criticism of plan to scrap House of Lords    Yahoo News Canada Britain’s prime minister unveils plan to replace 700-year-old House of Lords with elected senate   …",
+      "summary": "U.K prime minister Andy Burnham lays out plan to abolish House of Lords    Global News U.K. will abolish Parliament's unelected 700-year-old House of Lords: prime minister    CBC Andy Burnham latest: PM vows to ‘take seriously’ Palace criticism of plan to scrap House of Lords    Yahoo News Canada Andy Burnham’s big plans for Britain    The Economist Friday briefing: How good is Burnham’s 10-year…",
       "source": "Google News: World",
       "category": "World & Geopolitics",
       "published": "2026-12-17T17:27:58+00:00"
@@ -1314,36 +1426,20 @@
       "published": "2026-12-17T16:48:17+00:00"
     },
     {
+      "title": "Up to 2,500 payment firms face new Bank of Canada fees starting in 2027 - Rebel News",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaEZKYnhiVklXSTYyQm9kQ2NiRFRQSDJXYmt4NmoyRkkyMzY2MFBDZzVfTWloM3I0YTNITVd6WmltWXdMUWk0R2p0RnNRdUdBc0kyTHN5dlhWRU5BWjNzbkZyR3dmZEJleENMTjNmMzhzT29ieVNBR2dRamdXamV3eGYzTGFYUW16MUxJT29rS1JGbzJxb2tiWGtCTVFNdw?oc=5",
+      "summary": "Up to 2,500 payment firms face new Bank of Canada fees starting in 2027    Rebel News",
+      "source": "Google News: Canada Economy",
+      "category": "Canadian Economy",
+      "published": "2026-12-17T16:46:56+00:00"
+    },
+    {
       "title": "National Bank of Canada (TSX:NA) | S&P/TSX Composite and TSX Venture Composite outlook - kalkine.ca",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV0hKS1ZsMGdEX0JZREVmX1VHaU9BNXNtUWtaM3A2dG0ycHdScWZUSnlZQWw5eVA3Vm1lUi1oNWtXN05ZYldSejFndldvbFV4ZlBYV1JYU2Y0a1plMEtwaHlfLVdCcW9fZjRWWnpRcEk0X0c2OXBia3FBMk9kbVRtUjZaQjVjMldWV1dhTW1QN3E2ZUFEUWZ2RXg1NEVwbGdud19DNGVQNHljV0F4VEJTOWdtWQ?oc=5",
       "summary": "National Bank of Canada (TSX:NA) | S&P/TSX Composite and TSX Venture Composite outlook    kalkine.ca",
       "source": "Google News: Canada Economy",
       "category": "Canadian Economy",
       "published": "2026-12-17T16:42:00+00:00"
-    },
-    {
-      "title": "Nova Scotia’s improving economy reduces deficit projection to $1.34 billion - Toronto Star",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNU0xqekVjc0hnLVZmMDlhZUxBZzdHZGh5eFdNSzRoRjNaTEJ5enhISzdKclNzQ3FvOW5yeUh3WVBOV1hVaGl5QmVVTmtFc3FFcFc1UkNvNG1lN0hXcEZNQlZJWGpTZ3NCZ0MwSUIwWWZjODZyZXpBd3pxYWxRbkpSc3BGdXNiNEFOVFRmVEpSRHFzakxuZUhDQVI5RW9pRUMxWFhoV0M0QUdOUkFvb0E5WGlhOFpxQjFOd2dtaHlqYThQNVNjcGM2UURYQWVaOTcyN0g3TVc1bEp4ODhqeF8tNC1GRWxpOVhOc0hYUkNCOUN5ZUZieWZLNHhyNFNIWGpiYkE?oc=5",
-      "summary": "Nova Scotia’s improving economy reduces deficit projection to $1.34 billion    Toronto Star",
-      "source": "Google News: BC Economy",
-      "category": "BC & Victoria",
-      "published": "2026-12-17T16:40:21+00:00"
-    },
-    {
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-      "source": "BBC World",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T16:38:34+00:00"
-    },
-    {
-      "title": "U.S. bank stocks endure worst rout in decades as AI, cybersecurity concerns mount",
-      "link": "https://www.theglobeandmail.com/business/article-us-bank-stocks-ai-cybersecurity-economic-growth/",
-      "summary": "Shares of the biggest U.S. banks, including JPMorgan Chase and Bank of America, have fallen at least 20 per cent from recent highs",
-      "source": "Globe and Mail Business",
-      "category": "Markets",
-      "published": "2026-12-17T16:38:19+00:00"
     },
     {
       "title": "RY: SEC Form FWP filed by Royal Bank Of Canada - Quantisnow",
@@ -1368,14 +1464,6 @@
       "source": "Google News: Canada Economy",
       "category": "Canadian Economy",
       "published": "2026-12-17T16:07:00+00:00"
-    },
-    {
-      "title": "USDCAD down but not out as drop in oil could support Loonie - Forex.com",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSHh4MXpkcWtENktyU3htYi1jdmtieVlyMFNpOHp2RUthTGg3R2tnMDVrY2JHNDFJbzV5OTdWS0w1UWZ2cjN4YWFUcVhEOEhtVlRlanlzWF80TDJFaEJWZ0tMeUJRUElLMVdOU2k0OWpjaXlPcVh5bHNMZjlVbGQ2VEVkTE9tVE5hYklQS1psVjhTTkVyYkZLcG9IUjRuYnFPV3NmSlh6YkM3Zw?oc=5",
-      "summary": "USDCAD down but not out as drop in oil could support Loonie    Forex.com",
-      "source": "Google News: Canada Economy",
-      "category": "Canadian Economy",
-      "published": "2026-12-17T16:00:47+00:00"
     },
     {
       "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
@@ -1410,14 +1498,6 @@
       "published": "2026-12-17T15:54:00+00:00"
     },
     {
-      "title": "Canadian Dollar's 2027 recovery could come later and smaller than banks expect - FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcm5lUjZhay1XSXdLR2RsWGtGLVpjWEVOQ0JUWXppZ0ljNmYxeGRTUVpKNlhENWY4NktuYnR6aEpTSm14d0J2Zno3OXF3alotWU9naFhySVJZNjJmRExSWmJsMjFDU1lqOURodlFtWlZNWEJHZlAtMXQ0Z21BWGVrMHpoV2JndmFudWdTS0FqTmtrcF9aRlI5Q25UNkNCZmh1ZU81cmFtWlJnbFo3ejZNTVBWcDdzaUxSUVdsZ2lZMA?oc=5",
-      "summary": "Canadian Dollar's 2027 recovery could come later and smaller than banks expect    FXStreet",
-      "source": "Google News: Canada Economy",
-      "category": "Canadian Economy",
-      "published": "2026-12-17T15:39:18+00:00"
-    },
-    {
       "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
       "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
       "summary": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
@@ -1434,20 +1514,12 @@
       "published": "2026-12-17T15:09:51+00:00"
     },
     {
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "source": "BBC World",
+      "title": "The World Ahead 2027 - The Economist",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Ua3pLb1RsNERydWc3dUs2cFVNN2pUYVZHTEVmYlo3alFjTUZiZzFiZzZubnR0VW1leDRKQnU4ekdNQnlhMmlFa1lkTjNSMkZNbnJmTnFycTYyaGVZTk53Vy16THlsTnNYSTFaNnlMWVRaZ0NPcVkyaHNuMElsUQ?oc=5",
+      "summary": "The World Ahead 2027    The Economist What 8,000+ Expert Predictions Reveal About 2027    Visual Capitalist Mapped: Where Experts Are Optimistic and Pessimistic About 2027    Visual Capitalist",
+      "source": "Google News: World",
       "category": "World & Geopolitics",
-      "published": "2026-12-17T14:55:05+00:00"
-    },
-    {
-      "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-      "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
-      "source": "BBC World",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T14:42:20+00:00"
+      "published": "2026-12-17T15:02:40+00:00"
     },
     {
       "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
@@ -1474,14 +1546,6 @@
       "published": "2026-12-17T14:03:48+00:00"
     },
     {
-      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-      "link": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
-      "summary": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
-      "source": "BBC World",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T13:52:29+00:00"
-    },
-    {
       "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
       "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
       "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
@@ -1498,14 +1562,6 @@
       "published": "2026-12-17T13:43:08+00:00"
     },
     {
-      "title": "TikTok hit with record fine of more than $2B US by EU regulators - CBC",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAyUFZfV09tWTRxUDY4ZXZTRW9sTFdtM2JHTmNTRWRkWEhZTk4yVDVFS2dXVmFjQkZGVFBFTTNYa2p0WlIyVmRCM01FLU9LVGNxc0g0Yl9Ea21UX1BQUms1eXlZVWFlS0c2bGM5X2xXTkJWaGdJU2NhYw?oc=5",
-      "summary": "TikTok hit with record fine of more than $2B US by EU regulators    CBC EU fines TikTok $2 billion for 'addictive' design    NPR TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’    The New York Times TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app    The Guardian Kyiv clears EU talks hurdle as TikTok hit with record €1.91bn fine    Euronews.com",
-      "source": "Google News: World",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T13:42:30+00:00"
-    },
-    {
       "title": "Staff and customers relieved budget retailer Poundland saved",
       "link": "https://www.bbc.co.uk/news/videos/cq2d99j3e5lxo?at_medium=RSS&at_campaign=rss",
       "summary": "The discount retailer has been bought in a last-minute deal that will save 10,500 jobs after it collapsed into administration last month, putting thousands of staff at risk.",
@@ -1514,60 +1570,20 @@
       "published": "2026-12-17T13:35:42+00:00"
     },
     {
-      "title": "Sara Duterte of Philippines, VP and 2028 presidential contender, impeached by country's senators - CBC",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xLXRWTWN5RUpmQk1ha3EtRllvcG90aC0wQ1ZvLTZNQW5qNVcxcUo2NDZUd1VhdVpOUWxNYi15ZFljdF9HSzlMaFZlQ3J4akJDMjFQR2VSc2VpZ1NHUEU1eUViWmJHd2RsOFdpS1lGallCcHV3djZCeFVrellROTg?oc=5",
-      "summary": "Sara Duterte of Philippines, VP and 2028 presidential contender, impeached by country's senators    CBC Sara Duterte: Impeachment court votes to oust Philippine vice-president    BBC Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid    The Guardian The World in Brief: Sara Duterte barred from politics; Donald Trump vetoes Epstein files release    The Economist…",
-      "source": "Google News: World",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T13:03:32+00:00"
-    },
-    {
-      "title": "What 8,000+ Expert Predictions Reveal About 2027 - Visual Capitalist",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQME8tQnB2Y1BCaWNvT3ZTY1RLb0JiTEtJdXdhNUpSUTB6MWNFSC1QSFE1MnNBTE1IaFM3RUlCdVRKbmdHZFdubkMxWElKZXFxdW4zcEFneklWREZaZE5ya2c0SVNUb0NyckllZXRlT0hrZjFzWkZwWFJqaU9fV1RoSWRHOEl2U20zZHY5aEhEYWpWS1I2ZTFOcg?oc=5",
-      "summary": "What 8,000+ Expert Predictions Reveal About 2027    Visual Capitalist The World Ahead 2027    The Economist Mapped: Where Experts Are Optimistic and Pessimistic About 2027    Visual Capitalist",
-      "source": "Google News: World",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T12:58:34+00:00"
-    },
-    {
-      "title": "Teacher fined for taping children's mouths in Swedish preschool class",
-      "link": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
-      "summary": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
-      "source": "BBC World",
-      "category": "World & Geopolitics",
-      "published": "2026-12-17T12:55:51+00:00"
-    },
-    {
-      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-      "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
-      "source": "BBC Business",
-      "category": "Global Economy",
-      "published": "2026-12-17T12:02:26+00:00"
-    },
-    {
-      "title": "A company has been hacked and my data has been stolen - what should I do?",
-      "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
-      "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
-      "source": "BBC Business",
-      "category": "Global Economy",
-      "published": "2026-12-17T10:07:16+00:00"
-    },
-    {
-      "title": "Rising demand for charity's food and fuel vouchers",
-      "link": "https://www.bbc.co.uk/news/articles/c59vwz90pwvlo?at_medium=RSS&at_campaign=rss",
-      "summary": "The charity Caring Cooks says an increasing number of working families are asking for support.",
-      "source": "BBC Business",
-      "category": "Global Economy",
-      "published": "2026-12-17T09:36:04+00:00"
-    },
-    {
       "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
       "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
       "summary": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
       "source": "CNBC Economy",
       "category": "Global Economy",
       "published": "2026-12-17T08:56:23+00:00"
+    },
+    {
+      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+      "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+      "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
+      "source": "BBC World",
+      "category": "World & Geopolitics",
+      "published": "2026-12-17T07:52:54+00:00"
     },
     {
       "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
@@ -1592,22 +1608,6 @@
       "source": "CNBC Economy",
       "category": "Global Economy",
       "published": "2026-12-17T00:01:01+00:00"
-    },
-    {
-      "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-      "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-      "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
-      "source": "CNBC Finance",
-      "category": "Markets",
-      "published": "2026-12-16T23:48:39+00:00"
-    },
-    {
-      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-      "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-      "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
-      "source": "CNBC Finance",
-      "category": "Markets",
-      "published": "2026-12-16T22:44:02+00:00"
     }
   ]
 }
